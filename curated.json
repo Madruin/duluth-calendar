@@ -1,0 +1,545 @@
+{
+ "_how_to_edit": "Hand-kept entries. update.py merges these with the live feeds into events.json. Dates are YYYY-MM-DD. on = single dates [date, time text, 24h start]. weekly = repeats on one weekday (dow 0 = Sunday). run = open many days. cat = books | make | music | out | food | meet. Add a title pattern to hide to keep a feed event off the page.",
+ "hide": [
+  "Grant Writing",
+  "Intermediate",
+  "^P7:"
+ ],
+ "events": [
+  {
+   "t": "Bentleyville Tour of Lights",
+   "cat": "out",
+   "free": true,
+   "run": {
+    "from": "2026-12-01",
+    "to": "2026-12-26",
+    "time": "Every night. 5 to 9 pm Sunday through Thursday, 5 to 10 pm Friday and Saturday."
+   },
+   "place": "Bayfront Festival Park",
+   "q": "Bentleyville Tour of Lights, 700 W Railroad St, Duluth, MN",
+   "cost": "Free to walk in. Parking is $12, or $10 in cash.",
+   "blurb": "A long walk through millions of holiday lights by the harbor, with bonfires and hot cocoa along the way.",
+   "note": "Dress warm. It is all outdoors.",
+   "url": "https://www.bentleyvilleusa.org/"
+  },
+  {
+   "t": "Christmas at Glensheen Mansion",
+   "cat": "out",
+   "run": {
+    "from": "2026-11-27",
+    "to": "2027-01-03",
+    "time": "Daytime tours most days. Candlelight evenings 5 to 8 pm on Fridays, Saturdays and Sundays through December 27."
+   },
+   "place": "Glensheen Mansion, on the lake",
+   "q": "Glensheen Mansion, 3300 London Rd, Duluth, MN",
+   "cost": "Ticket needed. Buy online or call.",
+   "blurb": "The old lakeside mansion, every room decorated for Christmas. You walk through at your own pace.",
+   "note": "Closed some holidays. Check the day you want.",
+   "url": "https://glensheen.org/",
+   "phone": "888-454-4536"
+  },
+  {
+   "t": "A Christmas Story: The Musical",
+   "cat": "music",
+   "run": {
+    "from": "2026-12-04",
+    "to": "2026-12-20",
+    "time": "Evening shows at 7:30 pm. Weekend afternoon shows at 2 pm."
+   },
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Playhouse puts the well-loved Christmas movie on stage, with songs.",
+   "url": "https://duluthplayhouse.org/",
+   "phone": "218-733-7555"
+  },
+  {
+   "t": "Emma, the Jane Austen play",
+   "cat": "music",
+   "run": {
+    "from": "2027-01-22",
+    "to": "2027-01-31",
+    "time": "Opening night is 7:30 pm on Friday, January 22. Check the other showtimes."
+   },
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "Jane Austen's matchmaking comedy, on stage at the Duluth Playhouse.",
+   "url": "https://duluthplayhouse.org/",
+   "phone": "218-733-7555"
+  },
+  {
+   "t": "Creating in Community: open art time",
+   "cat": "make",
+   "weekly": {
+    "dow": 2,
+    "from": "2026-12-08",
+    "to": "2027-01-26",
+    "time": "10 am to 1 pm, every Tuesday",
+    "start": "10:00"
+   },
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$10 suggested donation.",
+   "blurb": "A relaxed morning of making art at a table with other people. Bring a project or start something new. No experience needed.",
+   "note": "It may skip a week around Christmas and New Year's. Check first those weeks.",
+   "url": "https://www.zeffy.com/en-US/ticketing/creating-in-community"
+  },
+  {
+   "t": "Free community dinner",
+   "cat": "food",
+   "free": true,
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-09",
+    "to": "2027-01-27",
+    "time": "5 to 6 pm, every Wednesday",
+    "start": "17:00"
+   },
+   "place": "Salem Covenant Church, in West Duluth",
+   "q": "Salem Covenant Church, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A sit-down supper that anyone can come to. Just show up.",
+   "note": "A Bible study follows for those who want it. It may pause over the holidays.",
+   "url": "https://www.perfectduluthday.com/duluth-events/"
+  },
+  {
+   "t": "Julebyen: Scandinavian Christmas village",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "9 am to 3 pm",
+     "09:00"
+    ],
+    [
+     "2026-12-06",
+     "9 am to 3 pm",
+     "09:00"
+    ]
+   ],
+   "place": "Knife River, about 20 minutes up the North Shore",
+   "q": "Knife River Recreation Center, Knife River, MN",
+   "cost": "Free to walk around.",
+   "blurb": "A small outdoor holiday market with Scandinavian food, crafts and music, right in the village of Knife River.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Duluth Winter Village",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "10 am to 4 pm",
+     "10:00"
+    ],
+    [
+     "2026-12-06",
+     "10 am to 4 pm",
+     "10:00"
+    ]
+   ],
+   "place": "Outside the DECC, on Harbor Drive",
+   "q": "DECC, 350 Harbor Dr, Duluth, MN",
+   "cost": "Free to walk around.",
+   "blurb": "Dozens of local shops set up in little wooden cabins by the harbor. Good for gifts and a warm drink.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Solo string concert at the library",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "1 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Duluth Public Library, downtown",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Sara Pajunen plays classical, folk and her own music on violin and a ten-string Nordic fiddle.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Symphony: The Heart of the Holidays",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-05",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Superior Symphony Orchestra's holiday concert.",
+   "url": "https://dsso.com/",
+   "phone": "218-623-3776"
+  },
+  {
+   "t": "Gag Me With a Spoon: a night of true stories",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-05",
+     "7 pm. Doors open at 6:30.",
+     "19:00"
+    ]
+   ],
+   "place": "Zeitgeist, downtown",
+   "q": "Zeitgeist Arts, 222 E Superior St, Duluth, MN",
+   "cost": "$20.",
+   "blurb": "Local people tell personal stories on stage, some funny and some moving, with a little music. In its 13th year.",
+   "url": "https://zeitgeistarts.com/theater/",
+   "phone": "218-336-1414"
+  },
+  {
+   "t": "Learn to play Wingspan",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2026-12-08",
+     "5:30 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Duluth Public Library. Call to ask which branch.",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The library teaches Wingspan, a gentle board game about birds, to a small group of adults.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "The Nutcracker: A Duluth Tale",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-11",
+     "7 pm",
+     "19:00"
+    ],
+    [
+     "2026-12-12",
+     "3 pm",
+     "15:00"
+    ],
+    [
+     "2026-12-13",
+     "3 pm",
+     "15:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Minnesota Ballet's Nutcracker, set in Duluth, with lumberjacks and snowflakes.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Explore Vegan",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "10:30 am",
+     "10:30"
+    ]
+   ],
+   "place": "Duluth Public Library. Call to ask which branch.",
+   "q": "Mount Royal Branch Library, 105 Mount Royal Shopping Circle, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A monthly library get-together about plant-based cooking and eating.",
+   "note": "In past years it met at the Mt. Royal branch. Call to confirm.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4290"
+  },
+  {
+   "t": "West Duluth Book Club",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "3:45 to 4:45 pm",
+     "15:45"
+    ],
+    [
+     "2027-01-15",
+     "3:45 to 4:45 pm",
+     "15:45"
+    ]
+   ],
+   "place": "West Duluth Branch Library",
+   "q": "West Duluth Branch Library, 5830 Grand Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A friendly library book club that meets once a month. New people are always welcome.",
+   "note": "Call the library to ask which book they are reading this month.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4280"
+  },
+  {
+   "t": "Holiday Book Flood at the Depot",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2026-12-19",
+     "Starts mid-morning. Last year it ran 10 am to 2 pm.",
+     "10:00"
+    ]
+   ],
+   "place": "The Depot, downtown",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The library's winter reading party, borrowed from Iceland, where people give each other books and read together. In past years there were free books, music and coffee.",
+   "note": "Call the library to confirm this year's hours.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Mt. Royal Book Club",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-06",
+     "3 to 4 pm",
+     "15:00"
+    ]
+   ],
+   "place": "Mt. Royal Branch Library",
+   "q": "Mount Royal Branch Library, 105 Mount Royal Shopping Circle, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A library book club that meets the first Wednesday of each month. New people are always welcome.",
+   "note": "Call the library to ask which book they are reading this month.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4290"
+  },
+  {
+   "t": "Symphony: Across the Sea",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-23",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Superior Symphony plays Beethoven, Brahms and a piece called Sea Portraits.",
+   "url": "https://dsso.com/concert/across-the-sea/",
+   "phone": "218-623-3776"
+  },
+  {
+   "t": "Lake Superior Ice Festival",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-29",
+     "Daytime, Friday",
+     "09:00"
+    ],
+    [
+     "2027-01-30",
+     "Daytime, Saturday",
+     "09:00"
+    ]
+   ],
+   "place": "Barker's Island in Superior, just over the bridge",
+   "q": "Barkers Island, Superior, WI",
+   "cost": "Most of it is free.",
+   "blurb": "Ice sculptures, fire pits and winter games on the island. A cheerful reason to get outside in January.",
+   "url": "https://gottabesuperior.com/series/lake-superior-ice-festival-barkers-island-superior/"
+  },
+  {
+   "t": "Sled dog race start",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-31",
+     "Sunday morning",
+     "09:00"
+    ]
+   ],
+   "place": "Duluth. The starting spot is posted on the race website.",
+   "q": "",
+   "cost": "Free to watch.",
+   "blurb": "The John Beargrease Sled Dog Marathon sets off for Two Harbors. Dozens of dog teams leave one at a time.",
+   "note": "The date can move if there is not enough snow.",
+   "url": "https://beargrease.com/"
+  }
+ ],
+ "places": [
+  {
+   "t": "Yarn Harbor",
+   "place": "Yarn shop in Lakeside",
+   "q": "Yarn Harbor, 4629 E Superior St, Duluth, MN",
+   "blurb": "A bright, friendly yarn shop with knitting classes and people who are happy to help. Open 10 to 5 most days, until 8 on Thursdays, 12 to 5 on Sundays.",
+   "url": "https://yarnharborduluth.com/",
+   "phone": "218-724-6432"
+  },
+  {
+   "t": "Zenith Bookstore",
+   "place": "New and used books in West Duluth",
+   "q": "Zenith Bookstore, 318 N Central Ave, Duluth, MN",
+   "blurb": "A cozy independent bookstore. They host author visits and a monthly book club. Ask at the counter.",
+   "url": "https://zenithbookstore.com/",
+   "phone": "218-606-1777"
+  },
+  {
+   "t": "Duluth Public Library",
+   "place": "Main Library, downtown",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "blurb": "Get a library card, borrow books, and pick up the monthly program guide of free classes and book clubs. Everything at the library is free.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Zinema, the movie theater at Zeitgeist",
+   "place": "Downtown, next to a cafe",
+   "q": "Zeitgeist Arts, 222 E Superior St, Duluth, MN",
+   "blurb": "A small two-screen theater that shows new and independent films every day, including afternoons.",
+   "url": "https://zeitgeistarts.com/",
+   "phone": "218-336-1414"
+  },
+  {
+   "t": "The Loch Café and Games",
+   "place": "Coffee shop near 18th Avenue East",
+   "q": "The Loch Cafe and Games, 318 N 18th Ave E, Duluth, MN",
+   "blurb": "Coffee, tea and baked goods in a shop full of board games you can borrow and play. They also hold themed afternoon teas.",
+   "url": "https://thelochcafe.ludus.com/",
+   "phone": ""
+  },
+  {
+   "t": "Whole Foods Co-op",
+   "place": "Two grocery stores: Hillside and Denfeld",
+   "q": "Whole Foods Co-op, 610 E 4th St, Duluth, MN",
+   "blurb": "The co-op runs small cooking and craft classes, some free. New ones show up on this page as they are announced.",
+   "url": "https://wholefoods.coop/classes",
+   "phone": "218-728-0884"
+  }
+ ],
+ "help": [
+  {
+   "group": "Sewing and making",
+   "t": "Costume shop at the Duluth Playhouse",
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "blurb": "Help sew, sort and care for the costumes for every show. You work alongside the costume crew. Ask at the box office or call.",
+   "url": "https://duluthplayhouse.org/about/workwithus/costume-shop-volunteer",
+   "phone": "218-733-7555"
+  },
+  {
+   "group": "Sewing and making",
+   "t": "Usher at the Playhouse",
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "blurb": "Greet people and help them find their seats, then stay and watch the show for free.",
+   "url": "https://duluthplayhouse.org/about/workwithus/usher",
+   "phone": "218-733-7555"
+  },
+  {
+   "group": "Feeding people",
+   "t": "CHUM",
+   "place": "Downtown, 102 West 2nd Street",
+   "q": "CHUM, 102 W 2nd St, Duluth, MN",
+   "blurb": "Serve meals, help at the food shelf, or join a group project on the second Saturday of the month. You can walk in and ask, or call. The food shelf runs in the mornings.",
+   "url": "https://www.chumduluth.org/",
+   "phone": "218-727-2391"
+  },
+  {
+   "group": "Feeding people",
+   "t": "Damiano Center kitchen",
+   "place": "206 West 4th Street",
+   "q": "Damiano Center, 206 W 4th St, Duluth, MN",
+   "blurb": "Help cook and serve meals in the community kitchen. A good fit if you like to cook.",
+   "url": "https://www.damianocenter.org/volunteer",
+   "phone": ""
+  },
+  {
+   "group": "Feeding people",
+   "t": "Second Harvest Northland",
+   "place": "Food bank in Duluth",
+   "q": "",
+   "blurb": "Sort and pack food with a small crew. One shift at a time, no long commitment.",
+   "url": "https://secondharvestnorthland.org",
+   "phone": ""
+  },
+  {
+   "group": "Feeding people",
+   "t": "Salvation Army lunch program",
+   "place": "Duluth",
+   "q": "Salvation Army, Duluth, MN",
+   "blurb": "Help prepare and serve the hot lunch, or stock the food shelf. Call to ask what they need this week.",
+   "url": "https://centralusa.salvationarmy.org/northern/Duluth/volunteer/",
+   "phone": "218-722-7934"
+  },
+  {
+   "group": "Books",
+   "t": "Help at the Holiday Book Flood",
+   "place": "The Depot, Saturday, December 19",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "blurb": "The library needs people to help set up and run its winter book party. There are three shift times to choose from.",
+   "url": "https://duluthlibrary.org/support-us/volunteer",
+   "phone": "218-730-4200"
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Duluth city parks",
+   "place": "Parks all over town",
+   "q": "",
+   "blurb": "The city's park volunteers keep trails and parks cared for. In past winters, Snow Stompers have packed walking trails on snowshoes after each snowfall. Call and ask what is running now.",
+   "url": "https://duluthmn.gov/parks/volunteer/volunteer-information/",
+   "phone": "218-730-4343"
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Animal Allies",
+   "place": "Animal shelter in Duluth",
+   "q": "Animal Allies Humane Society, Duluth, MN",
+   "blurb": "The shelter looks for people to walk dogs and keep the cats company.",
+   "url": "",
+   "phone": ""
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Bentleyville helpers",
+   "place": "Bayfront Festival Park, evenings through December 26",
+   "q": "Bentleyville Tour of Lights, 700 W Railroad St, Duluth, MN",
+   "blurb": "Hand out cocoa, cookies and popcorn and greet families at the lights. You pick the night. Sign up on their website.",
+   "url": "https://www.bentleyvilleusa.org/volunteer/",
+   "phone": ""
+  },
+  {
+   "group": "Not sure where to start?",
+   "t": "Northland Volunteer Center",
+   "place": "They match you by phone or online",
+   "q": "",
+   "blurb": "Tell them what you like to do and when you are free, and they connect you with a place that fits.",
+   "url": "https://www.aeoa.org/get-involved/volunteer/",
+   "phone": ""
+  },
+  {
+   "group": "Not sure where to start?",
+   "t": "United Way volunteer list",
+   "place": "Head of the Lakes United Way, downtown",
+   "q": "Head of the Lakes United Way, 314 W Superior St, Duluth, MN",
+   "blurb": "A running list of local places asking for help right now.",
+   "url": "https://hlunitedwayvolunteer.galaxydigital.com/",
+   "phone": ""
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Around Duluth</title>
+<meta name="description" content="Things to do around Duluth, Minnesota: books, arts and crafts, music, markets and ways to help out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: three big tabs (list, calendar, lend a hand); one calm column; every card ends in big plain buttons. */
+:root{
+  --bg:#f1f5f7;
+  --surface:#ffffff;
+  --ink:#13232d;
+  --muted:#465a68;
+  --line:#cbd7df;
+  --accent:#0d5874;
+  --accent-ink:#ffffff;
+  --free:#1b6943;
+  --free-bg:#e2f3ea;
+  --morn:#8a4b08;
+  --morn-bg:#fbeed6;
+  --font-display:"Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:"Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0e1920; --surface:#17252e; --ink:#eaf1f5; --muted:#abbcc8; --line:#2d3f4b;
+    --accent:#74c7e3; --accent-ink:#06222d; --free:#86d6ab; --free-bg:#16392a;
+    --morn:#f0c27a; --morn-bg:#3a2a10;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e1920; --surface:#17252e; --ink:#eaf1f5; --muted:#abbcc8; --line:#2d3f4b;
+  --accent:#74c7e3; --accent-ink:#06222d; --free:#86d6ab; --free-bg:#16392a;
+  --morn:#f0c27a; --morn-bg:#3a2a10;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-body); font-size:19px; line-height:1.5}
+.wrap{max-width:760px; margin:0 auto; padding:20px 18px 56px}
+h1,h2,h3{font-family:var(--font-display); font-weight:600; line-height:1.15; margin:0; text-wrap:balance}
+h1{font-size:40px; letter-spacing:-0.01em}
+h2{font-size:28px}
+h3{font-size:24px}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--accent); outline-offset:3px}
+[hidden]{display:none !important}
+
+header.top{padding:12px 0 16px; display:flex; flex-direction:column; gap:6px}
+.today-line{font-size:21px; color:var(--muted)}
+.how{font-size:18px; color:var(--muted)}
+
+.tabs{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding-bottom:18px; border-bottom:2px solid var(--line)}
+.tabs button{
+  font-weight:700; font-size:19px; min-height:60px; padding:8px 6px; border-radius:12px; cursor:pointer;
+  border:2px solid var(--accent); background:var(--surface); color:var(--accent);
+}
+.tabs button[aria-pressed="true"]{background:var(--accent); color:var(--accent-ink)}
+
+.filters{display:flex; flex-wrap:wrap; gap:10px; padding:18px 0 4px}
+.filters button{
+  font-weight:700; font-size:18px; min-height:50px; padding:8px 16px; border-radius:25px;
+  border:2px solid var(--line); background:var(--surface); cursor:pointer;
+}
+.filters button[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:var(--bg)}
+
+section{display:flex; flex-direction:column; gap:14px; padding-top:26px}
+.day-head{display:flex; flex-direction:column; gap:2px; padding-top:22px}
+.rel{font-weight:700; color:var(--accent); font-size:18px; text-transform:uppercase; letter-spacing:.04em}
+.list{display:flex; flex-direction:column; gap:14px}
+
+.card{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px}
+.tags{display:flex; flex-wrap:wrap; gap:8px}
+.tag{font-size:16px; font-weight:700; padding:3px 10px; border-radius:8px; border:1px solid var(--line); color:var(--muted)}
+.tag.free{background:var(--free-bg); color:var(--free); border-color:transparent}
+.tag.morn{background:var(--morn-bg); color:var(--morn); border-color:transparent}
+.facts{display:grid; grid-template-columns:auto 1fr; gap:4px 12px; margin:0}
+.facts dt{font-weight:700; color:var(--muted)}
+.facts dd{margin:0}
+.note{color:var(--muted); font-size:18px; border-left:4px solid var(--line); padding-left:12px}
+.actions{display:flex; flex-wrap:wrap; gap:10px; padding-top:4px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; text-align:center;
+  min-height:54px; padding:10px 18px; border-radius:12px; flex:1 1 150px;
+  font-weight:700; font-size:19px; text-decoration:none;
+  border:2px solid var(--accent); color:var(--accent); background:transparent;
+}
+.btn.primary{background:var(--accent); color:var(--accent-ink)}
+.more{
+  font-weight:700; font-size:20px; min-height:60px; width:100%; margin-top:22px; border-radius:12px;
+  border:2px solid var(--accent); background:var(--surface); color:var(--accent); cursor:pointer;
+}
+.empty{background:var(--surface); border:1px dashed var(--line); border-radius:14px; padding:18px; color:var(--muted)}
+.divider{border:0; border-top:2px solid var(--line); margin:36px 0 0}
+
+/* calendar */
+.cal-head{display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:22px}
+.cal-head button{
+  font-weight:700; font-size:18px; min-height:52px; min-width:92px; padding:8px 12px; border-radius:12px;
+  border:2px solid var(--accent); background:var(--surface); color:var(--accent); cursor:pointer;
+}
+.cal-head button:disabled{border-color:var(--line); color:var(--line); cursor:default}
+.dow, .grid{display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:6px}
+.dow{padding-top:14px; font-weight:700; color:var(--muted); font-size:16px; text-align:center}
+.grid{padding-top:6px}
+.cell{
+  min-width:0; min-height:104px; padding:6px; border-radius:10px; text-align:left; cursor:pointer;
+  border:1px solid var(--line); background:var(--surface);
+  display:flex; flex-direction:column; gap:3px; align-items:stretch;
+}
+.cell.blank{border:0; background:transparent; cursor:default}
+.cell.past{opacity:.45}
+.cell.today .num{background:var(--accent); color:var(--accent-ink)}
+.cell.sel{border:3px solid var(--accent); padding:4px}
+.num{font-weight:700; font-size:18px; align-self:flex-start; min-width:30px; text-align:center; border-radius:15px; padding:0 6px}
+.chip{font-size:13px; line-height:1.25; padding:2px 5px; border-radius:5px; background:var(--bg); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.chip.morn{background:var(--morn-bg); color:var(--morn)}
+.chip.extra{background:transparent; color:var(--muted); font-weight:700}
+.count{display:none; font-weight:700; font-size:15px; color:var(--accent); text-align:center}
+.key{font-size:17px; color:var(--muted); padding-top:10px}
+.key .chip{display:inline-block; font-size:15px}
+
+.group-head{padding-top:18px}
+footer{padding-top:32px; color:var(--muted); font-size:17px; display:flex; flex-direction:column; gap:8px}
+
+@media (max-width:600px){
+  h1{font-size:34px}
+  .tabs button{font-size:17px}
+  .facts{grid-template-columns:1fr}
+  .facts dt{padding-top:4px}
+  .cell{min-height:62px; align-items:center; padding:5px 2px}
+  .cell.sel{padding:3px 0}
+  .num{align-self:center}
+  .chip{display:none}
+  .key .chip{display:inline-block}
+  .count{display:block}
+  .dow{font-size:14px}
+  .cal-head button{min-width:76px}
+  .cal-head h2{font-size:23px; text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Around Duluth</h1>
+    <p class="today-line" id="todayLine"></p>
+  </header>
+
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" id="tab-list" data-view="list" aria-pressed="true">List</button>
+    <button type="button" id="tab-calendar" data-view="calendar" aria-pressed="false">Calendar</button>
+    <button type="button" id="tab-help" data-view="help" aria-pressed="false">Lend a hand</button>
+  </nav>
+
+  <p class="empty" id="loadMsg" style="margin-top:20px">Loading the list…</p>
+
+  <div id="filtersWrap" hidden>
+    <div class="filters" id="filters" role="group" aria-label="Show only"></div>
+  </div>
+
+  <!-- LIST -->
+  <div id="view-list" hidden>
+    <p class="how" style="padding-top:10px">Pick something that sounds good. Tap <strong>Directions</strong> for a map, or <strong>Call</strong> to ask a question first.</p>
+    <section id="nowSection" aria-labelledby="nowHead">
+      <h2 id="nowHead">Going on now</h2>
+      <div class="list" id="nowList"></div>
+    </section>
+    <div id="days"></div>
+    <button class="more" id="moreBtn" type="button">Show later dates</button>
+    <hr class="divider">
+    <section aria-labelledby="placesHead">
+      <h2 id="placesHead">Stop in any day</h2>
+      <p class="how">No ticket, no schedule. Walk in when you feel like it.</p>
+      <div class="list" id="placesList"></div>
+    </section>
+  </div>
+
+  <!-- CALENDAR -->
+  <div id="view-calendar" hidden>
+    <div class="cal-head">
+      <button type="button" id="prevMonth">Back</button>
+      <h2 id="monthName"></h2>
+      <button type="button" id="nextMonth">Next</button>
+    </div>
+    <div class="dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="grid" id="grid"></div>
+    <p class="key">Tap a day to see what is on. <span class="chip morn">Tan</span> means it starts in the morning.</p>
+    <div id="dayPanel"></div>
+  </div>
+
+  <!-- LEND A HAND -->
+  <div id="view-help" hidden>
+    <section aria-labelledby="helpHead">
+      <h2 id="helpHead">Lend a hand</h2>
+      <p class="how">Places that are glad to have one more person. Most ask for a couple of hours at a time. Calling is the quickest way to start.</p>
+    </section>
+    <div id="helpList"></div>
+  </div>
+
+  <footer>
+    <p>Times and prices can change. Check the website or call before you go.</p>
+    <p id="updated"></p>
+  </footer>
+</div>
+
+<script>
+/* The page reads events.json from the same folder. Edit curated.json and run update.py to change what shows here. */
+var CATS = [["all","Everything"],["morning","Mornings"],["free","Free"],["meet","Meet people"],["books","Books"],["make","Arts and crafts"],["music","Music and theater"],["out","Markets and outdoors"],["food","Food"]];
+var CAT_LABEL = {books:"Books", make:"Arts and crafts", music:"Music and theater", out:"Markets and outdoors", food:"Food", meet:"Meet people"};
+var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+var SOON_DAYS = 7;
+
+var DATA = {events:[], places:[], help:[], updated:""};
+var ALL = [];            // every dated occurrence from today on, sorted
+var view = "list", filter = "all", showAll = false;
+var calY, calM, selDay;
+
+function pad(n){ return (n < 10 ? "0" : "") + n; }
+function toStr(d){ return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function parse(s){ var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+function longDate(s){ var d = parse(s); return DAYS[d.getDay()] + ", " + MONTHS[d.getMonth()] + " " + d.getDate(); }
+function shortDate(s){ var d = parse(s); return MONTHS[d.getMonth()] + " " + d.getDate(); }
+function daysBetween(a, b){ return Math.round((parse(b) - parse(a)) / 86400000); }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function $(id){ return document.getElementById(id); }
+
+var today = toStr(new Date());
+
+function isMorning(o){ return !!o.start && o.start < "12:00"; }
+function matchEvent(e){
+  if (filter === "all" || filter === "morning") return true;
+  if (filter === "free") return !!e.free;
+  return e.cat === filter;
+}
+function matchOcc(o){
+  if (filter === "morning") return isMorning(o);
+  return matchEvent(o.e);
+}
+function matchRun(e){
+  if (filter === "morning") return false;
+  return matchEvent(e);
+}
+
+function buildOccurrences(){
+  var out = [];
+  DATA.events.forEach(function(e){
+    (e.on || []).forEach(function(o){ out.push({e:e, date:o[0], time:o[1], start:o[2] || ""}); });
+    if (e.weekly){
+      var d = parse(e.weekly.from), end = parse(e.weekly.to);
+      while (d <= end){
+        if (d.getDay() === e.weekly.dow) out.push({e:e, date:toStr(d), time:e.weekly.time, start:e.weekly.start || ""});
+        d.setDate(d.getDate() + 1);
+      }
+    }
+    if (e.run && e.run.from > today){
+      out.push({e:e, date:e.run.from, time:"Opening day. Runs through " + shortDate(e.run.to) + ". " + e.run.time, start:"23:00"});
+    }
+  });
+  ALL = out.filter(function(o){ return o.date >= today; }).sort(function(a, b){
+    var x = a.date + (a.start || "24:00"), y = b.date + (b.start || "24:00");
+    return x < y ? -1 : x > y ? 1 : 0;
+  });
+}
+function runsOn(date){
+  return DATA.events.filter(function(e){ return e.run && e.run.from <= date && e.run.to >= date && matchRun(e); });
+}
+
+function actions(x){
+  var h = '<div class="actions">';
+  if (x.q) h += '<a class="btn primary" href="https://maps.apple.com/?daddr=' + encodeURIComponent(x.q) + '">Directions</a>';
+  if (x.url) h += '<a class="btn" href="' + esc(x.url) + '">Website</a>';
+  if (x.phone) h += '<a class="btn" href="tel:' + String(x.phone).replace(/[^0-9]/g, "") + '">Call ' + esc(x.phone) + '</a>';
+  return h + '</div>';
+}
+function eventCard(e, when, morning){
+  var h = '<article class="card"><div class="tags">';
+  if (morning) h += '<span class="tag morn">Morning</span>';
+  if (e.free) h += '<span class="tag free">Free</span>';
+  h += '<span class="tag">' + (CAT_LABEL[e.cat] || "Things to do") + '</span></div>';
+  h += '<h3>' + esc(e.t) + '</h3><p>' + esc(e.blurb) + '</p>';
+  h += '<dl class="facts"><dt>When</dt><dd>' + esc(when) + '</dd>';
+  h += '<dt>Where</dt><dd>' + esc(e.place) + '</dd>';
+  h += '<dt>Cost</dt><dd>' + esc(e.cost) + '</dd></dl>';
+  if (e.note) h += '<p class="note">' + esc(e.note) + '</p>';
+  return h + actions(e) + '</article>';
+}
+function placeCard(p){
+  return '<article class="card"><h3>' + esc(p.t) + '</h3><p><strong>' + esc(p.place) + '</strong></p><p>' + esc(p.blurb) + '</p>' + actions(p) + '</article>';
+}
+function relLabel(date){
+  var n = daysBetween(today, date);
+  if (n === 0) return "Today";
+  if (n === 1) return "Tomorrow";
+  if (n < 7) return "This " + DAYS[parse(date).getDay()];
+  return "";
+}
+
+/* ---------- list ---------- */
+function renderList(){
+  var now = runsOn(today);
+  $("nowSection").hidden = now.length === 0;
+  $("nowList").innerHTML = now.map(function(e){ return eventCard(e, "Now through " + shortDate(e.run.to) + ". " + e.run.time, false); }).join("");
+
+  var occ = ALL.filter(matchOcc);
+  var later = occ.filter(function(o){ return daysBetween(today, o.date) > SOON_DAYS; }).length;
+  var shown = showAll ? occ : occ.filter(function(o){ return daysBetween(today, o.date) <= SOON_DAYS; });
+  if (!shown.length && occ.length){ shown = occ; later = 0; }
+
+  var html = "", last = "";
+  shown.forEach(function(o){
+    if (o.date !== last){
+      if (last) html += "</div>";
+      var rel = relLabel(o.date);
+      html += '<div class="day-head">' + (rel ? '<span class="rel">' + rel + '</span>' : "") + '<h2>' + longDate(o.date) + '</h2></div><div class="list">';
+      last = o.date;
+    }
+    html += eventCard(o.e, o.time, isMorning(o));
+  });
+  if (last) html += "</div>";
+  if (!occ.length && !now.length) html = '<p class="empty" style="margin-top:22px">Nothing in this group right now. Tap Everything to see the whole list.</p>';
+  $("days").innerHTML = html;
+  $("moreBtn").hidden = showAll || later === 0;
+}
+
+/* ---------- calendar ---------- */
+function monthBounds(){
+  var t = parse(today), lastDate = ALL.length ? ALL[ALL.length - 1].date : today, l = parse(lastDate);
+  return {minY:t.getFullYear(), minM:t.getMonth(), maxY:l.getFullYear(), maxM:l.getMonth()};
+}
+function renderCalendar(){
+  var b = monthBounds();
+  $("monthName").textContent = MONTHS[calM] + " " + calY;
+  $("prevMonth").disabled = (calY === b.minY && calM === b.minM);
+  $("nextMonth").disabled = (calY === b.maxY && calM === b.maxM);
+
+  var byDay = {};
+  ALL.filter(matchOcc).forEach(function(o){ (byDay[o.date] = byDay[o.date] || []).push(o); });
+
+  var first = new Date(calY, calM, 1), count = new Date(calY, calM + 1, 0).getDate(), html = "";
+  for (var i = 0; i < first.getDay(); i++) html += '<div class="cell blank"></div>';
+  for (var d = 1; d <= count; d++){
+    var ds = calY + "-" + pad(calM + 1) + "-" + pad(d), list = byDay[ds] || [];
+    var cls = "cell" + (ds < today ? " past" : "") + (ds === today ? " today" : "") + (ds === selDay ? " sel" : "");
+    var label = longDate(ds) + ", " + (list.length ? list.length + (list.length === 1 ? " thing" : " things") + " listed" : "nothing listed");
+    html += '<button type="button" class="' + cls + '" data-date="' + ds + '" aria-label="' + label + '"><span class="num">' + d + '</span>';
+    list.slice(0, 2).forEach(function(o){ html += '<span class="chip' + (isMorning(o) ? " morn" : "") + '">' + esc(o.e.t) + '</span>'; });
+    if (list.length > 2) html += '<span class="chip extra">+' + (list.length - 2) + ' more</span>';
+    if (list.length) html += '<span class="count">' + list.length + '</span>';
+    html += '</button>';
+  }
+  $("grid").innerHTML = html;
+
+  var dayList = byDay[selDay] || [], runs = selDay >= today ? runsOn(selDay) : [];
+  var p = '<div class="day-head"><span class="rel">' + (relLabel(selDay) || "Selected day") + '</span><h2>' + longDate(selDay) + '</h2></div><div class="list">';
+  dayList.forEach(function(o){ p += eventCard(o.e, o.time, isMorning(o)); });
+  if (!dayList.length) p += '<p class="empty">' + (selDay < today ? "This day has passed." : "Nothing listed for this day" + (filter === "all" ? "." : " in this group.")) + '</p>';
+  p += '</div>';
+  if (runs.length){
+    p += '<div class="day-head"><h2>Also open this day</h2></div><div class="list">';
+    runs.forEach(function(e){ p += eventCard(e, "Through " + shortDate(e.run.to) + ". " + e.run.time, false); });
+    p += '</div>';
+  }
+  $("dayPanel").innerHTML = p;
+}
+function pickDefaultDay(){
+  var prefix = calY + "-" + pad(calM + 1) + "-";
+  if (today.indexOf(prefix) === 0){ selDay = today; return; }
+  var hit = ALL.filter(matchOcc).filter(function(o){ return o.date.indexOf(prefix) === 0; })[0];
+  selDay = hit ? hit.date : prefix + "01";
+}
+
+/* ---------- lend a hand ---------- */
+function renderHelp(){
+  var html = "", last = null;
+  DATA.help.forEach(function(h){
+    var g = h.group || "";
+    if (g !== last){
+      if (last !== null) html += "</div>";
+      html += '<div class="day-head group-head"><h2>' + esc(g) + '</h2></div><div class="list">';
+      last = g;
+    }
+    html += placeCard(h);
+  });
+  if (last !== null) html += "</div>";
+  $("helpList").innerHTML = html;
+}
+
+/* ---------- shell ---------- */
+function render(){
+  ["list","calendar","help"].forEach(function(v){
+    $("view-" + v).hidden = view !== v;
+    $("tab-" + v).setAttribute("aria-pressed", view === v ? "true" : "false");
+  });
+  $("filtersWrap").hidden = view === "help";
+  Array.prototype.forEach.call(document.querySelectorAll("#filters button"), function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-cat") === filter ? "true" : "false");
+  });
+  if (view === "list") renderList();
+  if (view === "calendar") renderCalendar();
+}
+function viewFromHash(){
+  var h = (location.hash || "").replace("#", "");
+  return h === "calendar" ? "calendar" : h === "lend-a-hand" ? "help" : "list";
+}
+function start(){
+  buildOccurrences();
+  var t = parse(today);
+  calY = t.getFullYear(); calM = t.getMonth(); selDay = today;
+  $("loadMsg").hidden = true;
+  if (DATA.updated) $("updated").textContent = "List updated " + shortDate(DATA.updated) + ", " + parse(DATA.updated).getFullYear() + ".";
+  $("filters").innerHTML = CATS.map(function(c){
+    return '<button type="button" id="filter-' + c[0] + '" data-cat="' + c[0] + '" aria-pressed="false">' + c[1] + '</button>';
+  }).join("");
+  $("placesList").innerHTML = DATA.places.map(placeCard).join("");
+  renderHelp();
+  view = viewFromHash();
+  render();
+}
+
+$("todayLine").textContent = (function(){ var t = parse(today); return "Today is " + DAYS[t.getDay()] + ", " + MONTHS[t.getMonth()] + " " + t.getDate() + "."; })();
+
+document.querySelector(".tabs").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if (!b) return;
+  view = b.getAttribute("data-view");
+  try { history.replaceState(null, "", view === "calendar" ? "#calendar" : view === "help" ? "#lend-a-hand" : location.pathname + location.search); } catch (e) {}
+  render();
+  window.scrollTo(0, 0);
+});
+window.addEventListener("hashchange", function(){ view = viewFromHash(); render(); });
+$("filters").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if (!b) return;
+  filter = b.getAttribute("data-cat"); render();
+});
+$("moreBtn").addEventListener("click", function(){ showAll = true; render(); });
+$("prevMonth").addEventListener("click", function(){ calM--; if (calM < 0){ calM = 11; calY--; } pickDefaultDay(); render(); });
+$("nextMonth").addEventListener("click", function(){ calM++; if (calM > 11){ calM = 0; calY++; } pickDefaultDay(); render(); });
+$("grid").addEventListener("click", function(ev){
+  var c = ev.target.closest("button.cell"); if (!c) return;
+  selDay = c.getAttribute("data-date"); render();
+  var panel = $("dayPanel"), top = panel.getBoundingClientRect().top;
+  if (top > window.innerHeight - 160) panel.scrollIntoView({block:"start"});
+});
+
+fetch("events.json", {cache:"no-store"})
+  .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(function(d){ DATA = d; start(); })
+  .catch(function(){ $("loadMsg").textContent = "The list did not load. Check the internet connection, then close this page and open it again."; });
+</script>
+</body>
+</html>

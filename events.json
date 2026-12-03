@@ -1,0 +1,1554 @@
+{
+ "updated": "2026-12-03",
+ "events": [
+  {
+   "t": "Bentleyville Tour of Lights",
+   "cat": "out",
+   "free": true,
+   "run": {
+    "from": "2026-12-01",
+    "to": "2026-12-26",
+    "time": "Every night. 5 to 9 pm Sunday through Thursday, 5 to 10 pm Friday and Saturday."
+   },
+   "place": "Bayfront Festival Park",
+   "q": "Bentleyville Tour of Lights, 700 W Railroad St, Duluth, MN",
+   "cost": "Free to walk in. Parking is $12, or $10 in cash.",
+   "blurb": "A long walk through millions of holiday lights by the harbor, with bonfires and hot cocoa along the way.",
+   "note": "Dress warm. It is all outdoors.",
+   "url": "https://www.bentleyvilleusa.org/"
+  },
+  {
+   "t": "Christmas at Glensheen Mansion",
+   "cat": "out",
+   "run": {
+    "from": "2026-11-27",
+    "to": "2027-01-03",
+    "time": "Daytime tours most days. Candlelight evenings 5 to 8 pm on Fridays, Saturdays and Sundays through December 27."
+   },
+   "place": "Glensheen Mansion, on the lake",
+   "q": "Glensheen Mansion, 3300 London Rd, Duluth, MN",
+   "cost": "Ticket needed. Buy online or call.",
+   "blurb": "The old lakeside mansion, every room decorated for Christmas. You walk through at your own pace.",
+   "note": "Closed some holidays. Check the day you want.",
+   "url": "https://glensheen.org/",
+   "phone": "888-454-4536"
+  },
+  {
+   "t": "A Christmas Story: The Musical",
+   "cat": "music",
+   "run": {
+    "from": "2026-12-04",
+    "to": "2026-12-20",
+    "time": "Evening shows at 7:30 pm. Weekend afternoon shows at 2 pm."
+   },
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Playhouse puts the well-loved Christmas movie on stage, with songs.",
+   "url": "https://duluthplayhouse.org/",
+   "phone": "218-733-7555"
+  },
+  {
+   "t": "Emma, the Jane Austen play",
+   "cat": "music",
+   "run": {
+    "from": "2027-01-22",
+    "to": "2027-01-31",
+    "time": "Opening night is 7:30 pm on Friday, January 22. Check the other showtimes."
+   },
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "Jane Austen's matchmaking comedy, on stage at the Duluth Playhouse.",
+   "url": "https://duluthplayhouse.org/",
+   "phone": "218-733-7555"
+  },
+  {
+   "t": "Creating in Community: open art time",
+   "cat": "make",
+   "weekly": {
+    "dow": 2,
+    "from": "2026-12-08",
+    "to": "2027-01-26",
+    "time": "10 am to 1 pm, every Tuesday",
+    "start": "10:00"
+   },
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$10 suggested donation.",
+   "blurb": "A relaxed morning of making art at a table with other people. Bring a project or start something new. No experience needed.",
+   "note": "It may skip a week around Christmas and New Year's. Check first those weeks.",
+   "url": "https://www.zeffy.com/en-US/ticketing/creating-in-community"
+  },
+  {
+   "t": "Free community dinner",
+   "cat": "food",
+   "free": true,
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-09",
+    "to": "2027-01-27",
+    "time": "5 to 6 pm, every Wednesday",
+    "start": "17:00"
+   },
+   "place": "Salem Covenant Church, in West Duluth",
+   "q": "Salem Covenant Church, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A sit-down supper that anyone can come to. Just show up.",
+   "note": "A Bible study follows for those who want it. It may pause over the holidays.",
+   "url": "https://www.perfectduluthday.com/duluth-events/"
+  },
+  {
+   "t": "Julebyen: Scandinavian Christmas village",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "9 am to 3 pm",
+     "09:00"
+    ],
+    [
+     "2026-12-06",
+     "9 am to 3 pm",
+     "09:00"
+    ]
+   ],
+   "place": "Knife River, about 20 minutes up the North Shore",
+   "q": "Knife River Recreation Center, Knife River, MN",
+   "cost": "Free to walk around.",
+   "blurb": "A small outdoor holiday market with Scandinavian food, crafts and music, right in the village of Knife River.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Duluth Winter Village",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "10 am to 4 pm",
+     "10:00"
+    ],
+    [
+     "2026-12-06",
+     "10 am to 4 pm",
+     "10:00"
+    ]
+   ],
+   "place": "Outside the DECC, on Harbor Drive",
+   "q": "DECC, 350 Harbor Dr, Duluth, MN",
+   "cost": "Free to walk around.",
+   "blurb": "Dozens of local shops set up in little wooden cabins by the harbor. Good for gifts and a warm drink.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Solo string concert at the library",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-05",
+     "1 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Duluth Public Library, downtown",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Sara Pajunen plays classical, folk and her own music on violin and a ten-string Nordic fiddle.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Symphony: The Heart of the Holidays",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-05",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Superior Symphony Orchestra's holiday concert.",
+   "url": "https://dsso.com/",
+   "phone": "218-623-3776"
+  },
+  {
+   "t": "Gag Me With a Spoon: a night of true stories",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-05",
+     "7 pm. Doors open at 6:30.",
+     "19:00"
+    ]
+   ],
+   "place": "Zeitgeist, downtown",
+   "q": "Zeitgeist Arts, 222 E Superior St, Duluth, MN",
+   "cost": "$20.",
+   "blurb": "Local people tell personal stories on stage, some funny and some moving, with a little music. In its 13th year.",
+   "url": "https://zeitgeistarts.com/theater/",
+   "phone": "218-336-1414"
+  },
+  {
+   "t": "Learn to play Wingspan",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2026-12-08",
+     "5:30 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Duluth Public Library. Call to ask which branch.",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The library teaches Wingspan, a gentle board game about birds, to a small group of adults.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "The Nutcracker: A Duluth Tale",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-11",
+     "7 pm",
+     "19:00"
+    ],
+    [
+     "2026-12-12",
+     "3 pm",
+     "15:00"
+    ],
+    [
+     "2026-12-13",
+     "3 pm",
+     "15:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Minnesota Ballet's Nutcracker, set in Duluth, with lumberjacks and snowflakes.",
+   "url": "https://visitduluth.com/events/calendar/"
+  },
+  {
+   "t": "Explore Vegan",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "10:30 am",
+     "10:30"
+    ]
+   ],
+   "place": "Duluth Public Library. Call to ask which branch.",
+   "q": "Mount Royal Branch Library, 105 Mount Royal Shopping Circle, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A monthly library get-together about plant-based cooking and eating.",
+   "note": "In past years it met at the Mt. Royal branch. Call to confirm.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4290"
+  },
+  {
+   "t": "West Duluth Book Club",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "3:45 to 4:45 pm",
+     "15:45"
+    ],
+    [
+     "2027-01-15",
+     "3:45 to 4:45 pm",
+     "15:45"
+    ]
+   ],
+   "place": "West Duluth Branch Library",
+   "q": "West Duluth Branch Library, 5830 Grand Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A friendly library book club that meets once a month. New people are always welcome.",
+   "note": "Call the library to ask which book they are reading this month.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4280"
+  },
+  {
+   "t": "Holiday Book Flood at the Depot",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2026-12-19",
+     "Starts mid-morning. Last year it ran 10 am to 2 pm.",
+     "10:00"
+    ]
+   ],
+   "place": "The Depot, downtown",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The library's winter reading party, borrowed from Iceland, where people give each other books and read together. In past years there were free books, music and coffee.",
+   "note": "Call the library to confirm this year's hours.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Mt. Royal Book Club",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-06",
+     "3 to 4 pm",
+     "15:00"
+    ]
+   ],
+   "place": "Mt. Royal Branch Library",
+   "q": "Mount Royal Branch Library, 105 Mount Royal Shopping Circle, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A library book club that meets the first Wednesday of each month. New people are always welcome.",
+   "note": "Call the library to ask which book they are reading this month.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4290"
+  },
+  {
+   "t": "Symphony: Across the Sea",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-23",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Superior Symphony plays Beethoven, Brahms and a piece called Sea Portraits.",
+   "url": "https://dsso.com/concert/across-the-sea/",
+   "phone": "218-623-3776"
+  },
+  {
+   "t": "Lake Superior Ice Festival",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-29",
+     "Daytime, Friday",
+     "09:00"
+    ],
+    [
+     "2027-01-30",
+     "Daytime, Saturday",
+     "09:00"
+    ]
+   ],
+   "place": "Barker's Island in Superior, just over the bridge",
+   "q": "Barkers Island, Superior, WI",
+   "cost": "Most of it is free.",
+   "blurb": "Ice sculptures, fire pits and winter games on the island. A cheerful reason to get outside in January.",
+   "url": "https://gottabesuperior.com/series/lake-superior-ice-festival-barkers-island-superior/"
+  },
+  {
+   "t": "Sled dog race start",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-31",
+     "Sunday morning",
+     "09:00"
+    ]
+   ],
+   "place": "Duluth. The starting spot is posted on the race website.",
+   "q": "",
+   "cost": "Free to watch.",
+   "blurb": "The John Beargrease Sled Dog Marathon sets off for Two Harbors. Dozens of dog teams leave one at a time.",
+   "note": "The date can move if there is not enough snow.",
+   "url": "https://beargrease.com/"
+  },
+  {
+   "t": "“Wings for Tim” Art Opening",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Duluth Folk School would like to invite you to our art opening for “Wings for Tim,” which will also conclude our events for our 10th anniversary.",
+   "url": "https://duluthfolkschool.org/event/wings-for-tim-art-opening/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-03",
+     "5:30 to 7 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Craft a Handbound Leather Journal with Fish Leather Accent",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$83. Sign up ahead. Classes can fill up.",
+   "blurb": "In this class, you will create a leather journal with fish leather accents.",
+   "url": "https://duluthfolkschool.org/event/craft-a-handbound-leather-journal-with-fish-leather-accent/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-04",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Making Potato Lefse",
+   "cat": "food",
+   "free": false,
+   "place": "First Lutheran Church",
+   "q": "First Lutheran Church, 1100 E Superior Street, Duluth, MN",
+   "cost": "$51. Sign up ahead. Classes can fill up.",
+   "blurb": "Join us to learn the art of making potato lefse, the soft Norwegian flatbread!",
+   "url": "https://duluthfolkschool.org/event/making-potato-lefse-december-4/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-04",
+     "6 to 8 pm",
+     "18:00"
+    ],
+    [
+     "2026-12-11",
+     "6 to 8 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Fika & Fiber",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
+   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-05/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-05",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-12",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-19",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-26",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-02",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-09",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-16",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-23",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-30",
+     "8:30 to 9:30 am",
+     "08:30"
+    ]
+   ]
+  },
+  {
+   "t": "Starry Night: Glassine Paper Stars",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$68. Sign up ahead. Classes can fill up.",
+   "blurb": "If you’ve ever seen complex folded paper stars or snowflakes hanging in someone’s window and wondered how they did it, now’s your chance to learn.",
+   "url": "https://duluthfolkschool.org/event/starry-night-glassine-paper-stars/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-05",
+     "10 am to 1 pm",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "t": "Creepmas Parade",
+   "cat": "out",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The Creepmas Parade is back and we hope you’ll create a costume and join the parade!",
+   "url": "https://duluthfolkschool.org/event/creepmas-parade/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-05",
+     "4 to 7 pm",
+     "16:00"
+    ]
+   ]
+  },
+  {
+   "t": "Old Time Jam Session",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come on down for a free old time music jam session at the Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/old-time-jam-session-2/2026-12-05/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-05",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-19",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-02",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-16",
+     "5 to 7 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Figure Drawing Open Studio – December 2026",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Lincoln Park Building",
+   "q": "DAI Lincoln Park Building, 2229 W. 2nd St., Duluth, MN",
+   "cost": "Free – $65. Sign up ahead.",
+   "blurb": "Sessions are open to all serious artists, from beginner to expert.",
+   "url": "https://duluthart.org/event/figure-drawing-open-studio-december-2026/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-05",
+     "10 am to 12 pm",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "t": "DIY Reusable Holiday Totes",
+   "cat": "make",
+   "free": false,
+   "place": "Whole Foods Co-op – Hillside",
+   "q": "Whole Foods Co-op – Hillside, 610 East 4th. Street, Duluth, MN",
+   "cost": "Check the website for the price.",
+   "blurb": "Get ready for the holiday season with a fun and creative project that is both festive and environmentally friendly.",
+   "url": "https://wholefoods.coop/event/diy-reusable-holiday-totes/",
+   "src": "Whole Foods Co-op",
+   "on": [
+    [
+     "2026-12-05",
+     "9 to 11 am",
+     "09:00"
+    ]
+   ]
+  },
+  {
+   "t": "Woven Cattail Reindeer Ornament",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$46. Sign up ahead. Classes can fill up.",
+   "blurb": "In this hands-on class, students will transform cattail leaves into a charming reindeer ornament, perfect for seasonal decorating or gifting.",
+   "url": "https://duluthfolkschool.org/event/woven-cattail-reindeer-ornament-december-2026/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-06",
+     "9 to 11 am",
+     "09:00"
+    ]
+   ]
+  },
+  {
+   "t": "Learn and Sing Sea Shanties!",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Ahoy me hearties! Come sing sea shanties at Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/learn-and-sing-sea-shanties/2026-12-06/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-06",
+     "3 to 4 pm",
+     "15:00"
+    ],
+    [
+     "2027-01-03",
+     "3 to 4 pm",
+     "15:00"
+    ],
+    [
+     "2027-01-17",
+     "3 to 4 pm",
+     "15:00"
+    ]
+   ]
+  },
+  {
+   "t": "Open Mic",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come share your music! (Or come hear some great local musicians!) If you’d like to play or perform, you can register for a time slot when you arrive.",
+   "url": "https://duluthfolkschool.org/event/open-mic/2026-12-06/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-06",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-13",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-20",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-27",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-03",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-10",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-17",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-24",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-31",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Weekly Afternoon Open Studio",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $10. Sign up ahead.",
+   "blurb": "Bring your own supplies and projects to connect with others while you create.",
+   "url": "https://duluthart.org/event/weekly-afternoon-open-studio-2/2026-12-08/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-08",
+     "12:30 to 3:30 pm",
+     "12:30"
+    ],
+    [
+     "2026-12-15",
+     "12:30 to 3:30 pm",
+     "12:30"
+    ],
+    [
+     "2026-12-22",
+     "12:30 to 3:30 pm",
+     "12:30"
+    ],
+    [
+     "2026-12-29",
+     "12:30 to 3:30 pm",
+     "12:30"
+    ]
+   ]
+  },
+  {
+   "t": "Needle Felted Ornaments",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$46. Sign up ahead. Classes can fill up.",
+   "blurb": "Have you always wanted to try needle felting?",
+   "url": "https://duluthfolkschool.org/event/needle-felted-ornaments/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-09",
+     "5 to 7 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "The Flying Tortoises Run Club",
+   "cat": "out",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Welcome to the club. Everyone is invited!",
+   "url": "https://duluthfolkschool.org/event/the-flying-tortoises-run-club/2026-12-09/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-09",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2026-12-16",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2026-12-23",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2026-12-30",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-06",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-13",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-20",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-27",
+     "6 to 7 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Weekly Creative Studio",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $10. Sign up ahead.",
+   "blurb": "Bring your own supplies and projects to connect with others during this dedicated weekly three-hour creative session.",
+   "url": "https://duluthart.org/event/weekly-creative-studio/2026-12-09/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-09",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-16",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-23",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-30",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Duluth 101",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Duluth 101 is a free lecture series that brings our community together under one roof to hear from regional experts on the unique, fascinating, uplifting (and sometimes…",
+   "url": "https://duluthfolkschool.org/event/duluth-101/2026-12-10/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-10",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-01-14",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Weave a Birch Bark Bird!",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$56. Sign up ahead. Classes can fill up.",
+   "blurb": "This class explores basic weaving techniques, natural properties of birch bark, and sustainable practices for harvesting birch bark.",
+   "url": "https://duluthfolkschool.org/event/weave-a-birch-bark-bird-december-10-2026/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-10",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "The New Standards Holiday Show",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$35 – $72. Ticket needed.",
+   "blurb": "The New Standards Holiday Show has wowed Twin Cities audiences for years.",
+   "url": "https://sacredheartmusic.org/event/the-new-standards-holiday-show/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2026-12-10",
+     "7:30 to 9:30 pm",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "t": "Writers Open Mic",
+   "cat": "books",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "We’re inviting poets, creative writers, and expressive people of all kinds to share their work at our Writers’ Open Mic.",
+   "url": "https://duluthfolkschool.org/event/writers-open-mic/2026-12-11/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-11",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-01-08",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Winter Landscapes with Karen Savage",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "$30 – $80. Sign up ahead.",
+   "blurb": "Winter landscapes have a serene quality that captivates the imagination.",
+   "url": "https://duluthart.org/event/winter-landscapes-with-karen-savage/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-11",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Winter Market",
+   "cat": "out",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "See the website for details.",
+   "url": "https://duluthfolkschool.org/event/winter-market/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-12",
+     "10 am to 3 pm",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "t": "Bluegrass Christmas: Becky & The High 48s",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$20 – $25. Ticket needed.",
+   "blurb": "Celebrate the holidays bluegrass-style. Minnesota bluegrass songstress Becky Schlegel performs Christmas classics with The High 48s at 7 pm Saturday Dec.",
+   "url": "https://sacredheartmusic.org/event/bluegrass-christmas-becky-the-high-48s/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2026-12-12",
+     "7 to 9:30 pm",
+     "19:00"
+    ]
+   ]
+  },
+  {
+   "t": "December Free ArtDAI",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $50. Sign up ahead.",
+   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
+   "url": "https://duluthart.org/event/december-free-artdai/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-12",
+     "1 to 4 pm",
+     "13:00"
+    ]
+   ]
+  },
+  {
+   "t": "Written in the Stars: Make a Star Garland out of Recycled Book Pages",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$44. Sign up ahead. Classes can fill up.",
+   "blurb": "Make a garland and paper chain out of recycled book pages!",
+   "url": "https://duluthfolkschool.org/event/written-in-the-stars-make-a-star-garland-out-of-recycled-book-pages-december-13-2026/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-13",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Banner Making with Lauren Faherty",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "$30 – $80. Sign up ahead.",
+   "blurb": "Join DAI exhibiting fiber artist Lauren Faherty to explore the rich history of banner-making, and its role in social and cultural history.",
+   "url": "https://duluthart.org/event/banner-making-with-lauren-faherty/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-13",
+     "12 to 4 pm",
+     "12:00"
+    ]
+   ]
+  },
+  {
+   "t": "Nerd Nite",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "We are excited to be hosting Nerd Nite this season!",
+   "url": "https://duluthfolkschool.org/event/nerd-nite/2026-12-17/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-17",
+     "6 to 7:30 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Speed Friending",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "SPEED FRIENDING returns at Dovetail Cafe!",
+   "url": "https://duluthfolkschool.org/event/speed-friending/2026-12-18/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-18",
+     "5:45 to 7:30 pm",
+     "17:45"
+    ],
+    [
+     "2027-01-15",
+     "5:45 to 7:30 pm",
+     "17:45"
+    ]
+   ]
+  },
+  {
+   "t": "Community Dance",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Tamarack Dance Association is hosting a folk dance at the Dovetail Cafe/Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/community-dance/2026-12-19/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-19",
+     "7 to 9 pm",
+     "19:00"
+    ],
+    [
+     "2027-01-16",
+     "7 to 9 pm",
+     "19:00"
+    ]
+   ]
+  },
+  {
+   "t": "Shane Nelson album release",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$15 – $20. Ticket needed.",
+   "blurb": "Superior-based singer-songwriter Shane Nelson debuts work from his long awaited second album “The Music Saved My Life” beginning at 6:30 p.m.",
+   "url": "https://sacredheartmusic.org/event/shane-nelson-album-release/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2026-12-19",
+     "6:30 to 10 pm",
+     "18:30"
+    ]
+   ]
+  },
+  {
+   "t": "Holiday Sing-A-Long",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Let’s come together to sing some Christmas carols!",
+   "url": "https://duluthfolkschool.org/event/holiday-sing-a-long/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-20",
+     "3 to 4 pm",
+     "15:00"
+    ]
+   ]
+  },
+  {
+   "t": "Beginner Classic Cross Country Skiing (5 Session Class)",
+   "cat": "out",
+   "free": false,
+   "place": "Duluth Folk School",
+   "q": "Duluth Folk School, Duluth, MN",
+   "cost": "$135. Sign up ahead. Classes can fill up.",
+   "blurb": "This is a 5 session class held on January 4, 11, and 25 and February 1 and 8 This class is for people who are new to classic skiing, who would like a review of the…",
+   "url": "https://duluthfolkschool.org/event/beginner-classic-cross-country-skiing-5-session-class/2027-01-04/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-04",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-11",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-25",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-01",
+     "6 to 7:30 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Beginner Skate Skiing (5 Session Class)",
+   "cat": "out",
+   "free": false,
+   "place": "Duluth Folk School",
+   "q": "Duluth Folk School, Duluth, MN",
+   "cost": "$135. Sign up ahead. Classes can fill up.",
+   "blurb": "This is a 5 session class held on January 6, 13, 20 and 27 and February 3 This class is for people who are new to skate skiing, who would like a review of the basics, or…",
+   "url": "https://duluthfolkschool.org/event/beginner-skate-skiing-5-session-class/2027-01-06/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-06",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-13",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-20",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-27",
+     "6 to 7:30 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Café Scientifique",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Cafe Scientifique Twin Ports is dedicated to creating a more curious, informed, and collaborative society by hosting free monthly public discussions in science,…",
+   "url": "https://duluthfolkschool.org/event/cafe-scientifique/2027-01-07/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-07",
+     "6 to 7:30 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Demystifying Sewing Machines",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$55. Sign up ahead. Classes can fill up.",
+   "blurb": "Discover the secrets of your sewing machine in “Demystifying Sewing Machines,” a hands-on class designed to build your confidence and understanding of this essential tool.",
+   "url": "https://duluthfolkschool.org/event/demystifying-sewing-machines-january-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-13",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "The Last Revel",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$25 – $55. Ticket needed.",
+   "blurb": "Minneapolis-based The Last Revel brings its exciting Americana-folk sound to the beautiful Sacred Heart altar stage at 7:30 pm Thursday, Jan.",
+   "url": "https://sacredheartmusic.org/event/the-last-revel/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2027-01-14",
+     "7:30 to 10 pm",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "t": "Two Day Spoon Carving Workshop",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$261. Sign up ahead. Classes can fill up.",
+   "blurb": "This is a 2 day class held on January 16 and 17, 2027.",
+   "url": "https://duluthfolkschool.org/event/two-day-spoon-carving-workshop/2027-01-16/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-16",
+     "9 am to 4 pm",
+     "09:00"
+    ],
+    [
+     "2027-01-17",
+     "9 am to 4 pm",
+     "09:00"
+    ]
+   ]
+  },
+  {
+   "t": "Beginning Clay with Matt Larson | Winter 2027",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Check the website for the price.",
+   "blurb": "Learn the fundamentals of wheel-thrown pottery using the beginner-friendly C.O.P.S.",
+   "url": "https://duluthart.org/event/beginning-clay-with-matt-larson-winter-2027/2027-01-16/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-01-16",
+     "10:30 am to 1 pm",
+     "10:30"
+    ],
+    [
+     "2027-01-23",
+     "10:30 am to 1 pm",
+     "10:30"
+    ],
+    [
+     "2027-01-30",
+     "10:30 am to 1 pm",
+     "10:30"
+    ]
+   ]
+  },
+  {
+   "t": "Storyfolk",
+   "cat": "books",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Storyfolk is where you tell a story. Each teller gets 5 to 8 minutes.",
+   "url": "https://duluthfolkschool.org/event/storyfolk/2027-01-22/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-22",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Maker’s Meetup",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "An open evening for people who like working with their hands.",
+   "url": "https://duluthfolkschool.org/event/makers-meetup-2/2027-01-23/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-23",
+     "4 to 6 pm",
+     "16:00"
+    ]
+   ]
+  },
+  {
+   "t": "Natural Watercolor Making Workshop",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$85. Sign up ahead. Classes can fill up.",
+   "blurb": "During this class we will dive the process of creating natural watercolors from plant to palette!",
+   "url": "https://duluthfolkschool.org/event/natural-watercolor-making-workshop-january-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-30",
+     "12:30 to 4:30 pm",
+     "12:30"
+    ]
+   ]
+  },
+  {
+   "t": "Duluth Does Eurythmics & Heart",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$15 – $20. Ticket needed.",
+   "blurb": "Sweet dreams are made of this! More than two dozen Twin Ports musicians will pay tribute to British electro duo Eurythmics AND classic rockers Heart by performing their…",
+   "url": "https://sacredheartmusic.org/event/duluth-does-eurythmics-heart/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2027-01-30",
+     "7 to 10 pm",
+     "19:00"
+    ]
+   ]
+  },
+  {
+   "t": "From Rags to Rugs: Let’s Weave a Rag Rug!",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$83. Sign up ahead. Classes can fill up.",
+   "blurb": "During this class, you will build a loom frame and begin weaving on the loom.",
+   "url": "https://duluthfolkschool.org/event/from-rags-to-rugs-lets-weave-a-rag-rug/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-31",
+     "9 am to 12 pm",
+     "09:00"
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "t": "Yarn Harbor",
+   "place": "Yarn shop in Lakeside",
+   "q": "Yarn Harbor, 4629 E Superior St, Duluth, MN",
+   "blurb": "A bright, friendly yarn shop with knitting classes and people who are happy to help. Open 10 to 5 most days, until 8 on Thursdays, 12 to 5 on Sundays.",
+   "url": "https://yarnharborduluth.com/",
+   "phone": "218-724-6432"
+  },
+  {
+   "t": "Zenith Bookstore",
+   "place": "New and used books in West Duluth",
+   "q": "Zenith Bookstore, 318 N Central Ave, Duluth, MN",
+   "blurb": "A cozy independent bookstore. They host author visits and a monthly book club. Ask at the counter.",
+   "url": "https://zenithbookstore.com/",
+   "phone": "218-606-1777"
+  },
+  {
+   "t": "Duluth Public Library",
+   "place": "Main Library, downtown",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "blurb": "Get a library card, borrow books, and pick up the monthly program guide of free classes and book clubs. Everything at the library is free.",
+   "url": "https://duluthlibrary.org/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Zinema, the movie theater at Zeitgeist",
+   "place": "Downtown, next to a cafe",
+   "q": "Zeitgeist Arts, 222 E Superior St, Duluth, MN",
+   "blurb": "A small two-screen theater that shows new and independent films every day, including afternoons.",
+   "url": "https://zeitgeistarts.com/",
+   "phone": "218-336-1414"
+  },
+  {
+   "t": "The Loch Café and Games",
+   "place": "Coffee shop near 18th Avenue East",
+   "q": "The Loch Cafe and Games, 318 N 18th Ave E, Duluth, MN",
+   "blurb": "Coffee, tea and baked goods in a shop full of board games you can borrow and play. They also hold themed afternoon teas.",
+   "url": "https://thelochcafe.ludus.com/",
+   "phone": ""
+  },
+  {
+   "t": "Whole Foods Co-op",
+   "place": "Two grocery stores: Hillside and Denfeld",
+   "q": "Whole Foods Co-op, 610 E 4th St, Duluth, MN",
+   "blurb": "The co-op runs small cooking and craft classes, some free. New ones show up on this page as they are announced.",
+   "url": "https://wholefoods.coop/classes",
+   "phone": "218-728-0884"
+  }
+ ],
+ "help": [
+  {
+   "group": "Sewing and making",
+   "t": "Costume shop at the Duluth Playhouse",
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "blurb": "Help sew, sort and care for the costumes for every show. You work alongside the costume crew. Ask at the box office or call.",
+   "url": "https://duluthplayhouse.org/about/workwithus/costume-shop-volunteer",
+   "phone": "218-733-7555"
+  },
+  {
+   "group": "Sewing and making",
+   "t": "Usher at the Playhouse",
+   "place": "NorShor Theatre, downtown",
+   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
+   "blurb": "Greet people and help them find their seats, then stay and watch the show for free.",
+   "url": "https://duluthplayhouse.org/about/workwithus/usher",
+   "phone": "218-733-7555"
+  },
+  {
+   "group": "Feeding people",
+   "t": "CHUM",
+   "place": "Downtown, 102 West 2nd Street",
+   "q": "CHUM, 102 W 2nd St, Duluth, MN",
+   "blurb": "Serve meals, help at the food shelf, or join a group project on the second Saturday of the month. You can walk in and ask, or call. The food shelf runs in the mornings.",
+   "url": "https://www.chumduluth.org/",
+   "phone": "218-727-2391"
+  },
+  {
+   "group": "Feeding people",
+   "t": "Damiano Center kitchen",
+   "place": "206 West 4th Street",
+   "q": "Damiano Center, 206 W 4th St, Duluth, MN",
+   "blurb": "Help cook and serve meals in the community kitchen. A good fit if you like to cook.",
+   "url": "https://www.damianocenter.org/volunteer",
+   "phone": ""
+  },
+  {
+   "group": "Feeding people",
+   "t": "Second Harvest Northland",
+   "place": "Food bank in Duluth",
+   "q": "",
+   "blurb": "Sort and pack food with a small crew. One shift at a time, no long commitment.",
+   "url": "https://secondharvestnorthland.org",
+   "phone": ""
+  },
+  {
+   "group": "Feeding people",
+   "t": "Salvation Army lunch program",
+   "place": "Duluth",
+   "q": "Salvation Army, Duluth, MN",
+   "blurb": "Help prepare and serve the hot lunch, or stock the food shelf. Call to ask what they need this week.",
+   "url": "https://centralusa.salvationarmy.org/northern/Duluth/volunteer/",
+   "phone": "218-722-7934"
+  },
+  {
+   "group": "Books",
+   "t": "Help at the Holiday Book Flood",
+   "place": "The Depot, Saturday, December 19",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "blurb": "The library needs people to help set up and run its winter book party. There are three shift times to choose from.",
+   "url": "https://duluthlibrary.org/support-us/volunteer",
+   "phone": "218-730-4200"
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Duluth city parks",
+   "place": "Parks all over town",
+   "q": "",
+   "blurb": "The city's park volunteers keep trails and parks cared for. In past winters, Snow Stompers have packed walking trails on snowshoes after each snowfall. Call and ask what is running now.",
+   "url": "https://duluthmn.gov/parks/volunteer/volunteer-information/",
+   "phone": "218-730-4343"
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Animal Allies",
+   "place": "Animal shelter in Duluth",
+   "q": "Animal Allies Humane Society, Duluth, MN",
+   "blurb": "The shelter looks for people to walk dogs and keep the cats company.",
+   "url": "",
+   "phone": ""
+  },
+  {
+   "group": "Outdoors and animals",
+   "t": "Bentleyville helpers",
+   "place": "Bayfront Festival Park, evenings through December 26",
+   "q": "Bentleyville Tour of Lights, 700 W Railroad St, Duluth, MN",
+   "blurb": "Hand out cocoa, cookies and popcorn and greet families at the lights. You pick the night. Sign up on their website.",
+   "url": "https://www.bentleyvilleusa.org/volunteer/",
+   "phone": ""
+  },
+  {
+   "group": "Not sure where to start?",
+   "t": "Northland Volunteer Center",
+   "place": "They match you by phone or online",
+   "q": "",
+   "blurb": "Tell them what you like to do and when you are free, and they connect you with a place that fits.",
+   "url": "https://www.aeoa.org/get-involved/volunteer/",
+   "phone": ""
+  },
+  {
+   "group": "Not sure where to start?",
+   "t": "United Way volunteer list",
+   "place": "Head of the Lakes United Way, downtown",
+   "q": "Head of the Lakes United Way, 314 W Superior St, Duluth, MN",
+   "blurb": "A running list of local places asking for help right now.",
+   "url": "https://hlunitedwayvolunteer.galaxydigital.com/",
+   "phone": ""
+  }
+ ]
+}
