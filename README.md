@@ -33,3 +33,12 @@ but new ones only appear when someone adds them.
 `update.py` drops any feed event whose title mentions alcohol, kids-only
 programs, cancellations and similar (see `BLOCK`). To hide one more, add a
 word or phrase from its title to `"hide"` in `curated.json`.
+
+## Visit counting
+
+`index.html` loads GoatCounter (site code `northland`, dashboard at
+northland.goatcounter.com). It counts page loads, tab changes
+(`/list`, `/calendar`, `/lend-a-hand`), filter choices, and taps on
+Directions, Website and Call, each named with the card's title. No cookies.
+Visits that arrive through `https://local.northland.eco/?from=home` are
+labelled with the referrer `home-screen-icon`.

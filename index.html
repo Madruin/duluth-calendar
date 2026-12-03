@@ -233,6 +233,22 @@ function daysBetween(a, b){ return Math.round((parse(b) - parse(a)) / 86400000);
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function $(id){ return document.getElementById(id); }
 
+/* ---------- visit counting (GoatCounter). Counts page views, tab changes and button taps. No cookies. ---------- */
+var GCQ = [];
+var FROM_HOME = /[?&]from=home\b/.test(location.search);
+function track(o){
+  try {
+    if (FROM_HOME && !o.event) o.referrer = "home-screen-icon";
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(o);
+    else GCQ.push(o);
+  } catch (e) {}
+}
+function flushTrack(){ var q = GCQ; GCQ = []; q.forEach(track); }
+function trackView(){
+  var name = view === "calendar" ? "/calendar" : view === "help" ? "/lend-a-hand" : "/list";
+  track({path: name, title: "Around Duluth: " + name.slice(1)});
+}
+
 var today = toStr(new Date());
 
 function isMorning(o){ return !!o.start && o.start < "12:00"; }
@@ -424,6 +440,7 @@ function start(){
   renderHelp();
   view = viewFromHash();
   render();
+  trackView();
 }
 
 $("todayLine").textContent = (function(){ var t = parse(today); return "Today is " + DAYS[t.getDay()] + ", " + MONTHS[t.getMonth()] + " " + t.getDate() + "."; })();
@@ -434,11 +451,13 @@ document.querySelector(".tabs").addEventListener("click", function(ev){
   try { history.replaceState(null, "", view === "calendar" ? "#calendar" : view === "help" ? "#lend-a-hand" : location.pathname + location.search); } catch (e) {}
   render();
   window.scrollTo(0, 0);
+  trackView();
 });
-window.addEventListener("hashchange", function(){ view = viewFromHash(); render(); });
+window.addEventListener("hashchange", function(){ var v = viewFromHash(); if (v !== view){ view = v; render(); trackView(); } });
 $("filters").addEventListener("click", function(ev){
   var b = ev.target.closest("button"); if (!b) return;
   filter = b.getAttribute("data-cat"); render();
+  track({path: "filter: " + b.textContent, title: "Filter chosen", event: true});
 });
 $("moreBtn").addEventListener("click", function(){ showAll = true; render(); });
 $("prevMonth").addEventListener("click", function(){ calM--; if (calM < 0){ calM = 11; calY--; } pickDefaultDay(); render(); });
@@ -450,10 +469,20 @@ $("grid").addEventListener("click", function(ev){
   if (top > window.innerHeight - 160) panel.scrollIntoView({block:"start"});
 });
 
+document.addEventListener("click", function(ev){
+  var link = ev.target.closest("a.btn"); if (!link) return;
+  var card = link.closest("article"), h = card ? card.querySelector("h3") : null;
+  var kind = link.textContent.indexOf("Call") === 0 ? "call" : link.textContent.toLowerCase();
+  track({path: kind + ": " + (h ? h.textContent : "unknown"), title: kind, event: true});
+});
+
 fetch("events.json", {cache:"no-store"})
   .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(function(d){ DATA = d; start(); })
   .catch(function(){ $("loadMsg").textContent = "The list did not load. Check the internet connection, then close this page and open it again."; });
 </script>
+<script data-goatcounter="https://northland.goatcounter.com/count"
+        data-goatcounter-settings='{"no_onload": true}'
+        async src="https://gc.zgo.at/count.js" onload="flushTrack()"></script>
 </body>
 </html>
