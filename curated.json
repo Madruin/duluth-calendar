@@ -293,16 +293,15 @@
    "on": [
     [
      "2026-12-19",
-     "Starts mid-morning. Last year it ran 10 am to 2 pm.",
+     "10 am to 1 pm",
      "10:00"
     ]
    ],
-   "place": "The Depot, downtown",
+   "place": "The Depot, downtown, in the Great Hall",
    "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
    "cost": "Free.",
    "blurb": "The library's winter reading party, borrowed from Iceland, where people give each other books and read together. In past years there were free books, music and coffee.",
-   "note": "Call the library to confirm this year's hours.",
-   "url": "https://duluthlibrary.org/",
+   "url": "https://experiencethedepot.org/events/jolabokaflod-holiday-book-flood",
    "phone": "218-730-4200"
   },
   {
@@ -380,6 +379,147 @@
    "blurb": "The John Beargrease Sled Dog Marathon sets off for Two Harbors. Dozens of dog teams leave one at a time.",
    "note": "The date can move if there is not enough snow.",
    "url": "https://beargrease.com/"
+  },
+  {
+   "t": "Get It Local Art and Gift Fair",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2026-12-12",
+     "10 am to 3 pm",
+     "10:00"
+    ]
+   ],
+   "place": "Peace United Church of Christ, on the hillside",
+   "q": "Peace United Church of Christ, 1111 N 11th Ave E, Duluth, MN",
+   "cost": "Free to walk around.",
+   "blurb": "About 30 booths of local artists and makers from Duluth and Superior selling things they made by hand. A good place to find gifts.",
+   "url": "https://www.perfectduluthday.com/the-event/get-it-local-art-and-gift-fair-2026/"
+  },
+  {
+   "t": "Afternoon Book Circle in Two Harbors",
+   "cat": "books",
+   "on": [
+    [
+     "2026-12-14",
+     "2 to 3 pm",
+     "14:00"
+    ],
+    [
+     "2027-01-11",
+     "2 to 3 pm",
+     "14:00"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No charge is listed.",
+   "blurb": "A daytime book talk in the library meeting room. December's book is Just Mercy by Bryan Stevenson. January's is So Far Gone by Jess Walter.",
+   "note": "The library keeps a few copies of the book at the front desk.",
+   "url": "https://www.twoharborspubliclibrary.com/events/"
+  },
+  {
+   "t": "Game Day for Adults in Two Harbors",
+   "cat": "meet",
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-09",
+    "to": "2027-01-27",
+    "time": "1 to 3 pm, every Wednesday",
+    "start": "13:00"
+   },
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No charge is listed.",
+   "blurb": "Drop in for an afternoon of cribbage, cards, chess and other games with other adults. Light snacks are set out.",
+   "note": "It may skip a week around Christmas and New Year's. Check first those weeks.",
+   "url": "https://www.twoharborspubliclibrary.com/events/"
+  },
+  {
+   "t": "Knitting and handcraft group at Yarn Harbor",
+   "cat": "make",
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-09",
+    "to": "2027-01-27",
+    "time": "2 to 4 pm, every Wednesday",
+    "start": "14:00"
+   },
+   "place": "Yarn Harbor, the yarn shop in Lakeside",
+   "q": "Yarn Harbor, 4629 E Superior St, Duluth, MN",
+   "cost": "No charge is listed.",
+   "blurb": "A weekly get-together run by the Duluth Fiber Guild. Bring your knitting or any handwork, show what you are making, and see what others are trying.",
+   "note": "Ask at the shop before your first visit to be sure the group is meeting that week.",
+   "url": "https://duluthfiberguild.org/interest-groups"
+  },
+  {
+   "t": "Free noon concert by opera singers at City Hall",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-16",
+     "Noon",
+     "12:00"
+    ]
+   ],
+   "place": "Duluth City Hall, in the first floor rotunda",
+   "q": "Duluth City Hall, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Singers from Lyric Opera of the North, the local opera company, give a short lunchtime concert in the lobby of City Hall once a month.",
+   "url": "https://loonopera.org/events/city-hall-artist-residency-concerts/",
+   "phone": "218-464-0922"
+  },
+  {
+   "t": "Community Song Circle",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-17",
+     "4 to 5:30 pm",
+     "16:00"
+    ],
+    [
+     "2027-01-07",
+     "7 to 8:30 pm",
+     "19:00"
+    ],
+    [
+     "2027-01-21",
+     "4 to 5:30 pm",
+     "16:00"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "No price is listed. Donations are welcome.",
+   "blurb": "People sit in a circle and learn simple songs by ear, one line at a time. No song sheets and no singing experience needed.",
+   "note": "It runs 90 minutes with no break. Bring water.",
+   "url": "https://spiritofthelake-community.squarespace.com/songcircle",
+   "phone": "218-721-4236"
+  },
+  {
+   "t": "Winter Festival: opera, symphony and ballet together",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-30",
+     "3 pm",
+     "15:00"
+    ],
+    [
+     "2027-01-31",
+     "3 pm",
+     "15:00"
+    ]
+   ],
+   "place": "The Depot Theatre, downtown",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "cost": "$45. Ticket needed.",
+   "blurb": "Duluth's opera company, symphony and ballet share one afternoon show. It includes a short comic opera about Julia Child baking a chocolate cake.",
+   "url": "https://loonopera.org/events/first-annual-winter-festival-with-duluth-superior-symphony-orchestra-and-minnesota-ballet/",
+   "phone": "218-464-0922"
   }
  ],
  "places": [
