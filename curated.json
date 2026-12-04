@@ -520,6 +520,47 @@
    "blurb": "Duluth's opera company, symphony and ballet share one afternoon show. It includes a short comic opera about Julia Child baking a chocolate cake.",
    "url": "https://loonopera.org/events/first-annual-winter-festival-with-duluth-superior-symphony-orchestra-and-minnesota-ballet/",
    "phone": "218-464-0922"
+  },
+  {
+   "t": "Guided snowshoe hikes at Sax-Zim Bog",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-16",
+     "9 am to 1 pm",
+     "09:00"
+    ],
+    [
+     "2027-01-31",
+     "9 am to 1 pm",
+     "09:00"
+    ]
+   ],
+   "place": "Sax-Zim Bog Welcome Center, about an hour northwest of Duluth",
+   "q": "Sax-Zim Bog Welcome Center, 8793 Owl Ave, Toivola, MN",
+   "cost": "Free for members. Membership is $25. No other price is listed.",
+   "blurb": "A naturalist leads a small group on snowshoes through a quiet northern bog known for owls and other winter birds. Each hike takes a different trail.",
+   "note": "You must sign up ahead on the website. Snowshoes can be borrowed if you ask ahead. It is a four-hour outing in the cold, so dress warm.",
+   "url": "https://saxzim.org/events/",
+   "phone": "218-209-2266"
+  },
+  {
+   "t": "Candlelight evening at Hartley Nature Center",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-30",
+     "5 to 9 pm",
+     "17:00"
+    ]
+   ],
+   "place": "Hartley Nature Center, in Hartley Park",
+   "q": "Hartley Nature Center, 3001 Woodland Ave, Duluth, MN",
+   "cost": "$75. Buy a ticket ahead. Most of the price is a donation to the nature center.",
+   "blurb": "A winter evening walk on a trail lit by candles, with a fire to sit by, food and live music. It raises money for the nature center.",
+   "note": "Tickets must be bought ahead. Dress warm. Much of it is outdoors.",
+   "url": "https://hartleynature.org/candlelight-2027-a-benefit-for-hartley-nature-center/",
+   "phone": "218-724-6735"
   }
  ],
  "places": [
