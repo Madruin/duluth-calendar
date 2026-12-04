@@ -1500,6 +1500,42 @@
    ]
   },
   {
+   "t": "Sharper Living: Reviving Your Knives",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$51. Sign up ahead. Classes can fill up.",
+   "blurb": "A dull knife is more dangerous than a sharp one.",
+   "url": "https://duluthfolkschool.org/event/sharper-living-reviving-your-knives-january-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-27",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Beginner Crochet",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$57. Sign up ahead. Classes can fill up.",
+   "blurb": "In this class you will learn the basics of crochet including the basic stitches and how to hold your yarn and hook.",
+   "url": "https://duluthfolkschool.org/event/beginner-crochet-january-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-28",
+     "5:30 to 8 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
    "t": "Natural Watercolor Making Workshop",
    "cat": "make",
    "free": false,
