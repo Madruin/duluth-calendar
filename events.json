@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -558,47 +558,6 @@
    "phone": "218-724-6735"
   },
   {
-   "t": "Craft a Handbound Leather Journal with Fish Leather Accent",
-   "cat": "make",
-   "free": false,
-   "place": "Duluth Folk School Library",
-   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
-   "cost": "$83. Sign up ahead. Classes can fill up.",
-   "blurb": "In this class, you will create a leather journal with fish leather accents.",
-   "url": "https://duluthfolkschool.org/event/craft-a-handbound-leather-journal-with-fish-leather-accent/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-04",
-     "5 to 8 pm",
-     "17:00"
-    ]
-   ]
-  },
-  {
-   "t": "Making Potato Lefse",
-   "cat": "food",
-   "free": false,
-   "place": "First Lutheran Church",
-   "q": "First Lutheran Church, 1100 E Superior Street, Duluth, MN",
-   "cost": "$51. Sign up ahead. Classes can fill up.",
-   "blurb": "Join us to learn the art of making potato lefse, the soft Norwegian flatbread!",
-   "url": "https://duluthfolkschool.org/event/making-potato-lefse-december-4/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-04",
-     "6 to 8 pm",
-     "18:00"
-    ],
-    [
-     "2026-12-11",
-     "6 to 8 pm",
-     "18:00"
-    ]
-   ]
-  },
-  {
    "t": "Fika & Fiber",
    "cat": "make",
    "free": true,
@@ -966,6 +925,11 @@
      "2027-01-27",
      "6 to 7 pm",
      "18:00"
+    ],
+    [
+     "2027-02-03",
+     "6 to 7 pm",
+     "18:00"
     ]
    ]
   },
@@ -1081,6 +1045,24 @@
      "2027-01-08",
      "5:30 to 7:30 pm",
      "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Making Potato Lefse",
+   "cat": "food",
+   "free": false,
+   "place": "First Lutheran Church",
+   "q": "First Lutheran Church, 1100 E Superior Street, Duluth, MN",
+   "cost": "$51. Sign up ahead. Classes can fill up.",
+   "blurb": "Join us to learn the art of making potato lefse, the soft Norwegian flatbread!",
+   "url": "https://duluthfolkschool.org/event/making-potato-lefse-december-11-2026/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-11",
+     "6 to 8 pm",
+     "18:00"
     ]
    ]
   },
@@ -1355,6 +1337,11 @@
      "2027-01-27",
      "6 to 7:30 pm",
      "18:00"
+    ],
+    [
+     "2027-02-03",
+     "6 to 7:30 pm",
+     "18:00"
     ]
    ]
   },
@@ -1586,6 +1573,42 @@
      "2027-01-31",
      "9 am to 12 pm",
      "09:00"
+    ]
+   ]
+  },
+  {
+   "t": "Creative Soul Retrieval",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$73. Sign up ahead. Classes can fill up.",
+   "blurb": "Self-expression is an important component to our vitality.",
+   "url": "https://duluthfolkschool.org/event/creative-soul-retrieval/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-02-03",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Skincare self-care with evanhealy",
+   "cat": "out",
+   "free": false,
+   "place": "Whole Foods Co-op – Hillside",
+   "q": "Whole Foods Co-op – Hillside, 610 East 4th. Street, Duluth, MN",
+   "cost": "$5. Sign up ahead.",
+   "blurb": "Join us for an evening exploring evanhealy’s unique approach to skin health, vibrancy, and adaptability through the power of hydrosols and plant-based oil serums.",
+   "url": "https://wholefoods.coop/event/skincare-self-care-with-evanhealy/",
+   "src": "Whole Foods Co-op",
+   "on": [
+    [
+     "2027-02-03",
+     "6 to 7:30 pm",
+     "18:00"
     ]
    ]
   }
