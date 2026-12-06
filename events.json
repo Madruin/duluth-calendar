@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -558,169 +558,6 @@
    "phone": "218-724-6735"
   },
   {
-   "t": "Fika & Fiber",
-   "cat": "make",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
-   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-05/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-05",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-12",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-19",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-26",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-02",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-09",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-16",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-23",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-30",
-     "8:30 to 9:30 am",
-     "08:30"
-    ]
-   ]
-  },
-  {
-   "t": "Starry Night: Glassine Paper Stars",
-   "cat": "make",
-   "free": false,
-   "place": "Duluth Folk School Library",
-   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
-   "cost": "$68. Sign up ahead. Classes can fill up.",
-   "blurb": "If you’ve ever seen complex folded paper stars or snowflakes hanging in someone’s window and wondered how they did it, now’s your chance to learn.",
-   "url": "https://duluthfolkschool.org/event/starry-night-glassine-paper-stars/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-05",
-     "10 am to 1 pm",
-     "10:00"
-    ]
-   ]
-  },
-  {
-   "t": "Creepmas Parade",
-   "cat": "out",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "The Creepmas Parade is back and we hope you’ll create a costume and join the parade!",
-   "url": "https://duluthfolkschool.org/event/creepmas-parade/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-05",
-     "4 to 7 pm",
-     "16:00"
-    ]
-   ]
-  },
-  {
-   "t": "Old Time Jam Session",
-   "cat": "music",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Come on down for a free old time music jam session at the Duluth Folk School!",
-   "url": "https://duluthfolkschool.org/event/old-time-jam-session-2/2026-12-05/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-05",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-19",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-02",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-16",
-     "5 to 7 pm",
-     "17:00"
-    ]
-   ]
-  },
-  {
-   "t": "Figure Drawing Open Studio – December 2026",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Lincoln Park Building",
-   "q": "DAI Lincoln Park Building, 2229 W. 2nd St., Duluth, MN",
-   "cost": "Free – $65. Sign up ahead.",
-   "blurb": "Sessions are open to all serious artists, from beginner to expert.",
-   "url": "https://duluthart.org/event/figure-drawing-open-studio-december-2026/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2026-12-05",
-     "10 am to 12 pm",
-     "10:00"
-    ]
-   ]
-  },
-  {
-   "t": "DIY Reusable Holiday Totes",
-   "cat": "make",
-   "free": false,
-   "place": "Whole Foods Co-op – Hillside",
-   "q": "Whole Foods Co-op – Hillside, 610 East 4th. Street, Duluth, MN",
-   "cost": "Check the website for the price.",
-   "blurb": "Get ready for the holiday season with a fun and creative project that is both festive and environmentally friendly.",
-   "url": "https://wholefoods.coop/event/diy-reusable-holiday-totes/",
-   "src": "Whole Foods Co-op",
-   "on": [
-    [
-     "2026-12-05",
-     "9 to 11 am",
-     "09:00"
-    ]
-   ]
-  },
-  {
    "t": "Woven Cattail Reindeer Ornament",
    "cat": "make",
    "free": false,
@@ -1085,6 +922,59 @@
    ]
   },
   {
+   "t": "Fika & Fiber",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
+   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-12/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-12",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-19",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-26",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-02",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-09",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-16",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-23",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-30",
+     "8:30 to 9:30 am",
+     "08:30"
+    ]
+   ]
+  },
+  {
    "t": "Winter Market",
    "cat": "out",
    "free": true,
@@ -1212,6 +1102,34 @@
      "2027-01-15",
      "5:45 to 7:30 pm",
      "17:45"
+    ]
+   ]
+  },
+  {
+   "t": "Old Time Jam Session",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come on down for a free old time music jam session at the Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/old-time-jam-session/2026-12-19/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-19",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-02",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-16",
+     "5 to 7 pm",
+     "17:00"
     ]
    ]
   },
@@ -1358,6 +1276,11 @@
    "on": [
     [
      "2027-01-07",
+     "6 to 7:30 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-04",
      "6 to 7:30 pm",
      "18:00"
     ]
