@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -558,110 +558,6 @@
    "phone": "218-724-6735"
   },
   {
-   "t": "Woven Cattail Reindeer Ornament",
-   "cat": "make",
-   "free": false,
-   "place": "Duluth Folk School Library",
-   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
-   "cost": "$46. Sign up ahead. Classes can fill up.",
-   "blurb": "In this hands-on class, students will transform cattail leaves into a charming reindeer ornament, perfect for seasonal decorating or gifting.",
-   "url": "https://duluthfolkschool.org/event/woven-cattail-reindeer-ornament-december-2026/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-06",
-     "9 to 11 am",
-     "09:00"
-    ]
-   ]
-  },
-  {
-   "t": "Learn and Sing Sea Shanties!",
-   "cat": "music",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Ahoy me hearties! Come sing sea shanties at Duluth Folk School!",
-   "url": "https://duluthfolkschool.org/event/learn-and-sing-sea-shanties/2026-12-06/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-06",
-     "3 to 4 pm",
-     "15:00"
-    ],
-    [
-     "2027-01-03",
-     "3 to 4 pm",
-     "15:00"
-    ],
-    [
-     "2027-01-17",
-     "3 to 4 pm",
-     "15:00"
-    ]
-   ]
-  },
-  {
-   "t": "Open Mic",
-   "cat": "music",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Come share your music! (Or come hear some great local musicians!) If you’d like to play or perform, you can register for a time slot when you arrive.",
-   "url": "https://duluthfolkschool.org/event/open-mic/2026-12-06/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-06",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-13",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-20",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-27",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-03",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-10",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-17",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-24",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-31",
-     "5 to 8 pm",
-     "17:00"
-    ]
-   ]
-  },
-  {
    "t": "Weekly Afternoon Open Studio",
    "cat": "make",
    "free": false,
@@ -971,6 +867,11 @@
      "2027-01-30",
      "8:30 to 9:30 am",
      "08:30"
+    ],
+    [
+     "2027-02-06",
+     "8:30 to 9:30 am",
+     "08:30"
     ]
    ]
   },
@@ -1025,6 +926,54 @@
      "2026-12-12",
      "1 to 4 pm",
      "13:00"
+    ]
+   ]
+  },
+  {
+   "t": "Open Mic",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come share your music! (Or come hear some great local musicians!) If you’d like to play or perform, you can register for a time slot when you arrive.",
+   "url": "https://duluthfolkschool.org/event/open-mic/2026-12-13/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-13",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-27",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-03",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-10",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-17",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-24",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-31",
+     "5 to 8 pm",
+     "17:00"
     ]
    ]
   },
@@ -1130,6 +1079,11 @@
      "2027-01-16",
      "5 to 7 pm",
      "17:00"
+    ],
+    [
+     "2027-02-06",
+     "5 to 7 pm",
+     "17:00"
     ]
    ]
   },
@@ -1187,6 +1141,47 @@
    "on": [
     [
      "2026-12-20",
+     "3 to 4 pm",
+     "15:00"
+    ]
+   ]
+  },
+  {
+   "t": "Rachael Kilgour Annual Christmas Fundraiser Concert",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "This year, funds raised will go to the Senior Companion Program of Lutheran Social Service of Minnesota.",
+   "url": "https://duluthfolkschool.org/event/rachael-kilgour-annual-christmas-fundraiser-concert/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-20",
+     "6:30 to 8 pm",
+     "18:30"
+    ]
+   ]
+  },
+  {
+   "t": "Learn and Sing Sea Shanties!",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Ahoy me hearties! Come sing sea shanties at Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/learn-and-sing-sea-shanties/2027-01-03/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-03",
+     "3 to 4 pm",
+     "15:00"
+    ],
+    [
+     "2027-01-17",
      "3 to 4 pm",
      "15:00"
     ]
@@ -1370,6 +1365,11 @@
      "2027-01-30",
      "10:30 am to 1 pm",
      "10:30"
+    ],
+    [
+     "2027-02-06",
+     "10:30 am to 1 pm",
+     "10:30"
     ]
    ]
   },
@@ -1500,6 +1500,29 @@
    ]
   },
   {
+   "t": "Oil Paint Like the Dutch Masters with Matt Kania",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "$190 – $270. Sign up ahead.",
+   "blurb": "For centuries, Dutch oil painters have been celebrated for their remarkable still life and portrait paintings, establishing a standard for oil painting that remains…",
+   "url": "https://duluthart.org/event/oil-paint-like-the-dutch-masters-with-matt-kania/2027-02-01/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-02-01",
+     "5:30 to 8:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-02-02",
+     "5:30 to 8:30 pm",
+     "17:30"
+    ]
+   ]
+  },
+  {
    "t": "Creative Soul Retrieval",
    "cat": "make",
    "free": false,
@@ -1532,6 +1555,42 @@
      "2027-02-03",
      "6 to 7:30 pm",
      "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Make a Felted Scarf",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$100. Sign up ahead. Classes can fill up.",
+   "blurb": "Treat yourself, and create a colorful felted scarf that will keep you warm, and lift up your spirits throughout the winter!",
+   "url": "https://duluthfolkschool.org/event/make-a-felted-scarf-february-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-02-06",
+     "12 to 4 pm",
+     "12:00"
+    ]
+   ]
+  },
+  {
+   "t": "Cigarette Picnic album release",
+   "cat": "music",
+   "free": false,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "$15 – $20. Ticket needed.",
+   "blurb": "Duluth trio Cigarette Picnic celebrate the release of their debut album live on the beautiful Sacred Heart Music Center altar stage.",
+   "url": "https://sacredheartmusic.org/event/cigarette-picnic-album-release/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2027-02-06",
+     "7 to 9:30 pm",
+     "19:00"
     ]
    ]
   }
