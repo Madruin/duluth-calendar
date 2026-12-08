@@ -1392,6 +1392,29 @@
    ]
   },
   {
+   "t": "Sew a Cotton Anorak (2 Day Class)",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$288. Sign up ahead. Classes can fill up.",
+   "blurb": "This is a 2 day class held on January 23 and 24 from 9am – 4pm.",
+   "url": "https://duluthfolkschool.org/event/sew-a-cotton-anorak/2027-01-23/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-23",
+     "9 am to 4 pm",
+     "09:00"
+    ],
+    [
+     "2027-01-24",
+     "9 am to 4 pm",
+     "09:00"
+    ]
+   ]
+  },
+  {
    "t": "Maker’s Meetup",
    "cat": "meet",
    "free": true,
@@ -1555,6 +1578,24 @@
      "2027-02-03",
      "6 to 7:30 pm",
      "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Out on a Limb: Textured Birch Painting Class",
+   "cat": "make",
+   "free": false,
+   "place": "Duluth Folk School Library",
+   "q": "Duluth Folk School Library, 1917 West Superior Street, Duluth, MN",
+   "cost": "$88. Sign up ahead. Classes can fill up.",
+   "blurb": "Slow down and spend an evening with the quiet beauty of birch trees.",
+   "url": "https://duluthfolkschool.org/event/out-on-a-limb-textured-birch-painting-class-february-2027/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-02-05",
+     "5 to 8 pm",
+     "17:00"
     ]
    ]
   },
