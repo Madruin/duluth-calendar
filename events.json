@@ -99,120 +99,6 @@
    "url": "https://www.perfectduluthday.com/duluth-events/"
   },
   {
-   "t": "Julebyen: Scandinavian Christmas village",
-   "cat": "out",
-   "free": true,
-   "on": [
-    [
-     "2026-12-05",
-     "9 am to 3 pm",
-     "09:00"
-    ],
-    [
-     "2026-12-06",
-     "9 am to 3 pm",
-     "09:00"
-    ]
-   ],
-   "place": "Knife River, about 20 minutes up the North Shore",
-   "q": "Knife River Recreation Center, Knife River, MN",
-   "cost": "Free to walk around.",
-   "blurb": "A small outdoor holiday market with Scandinavian food, crafts and music, right in the village of Knife River.",
-   "url": "https://visitduluth.com/events/calendar/"
-  },
-  {
-   "t": "Duluth Winter Village",
-   "cat": "out",
-   "free": true,
-   "on": [
-    [
-     "2026-12-05",
-     "10 am to 4 pm",
-     "10:00"
-    ],
-    [
-     "2026-12-06",
-     "10 am to 4 pm",
-     "10:00"
-    ]
-   ],
-   "place": "Outside the DECC, on Harbor Drive",
-   "q": "DECC, 350 Harbor Dr, Duluth, MN",
-   "cost": "Free to walk around.",
-   "blurb": "Dozens of local shops set up in little wooden cabins by the harbor. Good for gifts and a warm drink.",
-   "url": "https://visitduluth.com/events/calendar/"
-  },
-  {
-   "t": "Solo string concert at the library",
-   "cat": "music",
-   "free": true,
-   "on": [
-    [
-     "2026-12-05",
-     "1 pm",
-     "13:00"
-    ]
-   ],
-   "place": "Duluth Public Library, downtown",
-   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Sara Pajunen plays classical, folk and her own music on violin and a ten-string Nordic fiddle.",
-   "url": "https://duluthlibrary.org/",
-   "phone": "218-730-4200"
-  },
-  {
-   "t": "Symphony: The Heart of the Holidays",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-05",
-     "7 pm",
-     "19:00"
-    ]
-   ],
-   "place": "DECC Symphony Hall",
-   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
-   "cost": "Ticket needed.",
-   "blurb": "The Duluth Superior Symphony Orchestra's holiday concert.",
-   "url": "https://dsso.com/",
-   "phone": "218-623-3776"
-  },
-  {
-   "t": "Gag Me With a Spoon: a night of true stories",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-05",
-     "7 pm. Doors open at 6:30.",
-     "19:00"
-    ]
-   ],
-   "place": "Zeitgeist, downtown",
-   "q": "Zeitgeist Arts, 222 E Superior St, Duluth, MN",
-   "cost": "$20.",
-   "blurb": "Local people tell personal stories on stage, some funny and some moving, with a little music. In its 13th year.",
-   "url": "https://zeitgeistarts.com/theater/",
-   "phone": "218-336-1414"
-  },
-  {
-   "t": "Learn to play Wingspan",
-   "cat": "meet",
-   "free": true,
-   "on": [
-    [
-     "2026-12-08",
-     "5:30 pm",
-     "17:30"
-    ]
-   ],
-   "place": "Duluth Public Library. Call to ask which branch.",
-   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "The library teaches Wingspan, a gentle board game about birds, to a small group of adults.",
-   "url": "https://duluthlibrary.org/",
-   "phone": "218-730-4200"
-  },
-  {
    "t": "The Nutcracker: A Duluth Tale",
    "cat": "music",
    "on": [
@@ -556,6 +442,151 @@
    "note": "Tickets must be bought ahead. Dress warm. Much of it is outdoors.",
    "url": "https://hartleynature.org/candlelight-2027-a-benefit-for-hartley-nature-center/",
    "phone": "218-724-6735"
+  },
+  {
+   "t": "Second Saturday Marketplace: local handmade goods",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2026-12-12",
+     "10 am to 3 pm",
+     "10:00"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "Free to come in and look.",
+   "blurb": "A group of local women artists sells things they made by hand, such as jewelry, photo cards, hand-dyed yarn and clothing. It happens on the second Saturday of each month.",
+   "url": "https://www.perfectduluthday.com/the-event/nice-girls-of-the-north-second-saturday-marketplace/"
+  },
+  {
+   "t": "Holiday concert with a string quartet",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-13",
+     "12:30 pm",
+     "12:30"
+    ]
+   ],
+   "place": "United Protestant Church, on the far west side of Duluth",
+   "q": "United Protestant Church, 830 88th Ave W, Duluth, MN",
+   "cost": "Free. A basket is passed for donations.",
+   "blurb": "A singer and four string players perform Christmas music in a church. They have given this concert every year for 25 years.",
+   "url": "https://www.perfectduluthday.com/venue/united-protestant-church/",
+   "phone": "218-626-2570"
+  },
+  {
+   "t": "Free supper and bingo",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-16",
+     "5 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-06",
+     "5 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-20",
+     "5 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-03",
+     "5 pm",
+     "17:00"
+    ]
+   ],
+   "place": "First Presbyterian Church, downtown on the hillside",
+   "q": "First Presbyterian Church of Duluth, 300 E Second St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A free sit-down supper for anyone, followed by a few games of bingo. It is held on the first and third Wednesday of each month.",
+   "note": "Call the church first to make sure it is on, especially around the holidays.",
+   "url": "https://www.perfectduluthday.com/the-event/wednesday-night-supper-and-bingo/2027-07-21/",
+   "phone": "218-722-1745"
+  },
+  {
+   "t": "A Bell Noël: holiday handbell concert",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-18",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "First United Methodist Church, on Skyline Parkway",
+   "q": "First United Methodist Church, 230 E Skyline Pkwy, Duluth, MN",
+   "cost": "$10 to $25. Tickets are sold at the door.",
+   "blurb": "Strikepoint, a Duluth group that plays music on handbells, gives its holiday concert with guest musicians.",
+   "url": "https://perfectduluthday.com/the-event/a-bell-noel-ringing-in-the-holidays",
+   "phone": "218-727-5021"
+  },
+  {
+   "t": "Live music at the Superior library",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-19",
+     "10:30 to 11:30 am",
+     "10:30"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "An hour of live music on a Saturday morning inside the public library in Superior.",
+   "note": "The library has not said who is playing. Call to ask.",
+   "url": "https://superiorlibrary.org/events/category/adult-event/month/",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Page Turners Book Club in Superior",
+   "cat": "books",
+   "on": [
+    [
+     "2027-01-07",
+     "10:30 am",
+     "10:30"
+    ],
+    [
+     "2027-02-04",
+     "10:30 am",
+     "10:30"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "No price is listed. Library book clubs are normally free.",
+   "blurb": "A morning book talk on the first Thursday of each month. January's book is The Berry Pickers by Amanda Peters. February's is Between the World and Me by Ta-Nehisi Coates.",
+   "note": "The same book is also discussed in the evening, at 6 pm on January 28 and February 25. Call to ask which room.",
+   "url": "https://superiorlibrary.org/adult-book-club/",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Free antique appraisal day at the Depot",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-20",
+     "Noon to 3 pm",
+     "12:00"
+    ]
+   ],
+   "place": "The Depot, downtown, in the Union Lounge at street level",
+   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Bring one or two old or collectible things from home and a local expert will tell you about them and what they may be worth. If something is too big or fragile, bring clear photos.",
+   "note": "Sign in when you arrive, before 2:30 pm. It can be called off in bad weather.",
+   "url": "https://www.thehistorypeople.org/single-post/antique-appraisal-dates"
   },
   {
    "t": "Duluth 101",
