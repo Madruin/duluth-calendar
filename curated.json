@@ -375,6 +375,11 @@
      "2027-01-21",
      "4 to 5:30 pm",
      "16:00"
+    ],
+    [
+     "2027-02-04",
+     "7 to 8:30 pm",
+     "19:00"
     ]
    ],
    "place": "Spirit of the Lake Community Arts, in Lakeside",
@@ -592,6 +597,116 @@
    "blurb": "Bring one or two old or collectible things from home and a local expert will tell you about them and what they may be worth. If something is too big or fragile, bring clear photos.",
    "note": "Sign in when you arrive, before 2:30 pm. It can be called off in bad weather.",
    "url": "https://www.thehistorypeople.org/single-post/antique-appraisal-dates"
+  },
+  {
+   "t": "Gingerbread City on display",
+   "cat": "make",
+   "run": {
+    "from": "2026-12-10",
+    "to": "2026-12-19",
+    "time": "No set hours. See it when the building is open for a class or event, such as Tuesday open art time from 10 am to 1 pm."
+   },
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$5 suggested donation.",
+   "blurb": "A small village of gingerbread houses made by local people, a holiday custom borrowed from Norway. It stays up through December 19.",
+   "url": "https://spiritofthelake-community.squarespace.com/pepperkakebyen"
+  },
+  {
+   "t": "Art with the visiting artist in Two Harbors",
+   "cat": "make",
+   "on": [
+    [
+     "2026-12-11",
+     "1 to 3 pm. Stamp art.",
+     "13:00"
+    ],
+    [
+     "2027-01-29",
+     "10 am to noon. Open studio.",
+     "10:00"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "The library's artist in residence leads a hands-on art session for all ages. In December it is making art with stamps. In January it is an open studio.",
+   "url": "https://www.twoharborspubliclibrary.com/events/",
+   "phone": "218-834-3148"
+  },
+  {
+   "t": "Music Then and Now in Two Harbors",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-18",
+     "10 to 11 am",
+     "10:00"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "A morning music program at the library, open to all ages.",
+   "note": "The library's listing gives few details. Call to ask what to expect.",
+   "url": "https://www.twoharborspubliclibrary.com/events/",
+   "phone": "218-834-3148"
+  },
+  {
+   "t": "Salmela Sisters' Winter Cabaret",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-22",
+     "6:30 pm. Doors open at 6.",
+     "18:30"
+    ]
+   ],
+   "place": "Zeitgeist, downtown, in the Teatro theater",
+   "q": "Zeitgeist, 222 E Superior St, Duluth, MN",
+   "cost": "$15.",
+   "blurb": "A holiday variety show of songs for all ages, now in its fourth year. Ticket money supports the theater.",
+   "url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&epguid=5f4c3824-d436-446b-a2d5-e3f1298d4df2&mdy=12/22/2026&",
+   "phone": "218-726-5430"
+  },
+  {
+   "t": "Friday noon nature talks at Sax-Zim Bog",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-15",
+     "Noon to 1:30 pm. Searching for rare mammals in West Papua.",
+     "12:00"
+    ],
+    [
+     "2027-01-29",
+     "Noon to 1:30 pm. A painter on painting nature.",
+     "12:00"
+    ]
+   ],
+   "place": "Sax-Zim Bog Welcome Center, about an hour northwest of Duluth",
+   "q": "Sax-Zim Bog Welcome Center, 8793 Owl Ave, Toivola, MN",
+   "cost": "No price is listed and there is no sign-up.",
+   "blurb": "A guest speaker gives a talk with pictures at the bog's welcome center, a well-known place for winter bird watching.",
+   "note": "It is about an hour's drive each way. Check the weather and roads first.",
+   "url": "https://saxzim.org/events/"
+  },
+  {
+   "t": "Folk dance and potluck",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-02-05",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$15 to $25 suggested donation per family.",
+   "blurb": "Easy folk dances taught as you go, plus a shared meal. All ages come, and no dance experience is needed.",
+   "note": "Bring a dish to share. They ask you to sign up ahead on their website.",
+   "url": "https://spiritofthelake-community.squarespace.com/music-events/2027/2/5/family-dance-potluck"
   }
  ],
  "places": [
