@@ -228,12 +228,12 @@
    "on": [
     [
      "2027-01-29",
-     "Daytime, Friday",
-     "09:00"
+     "Noon to 8 pm, Friday. Most activities start at 5 pm.",
+     "12:00"
     ],
     [
      "2027-01-30",
-     "Daytime, Saturday",
+     "9 am to 7:30 pm, Saturday",
      "09:00"
     ]
    ],
@@ -241,7 +241,8 @@
    "q": "Barkers Island, Superior, WI",
    "cost": "Most of it is free.",
    "blurb": "Ice sculptures, fire pits and winter games on the island. A cheerful reason to get outside in January.",
-   "url": "https://gottabesuperior.com/series/lake-superior-ice-festival-barkers-island-superior/"
+   "note": "Fairlawn Mansion nearby gives free tours during the festival, noon to 4 pm Friday and 2 to 4 pm Saturday. A market runs Saturday from 9 am to 2 pm.",
+   "url": "https://www.lakesuperioricefestival.com/event-calendar"
   },
   {
    "t": "Sled dog race start",
@@ -702,6 +703,141 @@
    "blurb": "Easy folk dances taught as you go, plus a shared meal. All ages come, and no dance experience is needed.",
    "note": "Bring a dish to share. They ask you to sign up ahead on their website.",
    "url": "https://spiritofthelake-community.squarespace.com/music-events/2027/2/5/family-dance-potluck"
+  },
+  {
+   "t": "Scandinavian Christmas on the Shore",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-12",
+     "9 am to 2 pm",
+     "09:00"
+    ]
+   ],
+   "place": "French River Lutheran Church, up the shore just past Duluth",
+   "q": "French River Lutheran Church, 5310 Ryan Rd, Duluth, MN",
+   "cost": "Free to come in. Bring a little money for baked goods or lunch.",
+   "blurb": "A church holiday market with Scandinavian baking, lefse, jams and handmade crafts. In past years a small cafe has served coffee, soup and sandwiches.",
+   "url": "https://www.perfectduluthday.com/duluth-events/"
+  },
+  {
+   "t": "Free community supper in Two Harbors",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "5:45 pm",
+     "17:45"
+    ]
+   ],
+   "place": "United Church of Two Harbors, about 30 minutes up the North Shore",
+   "q": "United Church of Two Harbors, 531 3rd Ave, Two Harbors, MN",
+   "cost": "Free.",
+   "blurb": "A free sit-down dinner with dessert for anyone who wants to come. It is held on the third Friday of each month.",
+   "note": "Listings give slightly different start times, 5:30 or 5:45 pm. Arriving at 5:45 is safe.",
+   "url": "https://www.perfectduluthday.com/duluth-events/category/food-drink/"
+  },
+  {
+   "t": "Short and Sweet Book Club in Two Harbors",
+   "cat": "books",
+   "on": [
+    [
+     "2026-12-17",
+     "6 to 6:45 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-21",
+     "6 to 6:45 pm",
+     "18:00"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "A book club for people short on time. The reading is only a chapter or two, or one short story, and the talk lasts 45 minutes. December is the first two chapters of Swallows and Amazons. January is the short story The Library of Babel.",
+   "note": "The library keeps copies of the reading at the front desk.",
+   "url": "https://www.twoharborspubliclibrary.com/events/",
+   "phone": "218-834-3148"
+  },
+  {
+   "t": "Lake Superior Estuarium: free lake and river exhibits",
+   "cat": "out",
+   "free": true,
+   "weekly": {
+    "dow": 5,
+    "from": "2026-12-11",
+    "to": "2027-02-05",
+    "time": "10 am to 2 pm, every Friday",
+    "start": "10:00"
+   },
+   "place": "Lake Superior Estuarium, the red building on Barker's Island in Superior, just over the bridge",
+   "q": "Lake Superior Estuarium, 3 Marina Dr, Superior, WI",
+   "cost": "Free.",
+   "blurb": "A small indoor exhibit hall about Lake Superior and the St. Louis River, where the river meets the lake. Staff are there to answer questions.",
+   "note": "It is also open the first Saturday of each month, 10 am to 2 pm. Hours around Christmas and New Year's are not posted, so check first those weeks.",
+   "url": "https://folsr.org/events"
+  },
+  {
+   "t": "Quilting for Beginners: six-week class",
+   "cat": "make",
+   "on": [
+    [
+     "2027-01-10",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ],
+    [
+     "2027-01-24",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ],
+    [
+     "2027-01-31",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ],
+    [
+     "2027-02-07",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ],
+    [
+     "2027-02-14",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ],
+    [
+     "2027-02-21",
+     "Noon to 3 pm. A second group meets 3:30 to 6:30 pm.",
+     "12:00"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$120 for all six classes. A sewing machine can be borrowed for $10 a class.",
+   "blurb": "Learn to make a quilt from the start, over six Sunday afternoons with the same small group. No experience needed.",
+   "note": "Sign up ahead online. One sign-up covers all six Sundays. There is no class on January 17.",
+   "url": "https://www.zeffy.com/en-US/ticketing/quilting-for-beginners-2"
+  },
+  {
+   "t": "Tweed Museum of Art: free art museum",
+   "cat": "make",
+   "free": true,
+   "run": {
+    "from": "2027-01-13",
+    "to": "2027-05-08",
+    "time": "Tuesday through Friday, 10 am to 4 pm. Closed Saturday, Sunday and Monday."
+   },
+   "place": "Tweed Museum of Art, on the university campus",
+   "q": "Tweed Museum of Art, 1201 Ordean Ct, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The university's art museum, with several shows up this winter, including one about sky, water and land. A quiet place to spend a weekday hour.",
+   "note": "Closed for the university's winter break from December 21 through January 12. There is no museum parking lot, so call to ask where to park.",
+   "url": "https://tweed.d.umn.edu/visit/plan-your-visit",
+   "phone": "218-726-8222"
   },
   {
    "t": "Writers Open Mic",
