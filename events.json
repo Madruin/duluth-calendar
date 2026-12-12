@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -840,65 +840,6 @@
    "phone": "218-726-8222"
   },
   {
-   "t": "Writers Open Mic",
-   "cat": "books",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "We’re inviting poets, creative writers, and expressive people of all kinds to share their work at our Writers’ Open Mic.",
-   "url": "https://duluthfolkschool.org/event/writers-open-mic/2026-12-11/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-11",
-     "5:30 to 7:30 pm",
-     "17:30"
-    ],
-    [
-     "2027-01-08",
-     "5:30 to 7:30 pm",
-     "17:30"
-    ]
-   ]
-  },
-  {
-   "t": "Making Potato Lefse",
-   "cat": "food",
-   "free": false,
-   "place": "First Lutheran Church",
-   "q": "First Lutheran Church, 1100 E Superior Street, Duluth, MN",
-   "cost": "$51. Sign up ahead. Classes can fill up.",
-   "blurb": "Join us to learn the art of making potato lefse, the soft Norwegian flatbread!",
-   "url": "https://duluthfolkschool.org/event/making-potato-lefse-december-11-2026/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-11",
-     "6 to 8 pm",
-     "18:00"
-    ]
-   ]
-  },
-  {
-   "t": "Winter Landscapes with Karen Savage",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "$30 – $80. Sign up ahead.",
-   "blurb": "Winter landscapes have a serene quality that captivates the imagination.",
-   "url": "https://duluthart.org/event/winter-landscapes-with-karen-savage/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2026-12-11",
-     "5 to 8 pm",
-     "17:00"
-    ]
-   ]
-  },
-  {
    "t": "Fika & Fiber",
    "cat": "make",
    "free": true,
@@ -1175,6 +1116,11 @@
     ],
     [
      "2027-02-03",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-10",
      "6 to 7 pm",
      "18:00"
     ]
@@ -1483,6 +1429,24 @@
      "2027-02-04",
      "6 to 7:30 pm",
      "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Writers Open Mic",
+   "cat": "books",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "We’re inviting poets, creative writers, and expressive people of all kinds to share their work at our Writers’ Open Mic.",
+   "url": "https://duluthfolkschool.org/event/writers-open-mic/2027-01-08/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-08",
+     "5:30 to 7:30 pm",
+     "17:30"
     ]
    ]
   },
@@ -1883,6 +1847,24 @@
      "2027-02-07",
      "12 to 4 pm",
      "12:00"
+    ]
+   ]
+  },
+  {
+   "t": "Valentine’s Day Cookies and Crafts",
+   "cat": "make",
+   "free": false,
+   "place": "Whole Foods Co-op – Denfeld",
+   "q": "Whole Foods Co-op – Denfeld, 4426 Grand Ave., DULUTH, MN",
+   "cost": "Check the website for the price.",
+   "blurb": "Make a homemade valentine with the Duluth Art Institute and decorate a deli-made cookie (wheat free available) at Whole Foods Co-op!",
+   "url": "https://wholefoods.coop/event/valentines-day-cookies-and-crafts/",
+   "src": "Whole Foods Co-op",
+   "on": [
+    [
+     "2027-02-10",
+     "3:30 to 5:30 pm",
+     "15:30"
     ]
    ]
   }
