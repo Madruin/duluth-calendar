@@ -843,6 +843,132 @@
    "note": "Closed for the university's winter break from December 21 through January 12. There is no museum parking lot, so call to ask where to park.",
    "url": "https://tweed.d.umn.edu/visit/plan-your-visit",
    "phone": "218-726-8222"
+  },
+  {
+   "t": "Messiah Singalong",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-15",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "Mitchell Auditorium, at the College of St. Scholastica",
+   "q": "Mitchell Auditorium, 1200 Kenwood Ave, Duluth, MN",
+   "cost": "Free. Donations are welcome.",
+   "blurb": "Everyone in the audience sings along to Handel's Messiah with local musicians and students. This is the 44th year. You sit with others who sing in your range, or you can simply listen.",
+   "note": "Copies of the music are handed out at the door.",
+   "url": "https://perfectduluthday.com/the-event/messiah-singalong",
+   "phone": "218-723-7000"
+  },
+  {
+   "t": "Senior Bingo in Superior",
+   "cat": "meet",
+   "on": [
+    [
+     "2026-12-15",
+     "2 to 3 pm",
+     "14:00"
+    ]
+   ],
+   "place": "Lew Martin Senior Center in Superior, just over the bridge in Wisconsin",
+   "q": "Lew Martin Senior Center, 1527 Tower Ave, Superior, WI",
+   "cost": "No price is listed. No sign-up needed.",
+   "blurb": "An hour of bingo for older adults, run by the Superior library, with small prizes to win.",
+   "note": "The senior center is across the street from the library.",
+   "url": "https://superiorlibrary.org/venue/lew-martin-senior-center/",
+   "phone": "715-394-3644"
+  },
+  {
+   "t": "Help with your phone or tablet at the Superior library",
+   "cat": "meet",
+   "on": [
+    [
+     "2026-12-17",
+     "10:30 am to 12:30 pm",
+     "10:30"
+    ],
+    [
+     "2026-12-30",
+     "4:30 to 6:30 pm",
+     "16:30"
+    ],
+    [
+     "2026-12-31",
+     "10:30 am to 12:30 pm",
+     "10:30"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "Bring your phone, tablet or laptop and library staff will help with one or two questions, such as changing a setting, adding an app, or using email and texting. No appointment needed.",
+   "note": "They cannot fix a broken device.",
+   "url": "https://superiorlibrary.org/events/category/adult-event/month/",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Family history help at the Superior library",
+   "cat": "books",
+   "on": [
+    [
+     "2026-12-15",
+     "10 am to noon",
+     "10:00"
+    ],
+    [
+     "2026-12-17",
+     "1:30 to 3:30 pm",
+     "13:30"
+    ],
+    [
+     "2026-12-22",
+     "10 am to noon",
+     "10:00"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "Drop in and a librarian will help you look up your family tree or local history, and show you how to use the library's old newspapers on film. No appointment needed.",
+   "note": "It is normally every Tuesday morning and Thursday afternoon, but not on December 29 or 31. Call to check dates in January.",
+   "url": "https://superiorlibrary.org/?p=15188",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Scuba Santa at the aquarium",
+   "cat": "out",
+   "on": [
+    [
+     "2026-12-12",
+     "11 to 11:20 am",
+     "11:00"
+    ],
+    [
+     "2026-12-13",
+     "11 to 11:20 am",
+     "11:00"
+    ],
+    [
+     "2026-12-19",
+     "11 to 11:20 am",
+     "11:00"
+    ],
+    [
+     "2026-12-20",
+     "11 to 11:20 am",
+     "11:00"
+    ]
+   ],
+   "place": "Great Lakes Aquarium, by the harbor",
+   "q": "Great Lakes Aquarium, 353 Harbor Dr, Duluth, MN",
+   "cost": "Included with a regular aquarium ticket. Parking costs extra.",
+   "blurb": "A diver dressed as Santa swims in the big fish tank for twenty minutes on weekend mornings. Stay afterward to see the rest of the aquarium, which is about Lake Superior and its fish.",
+   "note": "The program can change on short notice. Call first if you are going just for this.",
+   "url": "https://glaquarium.org/scuba-santa/",
+   "phone": "218-740-3474"
   }
  ],
  "places": [
