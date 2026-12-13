@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -966,118 +966,6 @@
    "phone": "218-740-3474"
   },
   {
-   "t": "Fika & Fiber",
-   "cat": "make",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
-   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-12/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-12",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-19",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-26",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-02",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-09",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-16",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-23",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-30",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-06",
-     "8:30 to 9:30 am",
-     "08:30"
-    ]
-   ]
-  },
-  {
-   "t": "Winter Market",
-   "cat": "out",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "See the website for details.",
-   "url": "https://duluthfolkschool.org/event/winter-market/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-12",
-     "10 am to 3 pm",
-     "10:00"
-    ]
-   ]
-  },
-  {
-   "t": "Bluegrass Christmas: Becky & The High 48s",
-   "cat": "music",
-   "free": false,
-   "place": "Sacred Heart Music Center",
-   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
-   "cost": "$20 – $25. Ticket needed.",
-   "blurb": "Celebrate the holidays bluegrass-style. Minnesota bluegrass songstress Becky Schlegel performs Christmas classics with The High 48s at 7 pm Saturday Dec.",
-   "url": "https://sacredheartmusic.org/event/bluegrass-christmas-becky-the-high-48s/",
-   "src": "Sacred Heart Music Center",
-   "on": [
-    [
-     "2026-12-12",
-     "7 to 9:30 pm",
-     "19:00"
-    ]
-   ]
-  },
-  {
-   "t": "December Free ArtDAI",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $50. Sign up ahead.",
-   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
-   "url": "https://duluthart.org/event/december-free-artdai/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2026-12-12",
-     "1 to 4 pm",
-     "13:00"
-    ]
-   ]
-  },
-  {
    "t": "Open Mic",
    "cat": "music",
    "free": true,
@@ -1318,6 +1206,59 @@
      "2027-01-15",
      "5:45 to 7:30 pm",
      "17:45"
+    ]
+   ]
+  },
+  {
+   "t": "Fika & Fiber",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
+   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-19/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-19",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2026-12-26",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-02",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-09",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-16",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-23",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-30",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-06",
+     "8:30 to 9:30 am",
+     "08:30"
     ]
    ]
   },
@@ -1607,6 +1548,11 @@
    "on": [
     [
      "2027-01-14",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-02-11",
      "5:30 to 7:30 pm",
      "17:30"
     ]
@@ -1991,6 +1937,24 @@
      "2027-02-10",
      "3:30 to 5:30 pm",
      "15:30"
+    ]
+   ]
+  },
+  {
+   "t": "Art Night Out: NOW by Rogier Gregoire and Human Interest by Esther Bubley",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Downtown",
+   "q": "DAI Downtown, 130 West Superior Street, Suite 400, Duluth, MN",
+   "cost": "Free – $100. Sign up ahead.",
+   "blurb": "Immerse yourself in the evolution of photography, from the 20th century to today, at Art Night Out.",
+   "url": "https://duluthart.org/event/art-night-out-now-by-rogier-gregoire-and-human-interest-by-esther-bubley/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-02-11",
+     "5:30 to 8 pm",
+     "17:30"
     ]
    ]
   }
