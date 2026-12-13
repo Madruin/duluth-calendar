@@ -74,7 +74,7 @@
    "weekly": {
     "dow": 2,
     "from": "2026-12-08",
-    "to": "2027-01-26",
+    "to": "2027-02-09",
     "time": "10 am to 1 pm, every Tuesday",
     "start": "10:00"
    },
@@ -256,33 +256,16 @@
    "on": [
     [
      "2027-01-31",
-     "Sunday morning",
-     "09:00"
-    ]
-   ],
-   "place": "Duluth. The starting spot is posted on the race website.",
-   "q": "",
-   "cost": "Free to watch.",
-   "blurb": "The John Beargrease Sled Dog Marathon sets off for Two Harbors. Dozens of dog teams leave one at a time.",
-   "note": "The date can move if there is not enough snow.",
-   "url": "https://beargrease.com/"
-  },
-  {
-   "t": "Get It Local Art and Gift Fair",
-   "cat": "make",
-   "free": true,
-   "on": [
-    [
-     "2026-12-12",
-     "10 am to 3 pm",
+     "Sunday morning. One listing gives 10 am to 1 pm.",
      "10:00"
     ]
    ],
-   "place": "Peace United Church of Christ, on the hillside",
-   "q": "Peace United Church of Christ, 1111 N 11th Ave E, Duluth, MN",
-   "cost": "Free to walk around.",
-   "blurb": "About 30 booths of local artists and makers from Duluth and Superior selling things they made by hand. A good place to find gifts.",
-   "url": "https://www.perfectduluthday.com/the-event/get-it-local-art-and-gift-fair-2026/"
+   "place": "Northland Country Club, on the east side of Duluth",
+   "q": "Northland Country Club, 3901 E Superior St, Duluth, MN",
+   "cost": "Free to watch.",
+   "blurb": "The John Beargrease Sled Dog Marathon sets off for Two Harbors. Dozens of dog teams leave one at a time.",
+   "note": "The date can move if there is not enough snow. Check the race website for the exact start time and where to park.",
+   "url": "https://beargrease.com/"
   },
   {
    "t": "Afternoon Book Circle in Two Harbors",
@@ -460,7 +443,7 @@
    "free": true,
    "on": [
     [
-     "2026-12-12",
+     "2027-01-09",
      "10 am to 3 pm",
      "10:00"
     ]
@@ -710,23 +693,6 @@
    "url": "https://spiritofthelake-community.squarespace.com/music-events/2027/2/5/family-dance-potluck"
   },
   {
-   "t": "Scandinavian Christmas on the Shore",
-   "cat": "food",
-   "free": true,
-   "on": [
-    [
-     "2026-12-12",
-     "9 am to 2 pm",
-     "09:00"
-    ]
-   ],
-   "place": "French River Lutheran Church, up the shore just past Duluth",
-   "q": "French River Lutheran Church, 5310 Ryan Rd, Duluth, MN",
-   "cost": "Free to come in. Bring a little money for baked goods or lunch.",
-   "blurb": "A church holiday market with Scandinavian baking, lefse, jams and handmade crafts. In past years a small cafe has served coffee, soup and sandwiches.",
-   "url": "https://www.perfectduluthday.com/duluth-events/"
-  },
-  {
    "t": "Free community supper in Two Harbors",
    "cat": "food",
    "free": true,
@@ -969,6 +935,95 @@
    "note": "The program can change on short notice. Call first if you are going just for this.",
    "url": "https://glaquarium.org/scuba-santa/",
    "phone": "218-740-3474"
+  },
+  {
+   "t": "Christmas Tableaux in Two Harbors",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2026-12-18",
+     "5 pm",
+     "17:00"
+    ]
+   ],
+   "place": "United Church of Two Harbors, about 30 minutes up the North Shore",
+   "q": "United Church of Two Harbors, 531 3rd Ave, Two Harbors, MN",
+   "cost": "Free.",
+   "blurb": "People from the church pose as still scenes from the Christmas story while music plays and passages are read. It is indoors and lasts about 45 minutes.",
+   "note": "The church's free community supper follows downstairs.",
+   "url": "https://perfectduluthday.com/the-event/christmas-tableaux-2",
+   "phone": "218-834-4257"
+  },
+  {
+   "t": "Old-Fashioned Christmas at Fairlawn Mansion",
+   "cat": "out",
+   "on": [
+    [
+     "2026-12-15",
+     "3:30 to 7:30 pm",
+     "15:30"
+    ]
+   ],
+   "place": "Fairlawn Mansion in Superior, just over the bridge in Wisconsin",
+   "q": "Fairlawn Mansion, 906 E 2nd St, Superior, WI",
+   "cost": "$12.",
+   "blurb": "Walk through a grand old house decorated for Christmas at your own pace. There are free treats, holiday music and a display of decorations from past decades.",
+   "url": "https://perfectduluthday.com/the-event/fairlawns-old-fashioned-christmas-2/all",
+   "phone": "715-394-5712"
+  },
+  {
+   "t": "Photo display at the West Duluth library: Restoring Rice",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2026-12-15",
+     "11 am to 7 pm",
+     "11:00"
+    ]
+   ],
+   "place": "West Duluth Branch Library",
+   "q": "West Duluth Branch Library, 5830 Grand Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A one-day display of photographs called Restoring Rice, set up inside the library. Drop in any time during the day.",
+   "note": "The listing gives few details. Call the library to ask more.",
+   "url": "https://perfectduluthday.com/duluth-events/category/exhibitions"
+  },
+  {
+   "t": "History talk in Superior: logging and log marks",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-07",
+     "5 to 6:30 pm",
+     "17:00"
+    ]
+   ],
+   "place": "Douglas County Historical Society in Superior, just over the bridge in Wisconsin",
+   "q": "Douglas County Historical Society, 1101 John Ave, Superior, WI",
+   "cost": "Free.",
+   "blurb": "A local expert talks about the logging days around Superior and the marks that lumber companies stamped on their logs to tell them apart. Everyone is welcome.",
+   "url": "https://douglashistory.org/events/history-talk-log-marks-and-logging/",
+   "phone": "715-392-8449"
+  },
+  {
+   "t": "Introduction to Relief Woodcarving",
+   "cat": "make",
+   "on": [
+    [
+     "2027-02-06",
+     "Noon. It runs about three hours.",
+     "12:00"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$50.",
+   "blurb": "A longtime woodcarver teaches beginners how to carve a picture into a flat piece of wood. It is one afternoon, for adults and teens.",
+   "note": "Sign up ahead. Ask what tools to bring.",
+   "url": "https://perfectduluthday.com/venue/spirit-of-the-lake-community-school"
   }
  ],
  "places": [
