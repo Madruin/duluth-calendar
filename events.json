@@ -99,32 +99,6 @@
    "url": "https://www.perfectduluthday.com/duluth-events/"
   },
   {
-   "t": "The Nutcracker: A Duluth Tale",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-11",
-     "7 pm",
-     "19:00"
-    ],
-    [
-     "2026-12-12",
-     "3 pm",
-     "15:00"
-    ],
-    [
-     "2026-12-13",
-     "3 pm",
-     "15:00"
-    ]
-   ],
-   "place": "DECC Symphony Hall",
-   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
-   "cost": "Ticket needed.",
-   "blurb": "The Minnesota Ballet's Nutcracker, set in Duluth, with lumberjacks and snowflakes.",
-   "url": "https://visitduluth.com/events/calendar/"
-  },
-  {
    "t": "Explore Vegan",
    "cat": "food",
    "free": true,
@@ -448,24 +422,6 @@
    "cost": "Free to come in and look.",
    "blurb": "A group of local women artists sells things they made by hand, such as jewelry, photo cards, hand-dyed yarn and clothing. It happens on the second Saturday of each month.",
    "url": "https://www.perfectduluthday.com/the-event/nice-girls-of-the-north-second-saturday-marketplace/"
-  },
-  {
-   "t": "Holiday concert with a string quartet",
-   "cat": "music",
-   "free": true,
-   "on": [
-    [
-     "2026-12-13",
-     "12:30 pm",
-     "12:30"
-    ]
-   ],
-   "place": "United Protestant Church, on the far west side of Duluth",
-   "q": "United Protestant Church, 830 88th Ave W, Duluth, MN",
-   "cost": "Free. A basket is passed for donations.",
-   "blurb": "A singer and four string players perform Christmas music in a church. They have given this concert every year for 25 years.",
-   "url": "https://www.perfectduluthday.com/venue/united-protestant-church/",
-   "phone": "218-626-2570"
   },
   {
    "t": "Free supper and bingo",
@@ -1019,6 +975,59 @@
    "blurb": "A longtime woodcarver teaches beginners how to carve a picture into a flat piece of wood. It is one afternoon, for adults and teens.",
    "note": "Sign up ahead. Ask what tools to bring.",
    "url": "https://perfectduluthday.com/venue/spirit-of-the-lake-community-school"
+  },
+  {
+   "t": "Free planetarium show at the university",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-16",
+     "7 pm. Doors open at 6:30.",
+     "19:00"
+    ]
+   ],
+   "place": "Marshall W. Alworth Planetarium, on the university campus",
+   "q": "Marshall W. Alworth Planetarium, 1023 University Dr, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Sit back in a round theater while the night sky is shown on the domed ceiling and a guide explains what you are seeing. The Wednesday night shows are free for everyone.",
+   "note": "This is the last free Wednesday show listed for December. Call to ask about parking and about January shows.",
+   "url": "https://scse.d.umn.edu/marshall-w-alworth-planetarium/tickets",
+   "phone": "218-726-7129"
+  },
+  {
+   "t": "Make paper ornaments in Two Harbors",
+   "cat": "make",
+   "on": [
+    [
+     "2026-12-29",
+     "Noon to 1 pm",
+     "12:00"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "Drop in at the library to make paper ornaments. All supplies are provided and all ages are welcome, so expect some children too.",
+   "url": "https://www.twoharborspubliclibrary.com/events/",
+   "phone": "218-834-3148"
+  },
+  {
+   "t": "Film showing in Two Harbors: Bloom",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-19",
+     "4:30 to 6:30 pm",
+     "16:30"
+    ]
+   ],
+   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
+   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
+   "cost": "No price is listed. Library programs are normally free.",
+   "blurb": "A theater company shows its film about a young person with a disability growing up. It is for adults and teens, and snacks are provided.",
+   "url": "https://www.twoharborspubliclibrary.com/events/",
+   "phone": "218-834-3148"
   },
   {
    "t": "Weekly Afternoon Open Studio",
