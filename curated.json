@@ -1033,6 +1033,142 @@
    "blurb": "A theater company shows its film about a young person with a disability growing up. It is for adults and teens, and snacks are provided.",
    "url": "https://www.twoharborspubliclibrary.com/events/",
    "phone": "218-834-3148"
+  },
+  {
+   "t": "Winter farmers market in Lincoln Park",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-16",
+     "3 to 6 pm",
+     "15:00"
+    ]
+   ],
+   "place": "Harrison Community Center, in the Lincoln Park neighborhood",
+   "q": "Harrison Community Center, 3002 W 3rd St, Duluth, MN",
+   "cost": "Free to walk in. Bring money if you want to buy something.",
+   "blurb": "An indoor market where local growers and makers sell food and handmade goods. It is run by the Twin Ports Roots Market.",
+   "note": "The market meets about twice a month on Wednesdays this winter. Only this date has been posted so far.",
+   "url": "https://doduluth.com/craft-fair/"
+  },
+  {
+   "t": "Craft 'N Chat in Proctor",
+   "cat": "make",
+   "on": [
+    [
+     "2026-12-19",
+     "9 am to 3 pm",
+     "09:00"
+    ],
+    [
+     "2027-01-16",
+     "9 am to 3 pm",
+     "09:00"
+    ]
+   ],
+   "place": "Proctor Area Community Center, about 15 minutes west of Duluth, in the Chamber Room",
+   "q": "Proctor Area Community Center, 100 Pionk Dr, Proctor, MN",
+   "cost": "$2, paid at the door.",
+   "blurb": "Bring your knitting, sewing or any craft project and work on it at a table with other adults. Coffee and treats are set out. Come and go any time during the day.",
+   "note": "It is held on the third Saturday of each month. You can just walk in.",
+   "url": "https://ph.arux.app/course/3082/2026-2027/craft-n-chat",
+   "phone": "218-628-6293"
+  },
+  {
+   "t": "Free community breakfast in West Duluth",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-26",
+     "9 to 10:30 am",
+     "09:00"
+    ],
+    [
+     "2027-01-23",
+     "9 to 10:30 am",
+     "09:00"
+    ]
+   ],
+   "place": "Our Savior's Lutheran Church, in West Duluth",
+   "q": "Our Savior's Evangelical Lutheran Church, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A hot breakfast of egg bake, pancakes, sausage, toast, fruit and coffee, open to everyone. It is served on the fourth Saturday of each month.",
+   "note": "The December date falls the day after Christmas. Check with the church before going that day.",
+   "url": "https://www.oursaviorsduluth.org/community-breakfast.html"
+  },
+  {
+   "t": "Journaling Club",
+   "cat": "books",
+   "on": [
+    [
+     "2027-01-09",
+     "1 pm",
+     "13:00"
+    ],
+    [
+     "2027-01-16",
+     "1 pm",
+     "13:00"
+    ],
+    [
+     "2027-01-23",
+     "1 pm",
+     "13:00"
+    ],
+    [
+     "2027-02-06",
+     "1 pm",
+     "13:00"
+    ],
+    [
+     "2027-02-13",
+     "1 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Halcyon House, downtown",
+   "q": "Halcyon House, 11 E Michigan St, Duluth, MN",
+   "cost": "Free on most dates. Some dates may ask for $5.",
+   "blurb": "A Saturday afternoon get-together for adults who like to write in a journal, led by two local hosts. Beginners are welcome.",
+   "note": "The end time is not listed. Call to ask how long it runs and what to bring.",
+   "url": "https://www.perfectduluthday.com/venue/halcyon-house/",
+   "phone": "218-464-0651"
+  },
+  {
+   "t": "Free Sunday supper in Superior",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2027-01-10",
+     "5:30 to 6:30 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Pilgrim Lutheran Church in Superior, just over the bridge in Wisconsin",
+   "q": "Pilgrim Lutheran Church, Superior, WI",
+   "cost": "Free.",
+   "blurb": "A free community supper that the church hosts about once a month on a Sunday evening.",
+   "note": "The next one after this is February 14.",
+   "url": "https://gottabesuperior.com/series/first-sunday-suppers-pilgrim-lutheran-church-superior/"
+  },
+  {
+   "t": "Afternoon concert: two opera singers",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-24",
+     "3 pm. Doors open at 2:30.",
+     "15:00"
+    ]
+   ],
+   "place": "Pilgrim Congregational Church, on the east side of Duluth",
+   "q": "Pilgrim Congregational Church, 2310 E 4th St, Duluth, MN",
+   "cost": "$35 ahead or $40 at the door. Age 62 and up pay $30 ahead or $35 at the door.",
+   "blurb": "A Sunday afternoon of songs from a married pair of opera singers, one of them raised in Duluth. It is part of the Matinee Musicale concert series, and a free reception follows.",
+   "url": "https://www.matineemusicale.org/2026-27-concerts"
   }
  ],
  "places": [
