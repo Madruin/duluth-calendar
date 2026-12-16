@@ -601,6 +601,7 @@
    "q": "Zeitgeist, 222 E Superior St, Duluth, MN",
    "cost": "$15.",
    "blurb": "A holiday variety show of songs for all ages, now in its fourth year. Ticket money supports the theater.",
+   "note": "The theater's website shows December 22 in one place and December 27 in another. Call to confirm the date before you go.",
    "url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&epguid=5f4c3824-d436-446b-a2d5-e3f1298d4df2&mdy=12/22/2026&",
    "phone": "218-726-5430"
   },
@@ -762,43 +763,6 @@
    "phone": "218-726-8222"
   },
   {
-   "t": "Messiah Singalong",
-   "cat": "music",
-   "free": true,
-   "on": [
-    [
-     "2026-12-15",
-     "7 pm",
-     "19:00"
-    ]
-   ],
-   "place": "Mitchell Auditorium, at the College of St. Scholastica",
-   "q": "Mitchell Auditorium, 1200 Kenwood Ave, Duluth, MN",
-   "cost": "Free. Donations are welcome.",
-   "blurb": "Everyone in the audience sings along to Handel's Messiah with local musicians and students. This is the 44th year. You sit with others who sing in your range, or you can simply listen.",
-   "note": "Copies of the music are handed out at the door.",
-   "url": "https://perfectduluthday.com/the-event/messiah-singalong",
-   "phone": "218-723-7000"
-  },
-  {
-   "t": "Senior Bingo in Superior",
-   "cat": "meet",
-   "on": [
-    [
-     "2026-12-15",
-     "2 to 3 pm",
-     "14:00"
-    ]
-   ],
-   "place": "Lew Martin Senior Center in Superior, just over the bridge in Wisconsin",
-   "q": "Lew Martin Senior Center, 1527 Tower Ave, Superior, WI",
-   "cost": "No price is listed. No sign-up needed.",
-   "blurb": "An hour of bingo for older adults, run by the Superior library, with small prizes to win.",
-   "note": "The senior center is across the street from the library.",
-   "url": "https://superiorlibrary.org/venue/lew-martin-senior-center/",
-   "phone": "715-394-3644"
-  },
-  {
    "t": "Help with your phone or tablet at the Superior library",
    "cat": "meet",
    "on": [
@@ -905,41 +869,6 @@
    "note": "The church's free community supper follows downstairs.",
    "url": "https://perfectduluthday.com/the-event/christmas-tableaux-2",
    "phone": "218-834-4257"
-  },
-  {
-   "t": "Old-Fashioned Christmas at Fairlawn Mansion",
-   "cat": "out",
-   "on": [
-    [
-     "2026-12-15",
-     "3:30 to 7:30 pm",
-     "15:30"
-    ]
-   ],
-   "place": "Fairlawn Mansion in Superior, just over the bridge in Wisconsin",
-   "q": "Fairlawn Mansion, 906 E 2nd St, Superior, WI",
-   "cost": "$12.",
-   "blurb": "Walk through a grand old house decorated for Christmas at your own pace. There are free treats, holiday music and a display of decorations from past decades.",
-   "url": "https://perfectduluthday.com/the-event/fairlawns-old-fashioned-christmas-2/all",
-   "phone": "715-394-5712"
-  },
-  {
-   "t": "Photo display at the West Duluth library: Restoring Rice",
-   "cat": "make",
-   "free": true,
-   "on": [
-    [
-     "2026-12-15",
-     "11 am to 7 pm",
-     "11:00"
-    ]
-   ],
-   "place": "West Duluth Branch Library",
-   "q": "West Duluth Branch Library, 5830 Grand Ave, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "A one-day display of photographs called Restoring Rice, set up inside the library. Drop in any time during the day.",
-   "note": "The listing gives few details. Call the library to ask more.",
-   "url": "https://perfectduluthday.com/duluth-events/category/exhibitions"
   },
   {
    "t": "History talk in Superior: logging and log marks",
@@ -1164,6 +1093,121 @@
    "cost": "$35 ahead or $40 at the door. Age 62 and up pay $30 ahead or $35 at the door.",
    "blurb": "A Sunday afternoon of songs from a married pair of opera singers, one of them raised in Duluth. It is part of the Matinee Musicale concert series, and a free reception follows.",
    "url": "https://www.matineemusicale.org/2026-27-concerts"
+  },
+  {
+   "t": "Tour famous museums online: a class for older adults",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2026-12-17",
+     "2 to 3 pm",
+     "14:00"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "Free. No sign-up needed.",
+   "blurb": "A one-hour class that shows how to look around the world's great museums on a tablet or computer from home. It is part of a series made for older adults.",
+   "url": "https://superiorlibrary.org/event/senior-planet-virtual-museum-tours/",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Saturday afternoon movie: Home Alone",
+   "cat": "meet",
+   "on": [
+    [
+     "2026-12-19",
+     "1 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Zinema, the movie theater at Zeitgeist, downtown",
+   "q": "Zeitgeist, 222 E Superior St, Duluth, MN",
+   "cost": "Ticket needed. The price is not listed, so check the website or call.",
+   "blurb": "A one-time showing of the 1990 Christmas comedy on the big screen. It runs about an hour and 45 minutes.",
+   "url": "https://zeitgeistarts.com/zinema2/",
+   "phone": "218-336-1415"
+  },
+  {
+   "t": "Discount Wednesdays at the aquarium",
+   "cat": "out",
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-16",
+    "to": "2027-02-24",
+    "time": "10 am to 6 pm, every Wednesday",
+    "start": "10:00"
+   },
+   "place": "Great Lakes Aquarium, by the harbor",
+   "q": "Great Lakes Aquarium, 353 Harbor Dr, Duluth, MN",
+   "cost": "$6 on Wednesdays. Parking costs extra.",
+   "blurb": "Every Wednesday this winter the aquarium lowers its ticket price to $6. It is an indoor place to spend a couple of hours learning about Lake Superior and its fish.",
+   "note": "The Wednesday price runs through February 24.",
+   "url": "https://glaquarium.org/wonder-wednesday/",
+   "phone": "218-740-3474"
+  },
+  {
+   "t": "Christmas Bird Count in Superior",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-02",
+     "Sunrise to sunset, Saturday. The listing gives 7 am to 5 pm.",
+     "07:00"
+    ]
+   ],
+   "place": "Around Superior, just over the bridge in Wisconsin. You are told where to go after you sign up.",
+   "q": "Superior, WI",
+   "cost": "No charge is listed. Sign up ahead online.",
+   "blurb": "Volunteers spend the day counting winter birds for a yearly nationwide tally. Beginners are welcome and are paired with experienced bird watchers.",
+   "note": "Sign-up closes about a week before. Dress for the weather and bring binoculars if you have them. A few pairs can be borrowed.",
+   "url": "https://folsr.org/events/ng4pct7hjlktxxyx7wd7zecjkhx55d"
+  },
+  {
+   "t": "Learn to knit: beginner class at Yarn Harbor",
+   "cat": "make",
+   "on": [
+    [
+     "2027-01-22",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-01-29",
+     "5:30 to 7:30 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Yarn Harbor, the yarn shop in Lakeside",
+   "q": "Yarn Harbor, 4629 E Superior St, Duluth, MN",
+   "cost": "$55 for both evenings. Yarn and needles are extra. Sign up ahead.",
+   "blurb": "A two-evening class for people who have never knitted or want a refresher. You learn the basic stitches while making a small, cozy project.",
+   "note": "The same class is offered again in late February and in March.",
+   "url": "https://yarnharborduluth.com/collections/classes/products/knitting-101-lets-start-in-the-round",
+   "phone": "218-724-6432"
+  },
+  {
+   "t": "Beginner weaving class at Yarn Harbor: weave a scarf",
+   "cat": "make",
+   "on": [
+    [
+     "2027-01-23",
+     "10 am to 4 pm",
+     "10:00"
+    ],
+    [
+     "2027-02-13",
+     "10 to 11 am. A short finishing session.",
+     "10:00"
+    ]
+   ],
+   "place": "Yarn Harbor, the yarn shop in Lakeside",
+   "q": "Yarn Harbor, 4629 E Superior St, Duluth, MN",
+   "cost": "$85. Sign up ahead. You bring your own yarn. A small loom can be rented from the shop for an extra fee.",
+   "blurb": "A class for new weavers. You set up a small table loom and weave a simple scarf, step by step, then come back for a short session to finish it.",
+   "url": "https://yarnharborduluth.com/collections/classes/products/rigid-heddle-weaving-101",
+   "phone": "218-724-6432"
   },
   {
    "t": "The Flying Tortoises Run Club",
@@ -2129,6 +2173,24 @@
      "2027-02-11",
      "5:30 to 8 pm",
      "17:30"
+    ]
+   ]
+  },
+  {
+   "t": "Birds of a Feather: Organ concert for families",
+   "cat": "out",
+   "free": true,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The Friends of the Felgemaker invite families to a musical program that explores the historic Felgemaker pipe organ.",
+   "url": "https://sacredheartmusic.org/event/birds-of-a-feather-organ-concert-for-families/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2027-02-13",
+     "10 to 11:30 am",
+     "10:00"
     ]
    ]
   }
