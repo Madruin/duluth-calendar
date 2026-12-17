@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -291,24 +291,6 @@
    "blurb": "A weekly get-together run by the Duluth Fiber Guild. Bring your knitting or any handwork, show what you are making, and see what others are trying.",
    "note": "Ask at the shop before your first visit to be sure the group is meeting that week.",
    "url": "https://duluthfiberguild.org/interest-groups"
-  },
-  {
-   "t": "Free noon concert by opera singers at City Hall",
-   "cat": "music",
-   "free": true,
-   "on": [
-    [
-     "2026-12-16",
-     "Noon",
-     "12:00"
-    ]
-   ],
-   "place": "Duluth City Hall, in the first floor rotunda",
-   "q": "Duluth City Hall, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Singers from Lyric Opera of the North, the local opera company, give a short lunchtime concert in the lobby of City Hall once a month.",
-   "url": "https://loonopera.org/events/city-hall-artist-residency-concerts/",
-   "phone": "218-464-0922"
   },
   {
    "t": "Community Song Circle",
@@ -906,25 +888,6 @@
    "url": "https://perfectduluthday.com/venue/spirit-of-the-lake-community-school"
   },
   {
-   "t": "Free planetarium show at the university",
-   "cat": "out",
-   "free": true,
-   "on": [
-    [
-     "2026-12-16",
-     "7 pm. Doors open at 6:30.",
-     "19:00"
-    ]
-   ],
-   "place": "Marshall W. Alworth Planetarium, on the university campus",
-   "q": "Marshall W. Alworth Planetarium, 1023 University Dr, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Sit back in a round theater while the night sky is shown on the domed ceiling and a guide explains what you are seeing. The Wednesday night shows are free for everyone.",
-   "note": "This is the last free Wednesday show listed for December. Call to ask about parking and about January shows.",
-   "url": "https://scse.d.umn.edu/marshall-w-alworth-planetarium/tickets",
-   "phone": "218-726-7129"
-  },
-  {
    "t": "Make paper ornaments in Two Harbors",
    "cat": "make",
    "on": [
@@ -957,24 +920,6 @@
    "blurb": "A theater company shows its film about a young person with a disability growing up. It is for adults and teens, and snacks are provided.",
    "url": "https://www.twoharborspubliclibrary.com/events/",
    "phone": "218-834-3148"
-  },
-  {
-   "t": "Winter farmers market in Lincoln Park",
-   "cat": "food",
-   "free": true,
-   "on": [
-    [
-     "2026-12-16",
-     "3 to 6 pm",
-     "15:00"
-    ]
-   ],
-   "place": "Harrison Community Center, in the Lincoln Park neighborhood",
-   "q": "Harrison Community Center, 3002 W 3rd St, Duluth, MN",
-   "cost": "Free to walk in. Bring money if you want to buy something.",
-   "blurb": "An indoor market where local growers and makers sell food and handmade goods. It is run by the Twin Ports Roots Market.",
-   "note": "The market meets about twice a month on Wednesdays this winter. Only this date has been posted so far.",
-   "url": "https://doduluth.com/craft-fair/"
   },
   {
    "t": "Craft 'N Chat in Proctor",
@@ -1210,90 +1155,51 @@
    "phone": "218-724-6432"
   },
   {
-   "t": "The Flying Tortoises Run Club",
-   "cat": "out",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Welcome to the club. Everyone is invited!",
-   "url": "https://duluthfolkschool.org/event/the-flying-tortoises-run-club/2026-12-16/",
-   "src": "Duluth Folk School",
+   "t": "Author visits at Zenith Bookstore",
+   "cat": "books",
    "on": [
     [
-     "2026-12-16",
-     "6 to 7 pm",
-     "18:00"
+     "2027-01-02",
+     "1 pm. Meet the author of a science fiction novel for young adults.",
+     "13:00"
     ],
     [
-     "2026-12-23",
-     "6 to 7 pm",
-     "18:00"
+     "2027-01-07",
+     "7 pm. An evening with a mystery writer who used to live in Duluth.",
+     "19:00"
     ],
     [
-     "2026-12-30",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-06",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-13",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-20",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-27",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-02-03",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-02-10",
-     "6 to 7 pm",
-     "18:00"
+     "2027-01-23",
+     "2 to 4 pm. Meet a retired judge who writes novels set in northern Minnesota.",
+     "14:00"
     ]
-   ]
+   ],
+   "place": "Zenith Bookstore, in West Duluth",
+   "q": "Zenith Bookstore, 318 N Central Ave, Duluth, MN",
+   "cost": "The first two are free. No price is listed for January 23.",
+   "blurb": "A small neighborhood bookshop where writers stop in to talk with readers and sign books. You can come just to listen and browse.",
+   "note": "The authors are Benjamin Sonnek on January 2, Lily Gardner on January 7 and Mark Munger on January 23. Call the shop to confirm before you go.",
+   "url": "https://perfectduluthday.com/venue/zenith-bookstore",
+   "phone": "218-606-1777"
   },
   {
-   "t": "Weekly Creative Studio",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $10. Sign up ahead.",
-   "blurb": "Bring your own supplies and projects to connect with others during this dedicated weekly three-hour creative session.",
-   "url": "https://duluthart.org/event/weekly-creative-studio/2026-12-16/",
-   "src": "Duluth Art Institute",
+   "t": "Cold Front: free winter festival by the harbor",
+   "cat": "out",
+   "free": true,
    "on": [
     [
-     "2026-12-16",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-23",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2026-12-30",
-     "5 to 8 pm",
-     "17:00"
+     "2027-02-06",
+     "Noon to 7 pm",
+     "12:00"
     ]
-   ]
+   ],
+   "place": "Bayfront Festival Park, by the harbor",
+   "q": "Bayfront Festival Park, 600 W Railroad St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The city's outdoor winter party, with bonfires, ice skating, sledding, curling and skiing to try or just to watch. It is run by Duluth Parks and Recreation.",
+   "note": "Dress warm. It is all outdoors. Parking is in a snow-packed gravel lot, and the paths have gentle slopes and no stairs.",
+   "url": "https://visitduluth.com/event/cold-front-duluth/",
+   "phone": "218-730-4300"
   },
   {
    "t": "Nerd Nite",
@@ -1524,6 +1430,82 @@
      "2026-12-29",
      "12:30 to 3:30 pm",
      "12:30"
+    ]
+   ]
+  },
+  {
+   "t": "The Flying Tortoises Run Club",
+   "cat": "out",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Welcome to the club. Everyone is invited!",
+   "url": "https://duluthfolkschool.org/event/the-flying-tortoises-run-club/2026-12-23/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-23",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2026-12-30",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-06",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-13",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-20",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-27",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-03",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-10",
+     "6 to 7 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Weekly Creative Studio",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $10. Sign up ahead.",
+   "blurb": "Bring your own supplies and projects to connect with others during this dedicated weekly three-hour creative session.",
+   "url": "https://duluthart.org/event/weekly-creative-studio/2026-12-23/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-23",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2026-12-30",
+     "5 to 8 pm",
+     "17:00"
     ]
    ]
   },
