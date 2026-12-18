@@ -1045,24 +1045,6 @@
    "url": "https://www.matineemusicale.org/2026-27-concerts"
   },
   {
-   "t": "Tour famous museums online: a class for older adults",
-   "cat": "meet",
-   "free": true,
-   "on": [
-    [
-     "2026-12-17",
-     "2 to 3 pm",
-     "14:00"
-    ]
-   ],
-   "place": "Superior Public Library, just over the bridge in Wisconsin",
-   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
-   "cost": "Free. No sign-up needed.",
-   "blurb": "A one-hour class that shows how to look around the world's great museums on a tablet or computer from home. It is part of a series made for older adults.",
-   "url": "https://superiorlibrary.org/event/senior-planet-virtual-museum-tours/",
-   "phone": "715-394-8860"
-  },
-  {
    "t": "Saturday afternoon movie: Home Alone",
    "cat": "meet",
    "on": [
@@ -1205,6 +1187,82 @@
    "note": "Dress warm. It is all outdoors. Parking is in a snow-packed gravel lot, and the paths have gentle slopes and no stairs.",
    "url": "https://visitduluth.com/event/cold-front-duluth/",
    "phone": "218-730-4300"
+  },
+  {
+   "t": "Coffee and a Chat in Two Harbors",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-12",
+     "1 to 3 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Two Harbors Community Center, about 30 minutes up the North Shore",
+   "q": "Two Harbors Community Center, 417 South Ave, Two Harbors, MN",
+   "cost": "No price is listed.",
+   "blurb": "An afternoon of coffee, treats and a chance to sit and visit with other people. It is put on by Community Partners, a Two Harbors community group.",
+   "note": "Call to ask if you need to sign up.",
+   "url": "https://communitypartnersth.org/our-events/",
+   "phone": "218-834-8024"
+  },
+  {
+   "t": "Afternoon Bingo in Two Harbors",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-21",
+     "1 to 3 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Two Harbors Community Center, about 30 minutes up the North Shore",
+   "q": "Two Harbors Community Center, 417 South Ave, Two Harbors, MN",
+   "cost": "No price is listed.",
+   "blurb": "A friendly afternoon of bingo with drinks, snacks and prizes provided. It is put on by Community Partners, a Two Harbors community group.",
+   "note": "Call to ask if you need to sign up.",
+   "url": "https://communitypartnersth.org/our-events/",
+   "phone": "218-834-8024"
+  },
+  {
+   "t": "Coffee and a Concert in Two Harbors",
+   "cat": "music",
+   "on": [
+    [
+     "2027-02-09",
+     "1 to 3 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Two Harbors Community Center, about 30 minutes up the North Shore",
+   "q": "Two Harbors Community Center, 417 South Ave, Two Harbors, MN",
+   "cost": "No price is listed.",
+   "blurb": "Coffee, treats and live music on a Tuesday afternoon. It is put on by Community Partners, a Two Harbors community group.",
+   "note": "The listing does not say who is playing. Call to ask.",
+   "url": "https://communitypartnersth.org/our-events/",
+   "phone": "218-834-8024"
+  },
+  {
+   "t": "Two Harbors Winter Frolic",
+   "cat": "out",
+   "on": [
+    [
+     "2027-02-12",
+     "Friday. The times for this year are not posted yet.",
+     ""
+    ],
+    [
+     "2027-02-13",
+     "Saturday. The times for this year are not posted yet.",
+     ""
+    ]
+   ],
+   "place": "Downtown Two Harbors, about 30 minutes up the North Shore",
+   "q": "Two Harbors, MN",
+   "cost": "No entry fee is listed. Some activities may charge.",
+   "blurb": "The town's yearly winter weekend. Last year it had a pancake breakfast, a craft and vendor fair, sled dogs to meet, bonfires, carriage rides and fireworks over the bay.",
+   "note": "Only the dates are set so far. Check the festival website for the schedule closer to the weekend. No phone number is listed. Much of it is outdoors, so dress warm.",
+   "url": "https://twoharborswinterfrolic.com/"
   }
  ],
  "places": [
