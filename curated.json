@@ -104,25 +104,6 @@
    "url": "https://www.perfectduluthday.com/duluth-events/"
   },
   {
-   "t": "Explore Vegan",
-   "cat": "food",
-   "free": true,
-   "on": [
-    [
-     "2026-12-18",
-     "10:30 am",
-     "10:30"
-    ]
-   ],
-   "place": "Duluth Public Library. Call to ask which branch.",
-   "q": "Mount Royal Branch Library, 105 Mount Royal Shopping Circle, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "A monthly library get-together about plant-based cooking and eating.",
-   "note": "In past years it met at the Mt. Royal branch. Call to confirm.",
-   "url": "https://duluthlibrary.org/",
-   "phone": "218-730-4290"
-  },
-  {
    "t": "West Duluth Book Club",
    "cat": "books",
    "free": true,
@@ -171,6 +152,11 @@
    "on": [
     [
      "2027-01-06",
+     "3 to 4 pm",
+     "15:00"
+    ],
+    [
+     "2027-02-03",
      "3 to 4 pm",
      "15:00"
     ]
@@ -402,6 +388,11 @@
      "2027-01-09",
      "10 am to 3 pm",
      "10:00"
+    ],
+    [
+     "2027-02-13",
+     "10 am to 3 pm",
+     "10:00"
     ]
    ],
    "place": "Spirit of the Lake Community Arts, in Lakeside",
@@ -443,23 +434,6 @@
    "note": "Call the church first to make sure it is on, especially around the holidays.",
    "url": "https://www.perfectduluthday.com/the-event/wednesday-night-supper-and-bingo/2027-07-21/",
    "phone": "218-722-1745"
-  },
-  {
-   "t": "A Bell Noël: holiday handbell concert",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-18",
-     "7 pm",
-     "19:00"
-    ]
-   ],
-   "place": "First United Methodist Church, on Skyline Parkway",
-   "q": "First United Methodist Church, 230 E Skyline Pkwy, Duluth, MN",
-   "cost": "$10 to $25. Tickets are sold at the door.",
-   "blurb": "Strikepoint, a Duluth group that plays music on handbells, gives its holiday concert with guest musicians.",
-   "url": "https://perfectduluthday.com/the-event/a-bell-noel-ringing-in-the-holidays",
-   "phone": "218-727-5021"
   },
   {
    "t": "Live music at the Superior library",
@@ -557,24 +531,6 @@
    "phone": "218-834-3148"
   },
   {
-   "t": "Music Then and Now in Two Harbors",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-18",
-     "10 to 11 am",
-     "10:00"
-    ]
-   ],
-   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
-   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
-   "cost": "No price is listed. Library programs are normally free.",
-   "blurb": "A morning music program at the library, open to all ages.",
-   "note": "The library's listing gives few details. Call to ask what to expect.",
-   "url": "https://www.twoharborspubliclibrary.com/events/",
-   "phone": "218-834-3148"
-  },
-  {
    "t": "Salmela Sisters' Winter Cabaret",
    "cat": "music",
    "on": [
@@ -630,24 +586,6 @@
    "blurb": "Easy folk dances taught as you go, plus a shared meal. All ages come, and no dance experience is needed.",
    "note": "Bring a dish to share. They ask you to sign up ahead on their website.",
    "url": "https://spiritofthelake-community.squarespace.com/music-events/2027/2/5/family-dance-potluck"
-  },
-  {
-   "t": "Free community supper in Two Harbors",
-   "cat": "food",
-   "free": true,
-   "on": [
-    [
-     "2026-12-18",
-     "5:45 pm",
-     "17:45"
-    ]
-   ],
-   "place": "United Church of Two Harbors, about 30 minutes up the North Shore",
-   "q": "United Church of Two Harbors, 531 3rd Ave, Two Harbors, MN",
-   "cost": "Free.",
-   "blurb": "A free sit-down dinner with dessert for anyone who wants to come. It is held on the third Friday of each month.",
-   "note": "Listings give slightly different start times, 5:30 or 5:45 pm. Arriving at 5:45 is safe.",
-   "url": "https://www.perfectduluthday.com/duluth-events/category/food-drink/"
   },
   {
    "t": "Short and Sweet Book Club in Two Harbors",
@@ -837,25 +775,6 @@
    "note": "The program can change on short notice. Call first if you are going just for this.",
    "url": "https://glaquarium.org/scuba-santa/",
    "phone": "218-740-3474"
-  },
-  {
-   "t": "Christmas Tableaux in Two Harbors",
-   "cat": "music",
-   "free": true,
-   "on": [
-    [
-     "2026-12-18",
-     "5 pm",
-     "17:00"
-    ]
-   ],
-   "place": "United Church of Two Harbors, about 30 minutes up the North Shore",
-   "q": "United Church of Two Harbors, 531 3rd Ave, Two Harbors, MN",
-   "cost": "Free.",
-   "blurb": "People from the church pose as still scenes from the Christmas story while music plays and passages are read. It is indoors and lasts about 45 minutes.",
-   "note": "The church's free community supper follows downstairs.",
-   "url": "https://perfectduluthday.com/the-event/christmas-tableaux-2",
-   "phone": "218-834-4257"
   },
   {
    "t": "History talk in Superior: logging and log marks",
@@ -1263,6 +1182,47 @@
    "blurb": "The town's yearly winter weekend. Last year it had a pancake breakfast, a craft and vendor fair, sled dogs to meet, bonfires, carriage rides and fireworks over the bay.",
    "note": "Only the dates are set so far. Check the festival website for the schedule closer to the weekend. No phone number is listed. Much of it is outdoors, so dress warm.",
    "url": "https://twoharborswinterfrolic.com/"
+  },
+  {
+   "t": "Memoir and true-story writing circle",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-14",
+     "6 pm. The end time is not listed.",
+     "18:00"
+    ]
+   ],
+   "place": "Studio Café, downtown",
+   "q": "Studio Café, 102 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A small group of people who write about their own lives and other true stories. They share tips and read each other's pages in a friendly way. Beginners are welcome.",
+   "note": "It meets the second Thursday of each month. Call first to say you are coming and to ask what to bring.",
+   "url": "https://www.perfectduluthday.com/the-event/memoir-non-fiction-writing-circle-2026-06-11/",
+   "phone": "218-428-6329"
+  },
+  {
+   "t": "Banff Mountain Film Festival: outdoor adventure films",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-08",
+     "7 pm",
+     "19:00"
+    ],
+    [
+     "2027-01-09",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "$30. Ticket needed.",
+   "blurb": "An evening of short films about mountains, wild places and outdoor adventure, shown on a big screen. It travels the world each year and stops in Duluth for two nights.",
+   "note": "The end time is not listed. Plan on a full evening.",
+   "url": "https://www.perfectduluthday.com/the-event/banff-mountain-film-festival/"
   }
  ],
  "places": [
