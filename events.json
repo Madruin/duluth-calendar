@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -121,24 +121,6 @@
    "note": "Call the library to ask which book they are reading this month.",
    "url": "https://duluthlibrary.org/",
    "phone": "218-730-4280"
-  },
-  {
-   "t": "Holiday Book Flood at the Depot",
-   "cat": "books",
-   "free": true,
-   "on": [
-    [
-     "2026-12-19",
-     "10 am to 1 pm",
-     "10:00"
-    ]
-   ],
-   "place": "The Depot, downtown, in the Great Hall",
-   "q": "St. Louis County Depot, 506 W Michigan St, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "The library's winter reading party, borrowed from Iceland, where people give each other books and read together. In past years there were free books, music and coffee.",
-   "url": "https://experiencethedepot.org/events/jolabokaflod-holiday-book-flood",
-   "phone": "218-730-4200"
   },
   {
    "t": "Mt. Royal Book Club",
@@ -431,24 +413,6 @@
    "phone": "218-722-1745"
   },
   {
-   "t": "Live music at the Superior library",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-19",
-     "10:30 to 11:30 am",
-     "10:30"
-    ]
-   ],
-   "place": "Superior Public Library, just over the bridge in Wisconsin",
-   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
-   "cost": "No price is listed. Library programs are normally free.",
-   "blurb": "An hour of live music on a Saturday morning inside the public library in Superior.",
-   "note": "The library has not said who is playing. Call to ask.",
-   "url": "https://superiorlibrary.org/events/category/adult-event/month/",
-   "phone": "715-394-8860"
-  },
-  {
    "t": "Page Turners Book Club in Superior",
    "cat": "books",
    "on": [
@@ -488,20 +452,6 @@
    "blurb": "Bring one or two old or collectible things from home and a local expert will tell you about them and what they may be worth. If something is too big or fragile, bring clear photos.",
    "note": "Sign in when you arrive, before 2:30 pm. It can be called off in bad weather.",
    "url": "https://www.thehistorypeople.org/single-post/antique-appraisal-dates"
-  },
-  {
-   "t": "Gingerbread City on display",
-   "cat": "make",
-   "run": {
-    "from": "2026-12-10",
-    "to": "2026-12-19",
-    "time": "No set hours. See it when the building is open for a class or event, such as Tuesday open art time from 10 am to 1 pm."
-   },
-   "place": "Spirit of the Lake Community Arts, in Lakeside",
-   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
-   "cost": "$5 suggested donation.",
-   "blurb": "A small village of gingerbread houses made by local people, a holiday custom borrowed from Norway. It stays up through December 19.",
-   "url": "https://spiritofthelake-community.squarespace.com/pepperkakebyen"
   },
   {
    "t": "Art with the visiting artist in Two Harbors",
@@ -959,23 +909,6 @@
    "url": "https://www.matineemusicale.org/2026-27-concerts"
   },
   {
-   "t": "Saturday afternoon movie: Home Alone",
-   "cat": "meet",
-   "on": [
-    [
-     "2026-12-19",
-     "1 pm",
-     "13:00"
-    ]
-   ],
-   "place": "Zinema, the movie theater at Zeitgeist, downtown",
-   "q": "Zeitgeist, 222 E Superior St, Duluth, MN",
-   "cost": "Ticket needed. The price is not listed, so check the website or call.",
-   "blurb": "A one-time showing of the 1990 Christmas comedy on the big screen. It runs about an hour and 45 minutes.",
-   "url": "https://zeitgeistarts.com/zinema2/",
-   "phone": "218-336-1415"
-  },
-  {
    "t": "Discount Wednesdays at the aquarium",
    "cat": "out",
    "weekly": {
@@ -1220,136 +1153,38 @@
    "url": "https://www.perfectduluthday.com/the-event/banff-mountain-film-festival/"
   },
   {
-   "t": "Fika & Fiber",
-   "cat": "make",
+   "t": "Free community Christmas dinner",
+   "cat": "food",
    "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
-   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-19/",
-   "src": "Duluth Folk School",
    "on": [
     [
-     "2026-12-19",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2026-12-26",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
+     "2026-12-25",
+     "2 to 6 pm, Christmas Day",
+     "14:00"
+    ]
+   ],
+   "place": "Lake Superior Interfaith Community Church, on the east hillside of Duluth",
+   "q": "Lake Superior Interfaith Community Church, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A free Christmas Day dinner at a church. Anyone is welcome, whether you come alone, with friends or with family.",
+   "note": "The listing does not say whether you need to sign up. Contact the church first if you can.",
+   "url": "https://www.perfectduluthday.com/duluth-events/category/christmas/"
+  },
+  {
+   "t": "Meet a local author at a Superior bookshop",
+   "cat": "books",
+   "on": [
     [
      "2027-01-02",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-09",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-16",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-23",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-30",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-06",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-13",
-     "8:30 to 9:30 am",
-     "08:30"
+     "Noon to 2 pm",
+     "12:00"
     ]
-   ]
-  },
-  {
-   "t": "Old Time Jam Session",
-   "cat": "music",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Come on down for a free old time music jam session at the Duluth Folk School!",
-   "url": "https://duluthfolkschool.org/event/old-time-jam-session/2026-12-19/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-19",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-02",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-16",
-     "5 to 7 pm",
-     "17:00"
-    ],
-    [
-     "2027-02-06",
-     "5 to 7 pm",
-     "17:00"
-    ]
-   ]
-  },
-  {
-   "t": "Community Dance",
-   "cat": "music",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Tamarack Dance Association is hosting a folk dance at the Dovetail Cafe/Duluth Folk School!",
-   "url": "https://duluthfolkschool.org/event/community-dance/2026-12-19/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-19",
-     "7 to 9 pm",
-     "19:00"
-    ],
-    [
-     "2027-01-16",
-     "7 to 9 pm",
-     "19:00"
-    ]
-   ]
-  },
-  {
-   "t": "Shane Nelson album release",
-   "cat": "music",
-   "free": false,
-   "place": "Sacred Heart Music Center",
-   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
-   "cost": "$15 – $20. Ticket needed.",
-   "blurb": "Superior-based singer-songwriter Shane Nelson debuts work from his long awaited second album “The Music Saved My Life” beginning at 6:30 p.m.",
-   "url": "https://sacredheartmusic.org/event/shane-nelson-album-release/",
-   "src": "Sacred Heart Music Center",
-   "on": [
-    [
-     "2026-12-19",
-     "6:30 to 10 pm",
-     "18:30"
-    ]
-   ]
+   ],
+   "place": "Foxes & Fireflies Booksellers in Superior, just over the bridge in Wisconsin",
+   "q": "Foxes & Fireflies Booksellers, 1401 Tower Ave, Superior, WI",
+   "cost": "No charge is listed for stopping in. Books are for sale.",
+   "blurb": "An author sits at a small independent bookshop to sign books and chat with visitors. Stop in any time during the two hours.",
+   "url": "https://gottabesuperior.com/organizer/foxes-fireflies-booksellers"
   },
   {
    "t": "Holiday Sing-A-Long",
@@ -1492,6 +1327,59 @@
    ]
   },
   {
+   "t": "Fika & Fiber",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
+   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-26/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-26",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-02",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-09",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-16",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-23",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-30",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-06",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-13",
+     "8:30 to 9:30 am",
+     "08:30"
+    ]
+   ]
+  },
+  {
    "t": "Open Mic",
    "cat": "music",
    "free": true,
@@ -1540,6 +1428,34 @@
     [
      "2027-02-14",
      "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Old Time Jam Session",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come on down for a free old time music jam session at the Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/old-time-jam-session-2/2027-01-02/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-02",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-16",
+     "5 to 7 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-06",
+     "5 to 7 pm",
      "17:00"
     ]
    ]
@@ -1791,6 +1707,24 @@
      "2027-01-17",
      "9 am to 4 pm",
      "09:00"
+    ]
+   ]
+  },
+  {
+   "t": "Community Dance",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Tamarack Dance Association is hosting a folk dance at the Dovetail Cafe/Duluth Folk School!",
+   "url": "https://duluthfolkschool.org/event/community-dance/2027-01-16/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-16",
+     "7 to 9 pm",
+     "19:00"
     ]
    ]
   },
@@ -2191,6 +2125,24 @@
      "2027-02-17",
      "4 to 6 pm",
      "16:00"
+    ]
+   ]
+  },
+  {
+   "t": "Nerd Nite",
+   "cat": "meet",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "We are excited to be hosting Nerd Nite this season!",
+   "url": "https://duluthfolkschool.org/event/nerd-nite/2027-02-18/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-02-18",
+     "6 to 7:30 pm",
+     "18:00"
     ]
    ]
   }
