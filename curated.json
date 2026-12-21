@@ -39,21 +39,6 @@
    "phone": "888-454-4536"
   },
   {
-   "t": "A Christmas Story: The Musical",
-   "cat": "music",
-   "run": {
-    "from": "2026-12-04",
-    "to": "2026-12-20",
-    "time": "Evening shows at 7:30 pm. Weekend afternoon shows at 2 pm."
-   },
-   "place": "NorShor Theatre, downtown",
-   "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
-   "cost": "Ticket needed.",
-   "blurb": "The Duluth Playhouse puts the well-loved Christmas movie on stage, with songs.",
-   "url": "https://duluthplayhouse.org/",
-   "phone": "218-733-7555"
-  },
-  {
    "t": "Emma, the Jane Austen play",
    "cat": "music",
    "run": {
@@ -694,39 +679,6 @@
    "phone": "715-394-8860"
   },
   {
-   "t": "Scuba Santa at the aquarium",
-   "cat": "out",
-   "on": [
-    [
-     "2026-12-12",
-     "11 to 11:20 am",
-     "11:00"
-    ],
-    [
-     "2026-12-13",
-     "11 to 11:20 am",
-     "11:00"
-    ],
-    [
-     "2026-12-19",
-     "11 to 11:20 am",
-     "11:00"
-    ],
-    [
-     "2026-12-20",
-     "11 to 11:20 am",
-     "11:00"
-    ]
-   ],
-   "place": "Great Lakes Aquarium, by the harbor",
-   "q": "Great Lakes Aquarium, 353 Harbor Dr, Duluth, MN",
-   "cost": "Included with a regular aquarium ticket. Parking costs extra.",
-   "blurb": "A diver dressed as Santa swims in the big fish tank for twenty minutes on weekend mornings. Stay afterward to see the rest of the aquarium, which is about Lake Superior and its fish.",
-   "note": "The program can change on short notice. Call first if you are going just for this.",
-   "url": "https://glaquarium.org/scuba-santa/",
-   "phone": "218-740-3474"
-  },
-  {
    "t": "History talk in Superior: logging and log marks",
    "cat": "meet",
    "free": true,
@@ -1190,6 +1142,86 @@
    "cost": "No charge is listed for stopping in. Books are for sale.",
    "blurb": "An author sits at a small independent bookshop to sign books and chat with visitors. Stop in any time during the two hours.",
    "url": "https://gottabesuperior.com/organizer/foxes-fireflies-booksellers"
+  },
+  {
+   "t": "A Charlie Brown Christmas, live on stage",
+   "cat": "music",
+   "on": [
+    [
+     "2026-12-23",
+     "6:30 pm. Doors open at 5:30.",
+     "18:30"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed. One listing gives $36 to $127.",
+   "blurb": "A touring stage show of the well-known Peanuts Christmas cartoon. Charlie Brown, Snoopy and their friends put on a Christmas play, with the familiar music from the cartoon.",
+   "note": "Tickets are sold through Ticketmaster. Call the hall if you would rather ask by phone.",
+   "url": "https://decc.org/event/a-charlie-brown-christmas-live-on-stage/",
+   "phone": "218-722-5573"
+  },
+  {
+   "t": "Free neighborhood breakfast on the hillside",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2026-12-26",
+     "9 to 10:30 am",
+     "09:00"
+    ],
+    [
+     "2027-01-23",
+     "9 to 10:30 am",
+     "09:00"
+    ]
+   ],
+   "place": "Gloria Dei Lutheran Church, on the hillside near downtown",
+   "q": "Gloria Dei Lutheran Church, 219 N 6th Ave E, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A home-cooked breakfast of French toast, eggs and sausage with coffee and juice, open to everyone. It is served on the fourth Saturday of each month.",
+   "note": "Use the doors on 6th Avenue East. The December date falls the day after Christmas, so call the church before going that day.",
+   "url": "https://duluthreader.com/events/categories/100112-food-drink",
+   "phone": "218-722-3381"
+  },
+  {
+   "t": "Free movie at the Superior library: Practical Magic 2",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2026-12-28",
+     "6 pm",
+     "18:00"
+    ]
+   ],
+   "place": "Superior Public Library, just over the bridge in Wisconsin",
+   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
+   "cost": "Free.",
+   "blurb": "The library shows a recent movie for free, with the words shown on screen. This one is a 2026 film about two sisters who are witches. It is rated PG-13.",
+   "note": "The library's calendar shows a different date in one place. Call to confirm before you go.",
+   "url": "https://superiorlibrary.org/category/event/",
+   "phone": "715-394-8860"
+  },
+  {
+   "t": "Type In: an evening of typewriters and writing",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-29",
+     "5 to 9 pm",
+     "17:00"
+    ]
+   ],
+   "place": "Studio Café, downtown",
+   "q": "Studio Café, 102 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A café full of old typewriters to try. People type letters, poems and stories, and some read them aloud. Bring your own typewriter if you have one.",
+   "note": "It is put on with Lake Superior Writers, a local writing group. The phone number is theirs.",
+   "url": "https://perfectduluthday.com/the-event/type-in",
+   "phone": "218-428-6329"
   }
  ],
  "places": [
