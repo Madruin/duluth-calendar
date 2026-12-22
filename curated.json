@@ -59,7 +59,7 @@
    "weekly": {
     "dow": 2,
     "from": "2026-12-08",
-    "to": "2027-02-09",
+    "to": "2027-02-16",
     "time": "10 am to 1 pm, every Tuesday",
     "start": "10:00"
    },
@@ -1222,6 +1222,104 @@
    "note": "It is put on with Lake Superior Writers, a local writing group. The phone number is theirs.",
    "url": "https://perfectduluthday.com/the-event/type-in",
    "phone": "218-428-6329"
+  },
+  {
+   "t": "Symphony: In Sacred Light",
+   "cat": "music",
+   "on": [
+    [
+     "2027-02-20",
+     "7 pm",
+     "19:00"
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed.",
+   "blurb": "The Duluth Superior Symphony and its chorus perform Schubert's Unfinished Symphony, a Bach piece for choir and other music with a sacred theme. A youth orchestra joins them.",
+   "url": "https://dsso.com/concert/in-sacred-light/",
+   "phone": "218-623-3776"
+  },
+  {
+   "t": "Guided snowshoe walks at Jay Cooke State Park",
+   "cat": "out",
+   "on": [
+    [
+     "2026-12-28",
+     "1 pm. The end time is not listed.",
+     "13:00"
+    ],
+    [
+     "2027-01-01",
+     "1 pm, New Year's Day. The end time is not listed.",
+     "13:00"
+    ],
+    [
+     "2027-01-10",
+     "11 am. The end time is not listed.",
+     "11:00"
+    ],
+    [
+     "2027-01-18",
+     "10 am. The end time is not listed.",
+     "10:00"
+    ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "The New Year's Day walk is free. No charge is listed for the others. Parking in the state park needs a $7 day permit.",
+   "blurb": "A park naturalist shows beginners how to walk in snowshoes, then leads a walk on a trail through the woods. Most of the walks end with hot drinks by a fire.",
+   "note": "Call the park first to ask where to meet, how long the walk is and whether snowshoes can be borrowed. The walks need enough snow. Dress warm.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Writer's Salon: read or listen to writing",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-21",
+     "6 to 8 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-18",
+     "6 pm",
+     "18:00"
+    ]
+   ],
+   "place": "Wussow's Concert Cafe, a coffee house in West Duluth",
+   "q": "Wussow's Concert Cafe, 324 N Central Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A monthly evening for people who love the written word. Anyone can read a short piece of their own or by a writer they like, or just sit and listen.",
+   "note": "It is held on the third Thursday of each month.",
+   "url": "https://perfectduluthday.com/venue/wussows-concert-cafe",
+   "phone": "218-624-5957"
+  },
+  {
+   "t": "Free jazz night with the Denfeld High School band",
+   "cat": "music",
+   "free": true,
+   "on": [
+    [
+     "2027-01-14",
+     "6 pm. The end time is not listed.",
+     "18:00"
+    ],
+    [
+     "2027-02-11",
+     "6 pm. The end time is not listed.",
+     "18:00"
+    ]
+   ],
+   "place": "Wussow's Concert Cafe, a coffee house in West Duluth",
+   "q": "Wussow's Concert Cafe, 324 N Central Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The jazz band from the neighborhood high school plays a free show at a coffee house. All ages are welcome.",
+   "note": "It is held on the second Thursday of each month. Call the cafe to confirm before you go.",
+   "url": "https://perfectduluthday.com/venue/wussows-concert-cafe",
+   "phone": "218-624-5957"
   }
  ],
  "places": [
