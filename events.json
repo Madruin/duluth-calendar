@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -461,24 +461,6 @@
    "phone": "218-834-3148"
   },
   {
-   "t": "Salmela Sisters' Winter Cabaret",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-22",
-     "6:30 pm. Doors open at 6.",
-     "18:30"
-    ]
-   ],
-   "place": "Zeitgeist, downtown, in the Teatro theater",
-   "q": "Zeitgeist, 222 E Superior St, Duluth, MN",
-   "cost": "$15.",
-   "blurb": "A holiday variety show of songs for all ages, now in its fourth year. Ticket money supports the theater.",
-   "note": "The theater's website shows December 22 in one place and December 27 in another. Call to confirm the date before you go.",
-   "url": "https://tickets.zeitgeistarts.com/websales/pages/info.aspx?evtinfo=978567~0ed0cf19-bf04-4da7-a1c7-b4f88121587d&epguid=5f4c3824-d436-446b-a2d5-e3f1298d4df2&mdy=12/22/2026&",
-   "phone": "218-726-5430"
-  },
-  {
    "t": "Friday noon nature talks at Sax-Zim Bog",
    "cat": "out",
    "on": [
@@ -643,34 +625,6 @@
    "blurb": "Bring your phone, tablet or laptop and library staff will help with one or two questions, such as changing a setting, adding an app, or using email and texting. No appointment needed.",
    "note": "They cannot fix a broken device.",
    "url": "https://superiorlibrary.org/events/category/adult-event/month/",
-   "phone": "715-394-8860"
-  },
-  {
-   "t": "Family history help at the Superior library",
-   "cat": "books",
-   "on": [
-    [
-     "2026-12-15",
-     "10 am to noon",
-     "10:00"
-    ],
-    [
-     "2026-12-17",
-     "1:30 to 3:30 pm",
-     "13:30"
-    ],
-    [
-     "2026-12-22",
-     "10 am to noon",
-     "10:00"
-    ]
-   ],
-   "place": "Superior Public Library, just over the bridge in Wisconsin",
-   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
-   "cost": "No price is listed. Library programs are normally free.",
-   "blurb": "Drop in and a librarian will help you look up your family tree or local history, and show you how to use the library's old newspapers on film. No appointment needed.",
-   "note": "It is normally every Tuesday morning and Thursday afternoon, but not on December 29 or 31. Call to check dates in January.",
-   "url": "https://superiorlibrary.org/?p=15188",
    "phone": "715-394-8860"
   },
   {
@@ -1317,27 +1271,89 @@
    "phone": "218-624-5957"
   },
   {
-   "t": "Weekly Afternoon Open Studio",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $10. Sign up ahead.",
-   "blurb": "Bring your own supplies and projects to connect with others while you create.",
-   "url": "https://duluthart.org/event/weekly-afternoon-open-studio-2/2026-12-22/",
-   "src": "Duluth Art Institute",
+   "t": "Twin Ports Roots Market: indoor winter farmers market",
+   "cat": "food",
+   "free": true,
    "on": [
     [
-     "2026-12-22",
-     "12:30 to 3:30 pm",
-     "12:30"
+     "2027-01-06",
+     "3 to 6 pm",
+     "15:00"
+    ]
+   ],
+   "place": "Harrison Community Center, in Lincoln Park",
+   "q": "Harrison Community Center, 3002 W Third St, Duluth, MN",
+   "cost": "Free to come in and look.",
+   "blurb": "An indoor farmers market with local vendors. It runs twice a month on Wednesdays through the winter.",
+   "note": "Only the January 6 date is listed so far.",
+   "url": "https://doduluth.com/craft-fair/"
+  },
+  {
+   "t": "Rocks and minerals talk at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2026-12-31",
+     "Noon to 1 pm",
+     "12:00"
     ],
     [
-     "2026-12-29",
-     "12:30 to 3:30 pm",
-     "12:30"
+     "2027-01-09",
+     "1 to 2 pm",
+     "13:00"
     ]
-   ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A park naturalist shows rocks and crystals and explains how minerals form.",
+   "note": "Call the park first to ask where to meet.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Moonlit snowshoe walk at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-22",
+     "6:30 pm. The end time is not listed.",
+     "18:30"
+    ],
+    [
+     "2027-02-20",
+     "Saturday. The time is not posted yet.",
+     ""
+    ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A guided snowshoe walk through the woods after dark, by the light of the full moon.",
+   "note": "Call the park first to ask where to meet, whether you need to sign up and whether snowshoes can be borrowed. For the February walk, ask what time it starts. Dress warm.",
+   "url": "https://www.dnr.state.mn.us/state-parks/park-calendar.html?parkid=spk00205",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Candlelight night at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-02-13",
+     "Saturday. The times are not posted yet.",
+     ""
+    ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "Trails in the state park are lit by candles. You can walk, snowshoe or ski, and you can drop in any time during the event.",
+   "note": "Call the park to ask what time it starts. Dress warm.",
+   "url": "https://dnr.state.mn.us/state-parks/candlelight-events.html?amp=",
+   "phone": "218-673-7000"
   },
   {
    "t": "The Flying Tortoises Run Club",
@@ -1528,6 +1544,29 @@
      "2027-02-14",
      "5 to 8 pm",
      "17:00"
+    ],
+    [
+     "2027-02-21",
+     "5 to 8 pm",
+     "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Weekly Afternoon Open Studio",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $10. Sign up ahead.",
+   "blurb": "Bring your own supplies and projects to connect with others while you create.",
+   "url": "https://duluthart.org/event/weekly-afternoon-open-studio-2/2026-12-29/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-29",
+     "12:30 to 3:30 pm",
+     "12:30"
     ]
    ]
   },
@@ -1587,6 +1626,11 @@
     ],
     [
      "2027-02-07",
+     "3 to 4 pm",
+     "15:00"
+    ],
+    [
+     "2027-02-21",
      "3 to 4 pm",
      "15:00"
     ]
