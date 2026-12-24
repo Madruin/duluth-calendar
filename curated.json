@@ -102,6 +102,11 @@
      "2027-01-15",
      "3:45 to 4:45 pm",
      "15:45"
+    ],
+    [
+     "2027-02-19",
+     "3:45 to 4:45 pm",
+     "15:45"
     ]
    ],
    "place": "West Duluth Branch Library",
@@ -1098,24 +1103,6 @@
    "url": "https://gottabesuperior.com/organizer/foxes-fireflies-booksellers"
   },
   {
-   "t": "A Charlie Brown Christmas, live on stage",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-23",
-     "6:30 pm. Doors open at 5:30.",
-     "18:30"
-    ]
-   ],
-   "place": "DECC Symphony Hall",
-   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
-   "cost": "Ticket needed. One listing gives $36 to $127.",
-   "blurb": "A touring stage show of the well-known Peanuts Christmas cartoon. Charlie Brown, Snoopy and their friends put on a Christmas play, with the familiar music from the cartoon.",
-   "note": "Tickets are sold through Ticketmaster. Call the hall if you would rather ask by phone.",
-   "url": "https://decc.org/event/a-charlie-brown-christmas-live-on-stage/",
-   "phone": "218-722-5573"
-  },
-  {
    "t": "Free neighborhood breakfast on the hillside",
    "cat": "food",
    "free": true,
@@ -1359,6 +1346,101 @@
    "note": "Call the park to ask what time it starts. Dress warm.",
    "url": "https://dnr.state.mn.us/state-parks/candlelight-events.html?amp=",
    "phone": "218-673-7000"
+  },
+  {
+   "t": "Paint an agate rock at Jay Cooke State Park",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2026-12-27",
+     "Noon to 2 pm",
+     "12:00"
+    ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "Learn about the agate, Minnesota's state gemstone, from a park naturalist. Then paint a rock to take home.",
+   "note": "Call the park first to ask where to meet.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Winter nature days at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-02",
+     "10 am to 3 pm. All about winter birds.",
+     "10:00"
+    ],
+    [
+     "2027-01-23",
+     "10 am to 2:30 pm. Snowflakes and animal tracks.",
+     "10:00"
+    ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A day of hands-on nature activities with a park naturalist. One day is about birds and how they feed in winter. The other is about snowflakes and animal tracks.",
+   "note": "These days are popular with families. Call the park first to ask where to meet and whether you can come and go.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Nature table at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-03",
+     "11 am to 1 pm. Woodpeckers.",
+     "11:00"
+    ],
+    [
+     "2027-01-16",
+     "11 am to 1 pm. Bring a rock and learn its story.",
+     "11:00"
+    ],
+    [
+     "2027-01-24",
+     "11 am. Woodpeckers. The end time is not listed.",
+     "11:00"
+    ]
+   ],
+   "place": "River Inn Visitor Center at Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A park naturalist sets up a table with things to look at and answers questions. The subject changes each time.",
+   "note": "Call the park first to check the table is on that day.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "The Art of Wintering Well: Saturday morning workshops",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-30",
+     "10 am to noon. Finding connection in winter.",
+     "10:00"
+    ],
+    [
+     "2027-02-06",
+     "10 am to noon. Using your senses to find comfort in winter.",
+     "10:00"
+    ]
+   ],
+   "place": "Halcyon House, downtown",
+   "q": "Halcyon House, 11 E Michigan St, Duluth, MN",
+   "cost": "$25 for each session. Sign up ahead.",
+   "blurb": "A small Saturday morning workshop about getting through the long winter in good spirits. Each session stands on its own, so you can come to one or both.",
+   "note": "Call Halcyon House to sign up and to check the date and time.",
+   "url": "https://visitduluth.com/venue/halcyon-house/",
+   "phone": "218-464-0651"
   }
  ],
  "places": [

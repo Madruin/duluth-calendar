@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
   {
    "t": "Bentleyville Tour of Lights",
@@ -95,6 +95,11 @@
     ],
     [
      "2027-01-15",
+     "3:45 to 4:45 pm",
+     "15:45"
+    ],
+    [
+     "2027-02-19",
      "3:45 to 4:45 pm",
      "15:45"
     ]
@@ -1093,24 +1098,6 @@
    "url": "https://gottabesuperior.com/organizer/foxes-fireflies-booksellers"
   },
   {
-   "t": "A Charlie Brown Christmas, live on stage",
-   "cat": "music",
-   "on": [
-    [
-     "2026-12-23",
-     "6:30 pm. Doors open at 5:30.",
-     "18:30"
-    ]
-   ],
-   "place": "DECC Symphony Hall",
-   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
-   "cost": "Ticket needed. One listing gives $36 to $127.",
-   "blurb": "A touring stage show of the well-known Peanuts Christmas cartoon. Charlie Brown, Snoopy and their friends put on a Christmas play, with the familiar music from the cartoon.",
-   "note": "Tickets are sold through Ticketmaster. Call the hall if you would rather ask by phone.",
-   "url": "https://decc.org/event/a-charlie-brown-christmas-live-on-stage/",
-   "phone": "218-722-5573"
-  },
-  {
    "t": "Free neighborhood breakfast on the hillside",
    "cat": "food",
    "free": true,
@@ -1356,85 +1343,99 @@
    "phone": "218-673-7000"
   },
   {
-   "t": "The Flying Tortoises Run Club",
-   "cat": "out",
+   "t": "Paint an agate rock at Jay Cooke State Park",
+   "cat": "make",
    "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Welcome to the club. Everyone is invited!",
-   "url": "https://duluthfolkschool.org/event/the-flying-tortoises-run-club/2026-12-23/",
-   "src": "Duluth Folk School",
    "on": [
     [
-     "2026-12-23",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2026-12-30",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-06",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-13",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-20",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-01-27",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-02-03",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-02-10",
-     "6 to 7 pm",
-     "18:00"
-    ],
-    [
-     "2027-02-17",
-     "6 to 7 pm",
-     "18:00"
+     "2026-12-27",
+     "Noon to 2 pm",
+     "12:00"
     ]
-   ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "Learn about the agate, Minnesota's state gemstone, from a park naturalist. Then paint a rock to take home.",
+   "note": "Call the park first to ask where to meet.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
   },
   {
-   "t": "Weekly Creative Studio",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $10. Sign up ahead.",
-   "blurb": "Bring your own supplies and projects to connect with others during this dedicated weekly three-hour creative session.",
-   "url": "https://duluthart.org/event/weekly-creative-studio/2026-12-23/",
-   "src": "Duluth Art Institute",
+   "t": "Winter nature days at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
    "on": [
     [
-     "2026-12-23",
-     "5 to 8 pm",
-     "17:00"
+     "2027-01-02",
+     "10 am to 3 pm. All about winter birds.",
+     "10:00"
     ],
     [
-     "2026-12-30",
-     "5 to 8 pm",
-     "17:00"
+     "2027-01-23",
+     "10 am to 2:30 pm. Snowflakes and animal tracks.",
+     "10:00"
     ]
-   ]
+   ],
+   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A day of hands-on nature activities with a park naturalist. One day is about birds and how they feed in winter. The other is about snowflakes and animal tracks.",
+   "note": "These days are popular with families. Call the park first to ask where to meet and whether you can come and go.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "Nature table at Jay Cooke State Park",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-03",
+     "11 am to 1 pm. Woodpeckers.",
+     "11:00"
+    ],
+    [
+     "2027-01-16",
+     "11 am to 1 pm. Bring a rock and learn its story.",
+     "11:00"
+    ],
+    [
+     "2027-01-24",
+     "11 am. Woodpeckers. The end time is not listed.",
+     "11:00"
+    ]
+   ],
+   "place": "River Inn Visitor Center at Jay Cooke State Park, southwest of Duluth near Carlton",
+   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
+   "cost": "Free. Parking in the state park needs a $7 day permit.",
+   "blurb": "A park naturalist sets up a table with things to look at and answers questions. The subject changes each time.",
+   "note": "Call the park first to check the table is on that day.",
+   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
+   "phone": "218-673-7000"
+  },
+  {
+   "t": "The Art of Wintering Well: Saturday morning workshops",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-30",
+     "10 am to noon. Finding connection in winter.",
+     "10:00"
+    ],
+    [
+     "2027-02-06",
+     "10 am to noon. Using your senses to find comfort in winter.",
+     "10:00"
+    ]
+   ],
+   "place": "Halcyon House, downtown",
+   "q": "Halcyon House, 11 E Michigan St, Duluth, MN",
+   "cost": "$25 for each session. Sign up ahead.",
+   "blurb": "A small Saturday morning workshop about getting through the long winter in good spirits. Each session stands on its own, so you can come to one or both.",
+   "note": "Call Halcyon House to sign up and to check the date and time.",
+   "url": "https://visitduluth.com/venue/halcyon-house/",
+   "phone": "218-464-0651"
   },
   {
    "t": "Fika & Fiber",
@@ -1567,6 +1568,77 @@
      "2026-12-29",
      "12:30 to 3:30 pm",
      "12:30"
+    ]
+   ]
+  },
+  {
+   "t": "The Flying Tortoises Run Club",
+   "cat": "out",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Welcome to the club. Everyone is invited!",
+   "url": "https://duluthfolkschool.org/event/the-flying-tortoises-run-club/2026-12-30/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2026-12-30",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-06",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-13",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-20",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-01-27",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-03",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-10",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-02-17",
+     "6 to 7 pm",
+     "18:00"
+    ]
+   ]
+  },
+  {
+   "t": "Weekly Creative Studio",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $10. Sign up ahead.",
+   "blurb": "Bring your own supplies and projects to connect with others during this dedicated weekly three-hour creative session.",
+   "url": "https://duluthart.org/event/weekly-creative-studio/2026-12-30/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2026-12-30",
+     "5 to 8 pm",
+     "17:00"
     ]
    ]
   },
@@ -2344,6 +2416,29 @@
      "2027-02-13",
      "1 to 4 pm",
      "13:00"
+    ]
+   ]
+  },
+  {
+   "t": "Making a Butter Dish and Decorating with Terra Sigillata with Gabriella Brinkley",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Lincoln Park Building",
+   "q": "DAI Lincoln Park Building, 2229 W. 2nd St., Duluth, MN",
+   "cost": "$100 – $175. Sign up ahead.",
+   "blurb": "Day 1: Explore the process of making terra sigillata, a refined clay slip used to decorate ceramic surfaces.",
+   "url": "https://duluthart.org/event/making-a-butter-dish-and-decorating-with-terra-sigillata-with-gabriella-brinkley/2027-02-17/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-02-17",
+     "5:30 to 8:30 pm",
+     "17:30"
+    ],
+    [
+     "2027-02-20",
+     "2 to 5 pm",
+     "14:00"
     ]
    ]
   },
