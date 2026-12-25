@@ -2501,24 +2501,6 @@
    ]
   },
   {
-   "t": "February Free ArtDAI",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $50. Sign up ahead.",
-   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
-   "url": "https://duluthart.org/event/february-free-artdai/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2027-02-13",
-     "1 to 4 pm",
-     "13:00"
-    ]
-   ]
-  },
-  {
    "t": "Birds of a Feather: Organ program for families",
    "cat": "out",
    "free": true,
@@ -2533,6 +2515,24 @@
      "2027-02-13",
      "10 to 11:30 am",
      "10:00"
+    ]
+   ]
+  },
+  {
+   "t": "February Free ArtDAI",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $50. Sign up ahead.",
+   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
+   "url": "https://duluthart.org/event/february-free-artdai/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-02-13",
+     "1 to 4 pm",
+     "13:00"
     ]
    ]
   },
