@@ -44,14 +44,15 @@
    "run": {
     "from": "2027-01-22",
     "to": "2027-01-31",
-    "time": "Opening night is 7:30 pm on Friday, January 22. Check the other showtimes."
+    "time": "Evenings at 7:30 pm on January 22, 23, 28, 29 and 30. Sunday afternoons at 2 pm on January 24 and 31."
    },
    "place": "NorShor Theatre, downtown",
    "q": "NorShor Theatre, 211 E Superior St, Duluth, MN",
    "cost": "Ticket needed.",
    "blurb": "Jane Austen's matchmaking comedy, on stage at the Duluth Playhouse.",
    "url": "https://duluthplayhouse.org/",
-   "phone": "218-733-7555"
+   "phone": "218-733-7555",
+   "note": "Call the box office to confirm the day you want."
   },
   {
    "t": "Creating in Community: open art time",
@@ -227,7 +228,7 @@
    "weekly": {
     "dow": 3,
     "from": "2026-12-09",
-    "to": "2027-01-27",
+    "to": "2027-02-17",
     "time": "1 to 3 pm, every Wednesday",
     "start": "13:00"
    },
@@ -778,6 +779,11 @@
     ],
     [
      "2027-02-13",
+     "1 pm",
+     "13:00"
+    ],
+    [
+     "2027-02-20",
      "1 pm",
      "13:00"
     ]
@@ -1424,6 +1430,11 @@
    "cat": "meet",
    "on": [
     [
+     "2027-01-23",
+     "10 am. The Danish idea of hygge, or coziness.",
+     "10:00"
+    ],
+    [
      "2027-01-30",
      "10 am to noon. Finding connection in winter.",
      "10:00"
@@ -1437,10 +1448,116 @@
    "place": "Halcyon House, downtown",
    "q": "Halcyon House, 11 E Michigan St, Duluth, MN",
    "cost": "$25 for each session. Sign up ahead.",
-   "blurb": "A small Saturday morning workshop about getting through the long winter in good spirits. Each session stands on its own, so you can come to one or both.",
+   "blurb": "A small Saturday morning workshop about getting through the long winter in good spirits. Each session stands on its own, so you can come to one or all.",
    "note": "Call Halcyon House to sign up and to check the date and time.",
    "url": "https://visitduluth.com/venue/halcyon-house/",
    "phone": "218-464-0651"
+  },
+  {
+   "t": "Beginner pickleball in Superior",
+   "cat": "meet",
+   "free": true,
+   "weekly": {
+    "dow": 3,
+    "from": "2026-12-30",
+    "to": "2027-02-17",
+    "time": "4:30 to 6 pm, every Wednesday",
+    "start": "16:30"
+   },
+   "place": "Superior Douglas County Family YMCA, just over the bridge in Wisconsin",
+   "q": "Superior Douglas County Family YMCA, 9 N 21st St, Superior, WI",
+   "cost": "Free. You do not need to be a YMCA member, and there is no need to sign up.",
+   "blurb": "Indoor pickleball for people who have never played. Paddles and balls are there to share, and adults of all ages are welcome.",
+   "note": "Bring a photo ID and sign a form at the front desk. Wear comfortable shoes and bring a water bottle.",
+   "url": "https://uwsuper.edu/event/livewell-beginner-pickleball-2026-12-30/"
+  },
+  {
+   "t": "Story Lines: share your hopes for the new year",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-11",
+     "12:30 to 2 pm",
+     "12:30"
+    ]
+   ],
+   "place": "Lew Martin Senior Center in Superior, just over the bridge in Wisconsin",
+   "q": "Lew Martin Senior Center, 1427 Tower Ave, Superior, WI",
+   "cost": "No charge is listed. No need to sign up.",
+   "blurb": "A relaxed group conversation about what you would like to make, learn or give in the new year. It is run by LiveWell, a free community program from the university in Superior.",
+   "url": "https://uwsuper.edu/event/livewell-story-lines-fresh-start-for-the-new-year-2027-01-11/"
+  },
+  {
+   "t": "Mend your jeans: free sewing session in Superior",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2027-01-16",
+     "10 am to noon",
+     "10:00"
+    ]
+   ],
+   "place": "Rebel Threads, in the basement of the Old Post Office building in Superior, just over the bridge in Wisconsin",
+   "q": "Rebel Threads, 1401 Tower Ave, Superior, WI",
+   "cost": "Free. Only 8 spots, so sign up ahead at LiveWellNorthernWI.org.",
+   "blurb": "Bring a pair of jeans with a hole or a worn spot and learn to patch them with denim scraps and stitching. No sewing experience is needed.",
+   "note": "The shop is in the basement. Use the back door or the side elevator.",
+   "url": "https://uwsuper.edu/event/livewell-sewing-and-upcycling-denim-repair-remix-2027-01-16/"
+  },
+  {
+   "t": "Weave a willow wreath at the Estuarium",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2027-01-20",
+     "5:30 to 7 pm",
+     "17:30"
+    ]
+   ],
+   "place": "Lake Superior Estuarium, the red building on Barker's Island in Superior, just over the bridge",
+   "q": "Lake Superior Estuarium, 3 Marina Dr, Superior, WI",
+   "cost": "Free. Sign up ahead at LiveWellNorthernWI.org.",
+   "blurb": "A hands-on evening class where you weave a small wreath from local winter branches such as willow and birch, and take it home. No experience is needed.",
+   "note": "Branches are provided. It is in the Confluence Room.",
+   "url": "https://uwsuper.edu/event/livewell-willow-wreath-making-2027-01-20/"
+  },
+  {
+   "t": "Art gallery visit and artist talk in Superior",
+   "cat": "make",
+   "free": true,
+   "on": [
+    [
+     "2027-01-22",
+     "Noon to 1:30 pm",
+     "12:00"
+    ]
+   ],
+   "place": "Kruk Gallery, in the Holden Fine and Applied Arts building at the university in Superior, just over the bridge in Wisconsin",
+   "q": "Kruk Gallery, Holden Fine and Applied Arts Center, UW-Superior, Superior, WI",
+   "cost": "Free. Sign up ahead at LiveWellNorthernWI.org.",
+   "blurb": "A small group visits an art show about the night sky and hears the artist talk about darkness, light and well-being.",
+   "url": "https://uwsuper.edu/event/livewell-at-intrinsic-darkness-exhibit-gallery-talk-2027-01-22/"
+  },
+  {
+   "t": "Free cooking lesson in Superior: Ayurveda",
+   "cat": "food",
+   "free": true,
+   "on": [
+    [
+     "2027-01-23",
+     "10 am to noon",
+     "10:00"
+    ]
+   ],
+   "place": "Pilgrim Lutheran Church in Superior, just over the bridge in Wisconsin",
+   "q": "Pilgrim Lutheran Church, 820 Belknap St, Superior, WI",
+   "cost": "Free. Sign up ahead at LiveWellNorthernWI.org.",
+   "blurb": "A Saturday morning cooking lesson in Ayurveda, a traditional style of cooking from India. The class is meant to bring people together over food and conversation.",
+   "note": "No cooking experience is needed.",
+   "url": "https://uwsuper.edu/event/livewell-flavors-friends-ayurveda-2027-01-23/"
   }
  ],
  "places": [
