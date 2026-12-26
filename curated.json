@@ -324,6 +324,11 @@
      "2027-01-31",
      "9 am to 1 pm",
      "09:00"
+    ],
+    [
+     "2027-02-13",
+     "9 am to 1 pm",
+     "09:00"
     ]
    ],
    "place": "Sax-Zim Bog Welcome Center, about an hour northwest of Duluth",
@@ -476,6 +481,11 @@
    "cat": "out",
    "on": [
     [
+     "2027-01-01",
+     "Noon to 1:30 pm, New Year's Day. The speaker is not announced yet.",
+     "12:00"
+    ],
+    [
      "2027-01-15",
      "Noon to 1:30 pm. Searching for rare mammals in West Papua.",
      "12:00"
@@ -483,6 +493,11 @@
     [
      "2027-01-29",
      "Noon to 1:30 pm. A painter on painting nature.",
+     "12:00"
+    ],
+    [
+     "2027-02-12",
+     "Noon to 1:30 pm. How researchers keep track of small wild mammals.",
      "12:00"
     ]
    ],
@@ -1075,24 +1090,6 @@
    "url": "https://www.perfectduluthday.com/the-event/banff-mountain-film-festival/"
   },
   {
-   "t": "Free community Christmas dinner",
-   "cat": "food",
-   "free": true,
-   "on": [
-    [
-     "2026-12-25",
-     "2 to 6 pm, Christmas Day",
-     "14:00"
-    ]
-   ],
-   "place": "Lake Superior Interfaith Community Church, on the east hillside of Duluth",
-   "q": "Lake Superior Interfaith Community Church, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "A free Christmas Day dinner at a church. Anyone is welcome, whether you come alone, with friends or with family.",
-   "note": "The listing does not say whether you need to sign up. Contact the church first if you can.",
-   "url": "https://www.perfectduluthday.com/duluth-events/category/christmas/"
-  },
-  {
    "t": "Meet a local author at a Superior bookshop",
    "cat": "books",
    "on": [
@@ -1558,6 +1555,70 @@
    "blurb": "A Saturday morning cooking lesson in Ayurveda, a traditional style of cooking from India. The class is meant to bring people together over food and conversation.",
    "note": "No cooking experience is needed.",
    "url": "https://uwsuper.edu/event/livewell-flavors-friends-ayurveda-2027-01-23/"
+  },
+  {
+   "t": "Closer Look wildlife talks at Sax-Zim Bog",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-23",
+     "10 to 11:30 am, weasels. 1:30 to 3 pm, bobcat and lynx.",
+     "10:00"
+    ],
+    [
+     "2027-01-24",
+     "10 to 11:30 am, the rough-legged hawk. 1:30 to 3 pm, voles.",
+     "10:00"
+    ]
+   ],
+   "place": "Sax-Zim Bog Welcome Center, about an hour northwest of Duluth",
+   "q": "Sax-Zim Bog Welcome Center, 8793 Owl Ave, Toivola, MN",
+   "cost": "Free for members. Membership is $25. No other price is listed.",
+   "blurb": "Indoor talks, each about one animal that lives in the bog in winter. You can go to one talk or stay for both that day.",
+   "note": "You must sign up ahead on the website. It is about an hour's drive each way, so check the weather and roads first.",
+   "url": "https://saxzim.org/events/",
+   "phone": "218-209-2266"
+  },
+  {
+   "t": "Nature drawing workshop at Sax-Zim Bog",
+   "cat": "make",
+   "on": [
+    [
+     "2027-02-07",
+     "10 am to 1 pm",
+     "10:00"
+    ]
+   ],
+   "place": "Sax-Zim Bog Welcome Center, about an hour northwest of Duluth",
+   "q": "Sax-Zim Bog Welcome Center, 8793 Owl Ave, Toivola, MN",
+   "cost": "$45, which includes a membership. $20 if you are already a member.",
+   "blurb": "A Sunday morning class on drawing plants and animals from nature. No drawing experience is needed.",
+   "note": "You must sign up ahead on the website. Part of the class may be outdoors if the weather allows, so dress warm.",
+   "url": "https://saxzim.org/events/",
+   "phone": "218-209-2266"
+  },
+  {
+   "t": "Afternoon movies at the Harbor Theater in Two Harbors",
+   "cat": "meet",
+   "on": [
+    [
+     "2027-01-08",
+     "2 to 3:45 pm. Blue Hawaii, an Elvis Presley musical from 1961.",
+     "14:00"
+    ],
+    [
+     "2027-01-09",
+     "2 pm. Interstellar, a space adventure. It is a long film.",
+     "14:00"
+    ]
+   ],
+   "place": "Harbor Theater, a small-town movie house in Two Harbors, about 30 minutes up the North Shore",
+   "q": "Harbor Theater, 616 Second Ave, Two Harbors, MN",
+   "cost": "The price for these showings is not listed. Call to check.",
+   "blurb": "A small, old-fashioned movie theater shows older films in the afternoon.",
+   "note": "Call the theater before you drive up, to check the price and that the showing is still on.",
+   "url": "https://www.perfectduluthday.com/duluth-events/category/movies/",
+   "phone": "218-213-0100"
   }
  ],
  "places": [
