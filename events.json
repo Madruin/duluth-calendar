@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "events": [
-  {
-   "t": "Bentleyville Tour of Lights",
-   "cat": "out",
-   "free": true,
-   "run": {
-    "from": "2026-12-01",
-    "to": "2026-12-26",
-    "time": "Every night. 5 to 9 pm Sunday through Thursday, 5 to 10 pm Friday and Saturday."
-   },
-   "place": "Bayfront Festival Park",
-   "q": "Bentleyville Tour of Lights, 700 W Railroad St, Duluth, MN",
-   "cost": "Free to walk in. Parking is $12, or $10 in cash.",
-   "blurb": "A long walk through millions of holiday lights by the harbor, with bonfires and hot cocoa along the way.",
-   "note": "Dress warm. It is all outdoors.",
-   "url": "https://www.bentleyvilleusa.org/"
-  },
   {
    "t": "Christmas at Glensheen Mansion",
    "cat": "out",
@@ -153,6 +137,24 @@
    "blurb": "The Duluth Superior Symphony plays Beethoven, Brahms and a piece called Sea Portraits.",
    "url": "https://dsso.com/concert/across-the-sea/",
    "phone": "218-623-3776"
+  },
+  {
+   "t": "Shucked: a touring Broadway musical comedy",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-24",
+     "Sunday. The start time is not listed on the venue's page.",
+     ""
+    ]
+   ],
+   "place": "DECC Symphony Hall",
+   "q": "DECC Symphony Hall, 350 Harbor Dr, Duluth, MN",
+   "cost": "Ticket needed. Prices are not listed on the venue's page.",
+   "blurb": "A funny musical about a small farm town whose corn crop starts to fail, and the people who try to save it. It is a touring Broadway show, in Duluth for one day.",
+   "note": "Call the DECC for the start time and ticket prices. The show runs about two and a quarter hours with a break, and has some grown-up jokes.",
+   "url": "https://decc.org/event/shucked/",
+   "phone": "218-722-5573"
   },
   {
    "t": "Lake Superior Ice Festival",
@@ -1616,64 +1618,6 @@
    "phone": "218-213-0100"
   },
   {
-   "t": "Fika & Fiber",
-   "cat": "make",
-   "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
-   "url": "https://duluthfolkschool.org/event/fika-fiber/2026-12-26/",
-   "src": "Duluth Folk School",
-   "on": [
-    [
-     "2026-12-26",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-02",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-09",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-16",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-23",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-01-30",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-06",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-13",
-     "8:30 to 9:30 am",
-     "08:30"
-    ],
-    [
-     "2027-02-20",
-     "8:30 to 9:30 am",
-     "08:30"
-    ]
-   ]
-  },
-  {
    "t": "Open Mic",
    "cat": "music",
    "free": true,
@@ -1822,6 +1766,59 @@
      "2026-12-30",
      "5 to 8 pm",
      "17:00"
+    ]
+   ]
+  },
+  {
+   "t": "Fika & Fiber",
+   "cat": "make",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Join us for a free, drop-in knitting and fiber arts group!",
+   "url": "https://duluthfolkschool.org/event/fika-fiber/2027-01-02/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-02",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-09",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-16",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-23",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-01-30",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-06",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-13",
+     "8:30 to 9:30 am",
+     "08:30"
+    ],
+    [
+     "2027-02-20",
+     "8:30 to 9:30 am",
+     "08:30"
     ]
    ]
   },
