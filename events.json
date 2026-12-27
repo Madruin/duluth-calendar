@@ -2569,24 +2569,6 @@
    ]
   },
   {
-   "t": "Birds of a Feather: Organ program for families",
-   "cat": "out",
-   "free": true,
-   "place": "Sacred Heart Music Center",
-   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "The Friends of the Felgemaker invite families to a musical program that explores the historic Felgemaker pipe organ.",
-   "url": "https://sacredheartmusic.org/event/birds-of-a-feather-organ-concert-for-families/",
-   "src": "Sacred Heart Music Center",
-   "on": [
-    [
-     "2027-02-13",
-     "10 to 11:30 am",
-     "10:00"
-    ]
-   ]
-  },
-  {
    "t": "February Free ArtDAI",
    "cat": "make",
    "free": false,
@@ -2601,6 +2583,24 @@
      "2027-02-13",
      "1 to 4 pm",
      "13:00"
+    ]
+   ]
+  },
+  {
+   "t": "Birds of a Feather: Organ program for families",
+   "cat": "out",
+   "free": true,
+   "place": "Sacred Heart Music Center",
+   "q": "Sacred Heart Music Center, 201 West 4th Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "The Friends of the Felgemaker invite families to a musical program that explores the historic Felgemaker pipe organ.",
+   "url": "https://sacredheartmusic.org/event/birds-of-a-feather-organ-concert-for-families/",
+   "src": "Sacred Heart Music Center",
+   "on": [
+    [
+     "2027-02-13",
+     "10 to 11:30 am",
+     "10:00"
     ]
    ]
   },
