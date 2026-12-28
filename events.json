@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "events": [
   {
    "t": "Christmas at Glensheen Mansion",
@@ -1348,25 +1348,6 @@
    "phone": "218-673-7000"
   },
   {
-   "t": "Paint an agate rock at Jay Cooke State Park",
-   "cat": "make",
-   "free": true,
-   "on": [
-    [
-     "2026-12-27",
-     "Noon to 2 pm",
-     "12:00"
-    ]
-   ],
-   "place": "Jay Cooke State Park, southwest of Duluth near Carlton",
-   "q": "Jay Cooke State Park, 780 Highway 210, Carlton, MN",
-   "cost": "Free. Parking in the state park needs a $7 day permit.",
-   "blurb": "Learn about the agate, Minnesota's state gemstone, from a park naturalist. Then paint a rock to take home.",
-   "note": "Call the park first to ask where to meet.",
-   "url": "https://perfectduluthday.com/venue/jay-cooke-state-park",
-   "phone": "218-673-7000"
-  },
-  {
    "t": "Winter nature days at Jay Cooke State Park",
    "cat": "out",
    "free": true,
@@ -1607,6 +1588,11 @@
      "2027-01-09",
      "2 pm. Interstellar, a space adventure. It is a long film.",
      "14:00"
+    ],
+    [
+     "2027-01-31",
+     "2 to 3:35 pm, Sunday. The film is called Mully.",
+     "14:00"
     ]
    ],
    "place": "Harbor Theater, a small-town movie house in Two Harbors, about 30 minutes up the North Shore",
@@ -1618,62 +1604,72 @@
    "phone": "218-213-0100"
   },
   {
-   "t": "Open Mic",
-   "cat": "music",
+   "t": "Tarot and Tea at the library",
+   "cat": "meet",
    "free": true,
-   "place": "Duluth Folk School Main Hall",
-   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
-   "cost": "Free.",
-   "blurb": "Come share your music! (Or come hear some great local musicians!) If you’d like to play or perform, you can register for a time slot when you arrive.",
-   "url": "https://duluthfolkschool.org/event/open-mic/2026-12-27/",
-   "src": "Duluth Folk School",
    "on": [
     [
-     "2026-12-27",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-03",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-10",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-17",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-24",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-01-31",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-02-07",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-02-14",
-     "5 to 8 pm",
-     "17:00"
-    ],
-    [
-     "2027-02-21",
-     "5 to 8 pm",
-     "17:00"
+     "2027-01-12",
+     "6 to 7 pm",
+     "18:00"
     ]
-   ]
+   ],
+   "place": "Duluth Public Library",
+   "q": "Duluth Public Library, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A relaxed library evening about tarot cards and the new year, with tea.",
+   "note": "The listing does not say which branch it is at, or whether you need to sign up. Call the library first to ask.",
+   "url": "https://www.perfectduluthday.com/organizer/duluth-public-library-2/"
+  },
+  {
+   "t": "Free bowling night in Superior",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-22",
+     "6 to 8 pm",
+     "18:00"
+    ]
+   ],
+   "place": "Village Lanes, a bowling alley in Superior, just over the bridge in Wisconsin",
+   "q": "Village Lanes, 6419 Tower Ave, Superior, WI",
+   "cost": "Free.",
+   "blurb": "A free evening of bowling run by LiveWell, a community program at the university in Superior. It is a friendly way to meet people.",
+   "note": "The listing does not say whether you need to sign up. Check the website before you go.",
+   "url": "https://uwsuper.edu/?p=28973"
+  },
+  {
+   "t": "Learn to curl in Superior",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-23",
+     "1 to 4 pm",
+     "13:00"
+    ]
+   ],
+   "place": "Superior Curling Club, just over the bridge in Wisconsin",
+   "q": "Superior Curling Club, 4500 Tower Ave, Superior, WI",
+   "cost": "No price is listed. Check the website.",
+   "blurb": "A beginner's introduction to curling, the winter sport where teams slide heavy stones across ice toward a target.",
+   "note": "Curling is played on ice, so ask what shoes and clothes to wear. Check the website to see if you need to sign up.",
+   "url": "https://uwsuper.edu/?p=28973"
+  },
+  {
+   "t": "Appropriate, a play at Zeitgeist",
+   "cat": "music",
+   "run": {
+    "from": "2027-02-25",
+    "to": "2027-03-06",
+    "time": "Evenings at 7:30 pm on February 25, 26 and 27 and March 3, 4, 5 and 6. Sunday afternoon at 2 pm on February 28."
+   },
+   "place": "Zeitgeist Teatro, a small theater downtown",
+   "q": "Zeitgeist Teatro, Duluth, MN",
+   "cost": "$35. Ticket needed.",
+   "blurb": "A serious play for adults, staged in a small theater by Zeitgeist's own theater company.",
+   "note": "Check with the theater to confirm the day you want before you go.",
+   "url": "https://perfectduluthday.com/venue/teatro-zuccone"
   },
   {
    "t": "Weekly Afternoon Open Studio",
@@ -1885,6 +1881,59 @@
      "2027-02-21",
      "3 to 4 pm",
      "15:00"
+    ]
+   ]
+  },
+  {
+   "t": "Open Mic",
+   "cat": "music",
+   "free": true,
+   "place": "Duluth Folk School Main Hall",
+   "q": "Duluth Folk School Main Hall, 1917 West Superior Street, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Come share your music! (Or come hear some great local musicians!) If you’d like to play or perform, you can register for a time slot when you arrive.",
+   "url": "https://duluthfolkschool.org/event/open-mic/2027-01-03/",
+   "src": "Duluth Folk School",
+   "on": [
+    [
+     "2027-01-03",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-10",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-17",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-24",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-01-31",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-07",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-14",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-21",
+     "5 to 8 pm",
+     "17:00"
     ]
    ]
   },
@@ -2257,6 +2306,11 @@
      "2027-01-22",
      "5:30 to 7:30 pm",
      "17:30"
+    ],
+    [
+     "2027-02-26",
+     "5:30 to 7:30 pm",
+     "17:30"
     ]
    ]
   },
@@ -2569,24 +2623,6 @@
    ]
   },
   {
-   "t": "February Free ArtDAI",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $50. Sign up ahead.",
-   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
-   "url": "https://duluthart.org/event/february-free-artdai/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2027-02-13",
-     "1 to 4 pm",
-     "13:00"
-    ]
-   ]
-  },
-  {
    "t": "Birds of a Feather: Organ program for families",
    "cat": "out",
    "free": true,
@@ -2601,6 +2637,24 @@
      "2027-02-13",
      "10 to 11:30 am",
      "10:00"
+    ]
+   ]
+  },
+  {
+   "t": "February Free ArtDAI",
+   "cat": "make",
+   "free": false,
+   "place": "DAI Studio (Lincoln Park Building)",
+   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
+   "cost": "Free – $50. Sign up ahead.",
+   "blurb": "A beloved tradition. Stop in for a FREE, casual, creative art-making afternoon and learn to make simple, fun crafts that can be customized for artists of all ages.",
+   "url": "https://duluthart.org/event/february-free-artdai/",
+   "src": "Duluth Art Institute",
+   "on": [
+    [
+     "2027-02-13",
+     "1 to 4 pm",
+     "13:00"
     ]
    ]
   },
