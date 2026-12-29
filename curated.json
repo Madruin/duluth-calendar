@@ -945,13 +945,18 @@
      "2027-01-23",
      "2 to 4 pm. Meet a retired judge who writes novels set in northern Minnesota.",
      "14:00"
+    ],
+    [
+     "2027-01-30",
+     "11 am. Meet the author of a book called Time Stitchers.",
+     "11:00"
     ]
    ],
    "place": "Zenith Bookstore, in West Duluth",
    "q": "Zenith Bookstore, 318 N Central Ave, Duluth, MN",
-   "cost": "The first two are free. No price is listed for January 23.",
+   "cost": "The first two are free. No price is listed for January 23 or January 30.",
    "blurb": "A small neighborhood bookshop where writers stop in to talk with readers and sign books. You can come just to listen and browse.",
-   "note": "The authors are Benjamin Sonnek on January 2, Lily Gardner on January 7 and Mark Munger on January 23. Call the shop to confirm before you go.",
+   "note": "The authors are Benjamin Sonnek on January 2, Lily Gardner on January 7, Mark Munger on January 23 and Pat Scheckel on January 30. Call the shop to confirm before you go.",
    "url": "https://perfectduluthday.com/venue/zenith-bookstore",
    "phone": "218-606-1777"
   },
@@ -1130,25 +1135,6 @@
    "note": "Use the doors on 6th Avenue East. The December date falls the day after Christmas, so call the church before going that day.",
    "url": "https://duluthreader.com/events/categories/100112-food-drink",
    "phone": "218-722-3381"
-  },
-  {
-   "t": "Free movie at the Superior library: Practical Magic 2",
-   "cat": "meet",
-   "free": true,
-   "on": [
-    [
-     "2026-12-28",
-     "6 pm",
-     "18:00"
-    ]
-   ],
-   "place": "Superior Public Library, just over the bridge in Wisconsin",
-   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
-   "cost": "Free.",
-   "blurb": "The library shows a recent movie for free, with the words shown on screen. This one is a 2026 film about two sisters who are witches. It is rated PG-13.",
-   "note": "The library's calendar shows a different date in one place. Call to confirm before you go.",
-   "url": "https://superiorlibrary.org/category/event/",
-   "phone": "715-394-8860"
   },
   {
    "t": "Type In: an evening of typewriters and writing",
@@ -1675,6 +1661,67 @@
    "blurb": "A serious play for adults, staged in a small theater by Zeitgeist's own theater company.",
    "note": "Check with the theater to confirm the day you want before you go.",
    "url": "https://perfectduluthday.com/venue/teatro-zuccone"
+  },
+  {
+   "t": "Book talk at the Depot: a novel set in wartime Europe",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-21",
+     "6:30 pm. One listing says it ends at 8 pm.",
+     "18:30"
+    ]
+   ],
+   "place": "Lake Superior Railroad Museum, inside the Depot, downtown",
+   "q": "Lake Superior Railroad Museum, 506 W Michigan St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A retired local judge who writes novels talks about how he researched and wrote his new book, a story set in the Balkans during World War II. Copies are for sale afterward.",
+   "note": "Hosted by the county historical society. The page does not say you need to sign up.",
+   "url": "https://www.thehistorypeople.org/single-post/book-talk-mark-munger-to-discuss-novel-the-sadness-of-doves-on-thursday-january-21-2027",
+   "phone": "218-733-7507"
+  },
+  {
+   "t": "Twin Ports Chess Club",
+   "cat": "meet",
+   "free": true,
+   "weekly": {
+    "dow": 1,
+    "from": "2027-01-04",
+    "to": "2027-02-22",
+    "time": "6 pm, every Monday. The end time is not listed.",
+    "start": "18:00"
+   },
+   "place": "Wussow's Concert Cafe, a coffee house in West Duluth",
+   "q": "Wussow's Concert Cafe, 324 N Central Ave, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A weekly evening of chess at a coffee house. The club says anyone interested in chess is welcome.",
+   "note": "The listing does not say whether it suits beginners. Call the cafe to ask before your first visit.",
+   "url": "https://perfectduluthday.com/organizer/twin-ports-chess-club",
+   "phone": "218-624-5957"
+  },
+  {
+   "t": "Sing and Bring: karaoke and potluck in Two Harbors",
+   "cat": "music",
+   "on": [
+    [
+     "2027-01-03",
+     "3 to 7 pm, Sunday",
+     "15:00"
+    ],
+    [
+     "2027-02-07",
+     "3 to 7 pm, Sunday",
+     "15:00"
+    ]
+   ],
+   "place": "Harbor Theater, a small-town movie house in Two Harbors, about 30 minutes up the North Shore",
+   "q": "Harbor Theater, 616 Second Ave, Two Harbors, MN",
+   "cost": "The price is not listed. Call to check.",
+   "blurb": "A relaxed monthly get-together with shared food and singing on the theater's stage. You can sing or just watch and visit. All ages and all levels are welcome.",
+   "note": "It is held on the first Sunday of each month. Call the theater before you drive up, to check it is on and what to bring.",
+   "url": "https://lakecounty-chamber.com/?p=25906",
+   "phone": "218-213-0100"
   }
  ],
  "places": [
