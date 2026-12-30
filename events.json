@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
   {
    "t": "Christmas at Glensheen Mansion",
@@ -684,23 +684,6 @@
    "blurb": "A longtime woodcarver teaches beginners how to carve a picture into a flat piece of wood. It is one afternoon, for adults and teens.",
    "note": "Sign up ahead. Ask what tools to bring.",
    "url": "https://perfectduluthday.com/venue/spirit-of-the-lake-community-school"
-  },
-  {
-   "t": "Make paper ornaments in Two Harbors",
-   "cat": "make",
-   "on": [
-    [
-     "2026-12-29",
-     "Noon to 1 pm",
-     "12:00"
-    ]
-   ],
-   "place": "Two Harbors Public Library, about 30 minutes up the North Shore",
-   "q": "Two Harbors Public Library, 320 Waterfront Dr, Two Harbors, MN",
-   "cost": "No price is listed. Library programs are normally free.",
-   "blurb": "Drop in at the library to make paper ornaments. All supplies are provided and all ages are welcome, so expect some children too.",
-   "url": "https://www.twoharborspubliclibrary.com/events/",
-   "phone": "218-834-3148"
   },
   {
    "t": "Film showing in Two Harbors: Bloom",
@@ -1719,24 +1702,6 @@
    "phone": "218-213-0100"
   },
   {
-   "t": "Weekly Afternoon Open Studio",
-   "cat": "make",
-   "free": false,
-   "place": "DAI Studio (Lincoln Park Building)",
-   "q": "DAI Studio (Lincoln Park Building), 2229 W 2nd St., Duluth, MN",
-   "cost": "Free – $10. Sign up ahead.",
-   "blurb": "Bring your own supplies and projects to connect with others while you create.",
-   "url": "https://duluthart.org/event/weekly-afternoon-open-studio-2/2026-12-29/",
-   "src": "Duluth Art Institute",
-   "on": [
-    [
-     "2026-12-29",
-     "12:30 to 3:30 pm",
-     "12:30"
-    ]
-   ]
-  },
-  {
    "t": "The Flying Tortoises Run Club",
    "cat": "out",
    "free": true,
@@ -1984,6 +1949,11 @@
     ],
     [
      "2027-02-21",
+     "5 to 8 pm",
+     "17:00"
+    ],
+    [
+     "2027-02-28",
      "5 to 8 pm",
      "17:00"
     ]
