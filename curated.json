@@ -1705,6 +1705,97 @@
    "note": "It is held on the first Sunday of each month. Call the theater before you drive up, to check it is on and what to bring.",
    "url": "https://lakecounty-chamber.com/?p=25906",
    "phone": "218-213-0100"
+  },
+  {
+   "t": "Free day at Glensheen Mansion",
+   "cat": "out",
+   "free": true,
+   "on": [
+    [
+     "2027-01-03",
+     "10 am to 4 pm, Sunday",
+     "10:00"
+    ]
+   ],
+   "place": "Glensheen Mansion, on the lake",
+   "q": "Glensheen Mansion, 3300 London Rd, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Once a year the old lakeside mansion opens its doors at no charge. It is still decorated for Christmas, and you walk through at your own pace.",
+   "note": "It can be busy. Call first to confirm the hours.",
+   "url": "https://glensheen.d.umn.edu/community-offerings/annual-signature-events/community-day",
+   "phone": "218-726-8910"
+  },
+  {
+   "t": "Free classes on phone and tablet apps for older adults",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-05",
+     "1 pm, Tuesday. Apps for calm and relaxation. The end time is not listed.",
+     "13:00"
+    ],
+    [
+     "2027-01-11",
+     "1 pm, Monday. Apps for keeping track of your health. The end time is not listed.",
+     "13:00"
+    ],
+    [
+     "2027-01-19",
+     "1 pm, Tuesday. How to spot false information made by computers. The end time is not listed.",
+     "13:00"
+    ],
+    [
+     "2027-01-26",
+     "1 pm, Tuesday. Apps for learning languages and the arts. The end time is not listed.",
+     "13:00"
+    ]
+   ],
+   "place": "LNPK Community Hub, the former Lincoln Park Community Center",
+   "q": "LNPK Community Hub, 2014 W 3rd St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "Friendly afternoon classes that explain one everyday technology topic at a time, taught at a gentle pace for older adults. Each class stands on its own.",
+   "note": "Call first to sign up and to ask how long the class runs.",
+   "url": "https://www.ecolibrium3.org/the-lnpk-community-hub-classes/",
+   "phone": "218-206-6867"
+  },
+  {
+   "t": "Adventure Book Club: Wintering",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-01-21",
+     "10 am to noon, Thursday",
+     "10:00"
+    ]
+   ],
+   "place": "Enger Golf Course, on the hill above downtown",
+   "q": "Enger Golf Course, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A morning book talk run by the Duluth Public Library. This month's book is Wintering, about resting and finding comfort in hard seasons of life.",
+   "note": "This club usually asks you to sign up ahead, and may include a short optional walk. Call the library to sign up and ask where to meet.",
+   "url": "https://www.perfectduluthday.com/organizer/duluth-public-library-2/",
+   "phone": "218-730-4200"
+  },
+  {
+   "t": "Author talk at the library: 50 years of a famous ski race",
+   "cat": "books",
+   "free": true,
+   "on": [
+    [
+     "2027-02-04",
+     "6 to 7 pm, Thursday",
+     "18:00"
+    ]
+   ],
+   "place": "Duluth Public Library, downtown",
+   "q": "Duluth Public Library, 520 W Superior St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "An author tells stories from fifty years of the American Birkebeiner, a big cross-country ski race held each winter in northern Wisconsin.",
+   "note": "Call the library to confirm the room.",
+   "url": "https://www.perfectduluthday.com/venue/duluth-public-library/",
+   "phone": "218-730-4200"
   }
  ],
  "places": [
