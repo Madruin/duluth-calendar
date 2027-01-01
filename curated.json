@@ -628,34 +628,6 @@
    "phone": "218-726-8222"
   },
   {
-   "t": "Help with your phone or tablet at the Superior library",
-   "cat": "meet",
-   "on": [
-    [
-     "2026-12-17",
-     "10:30 am to 12:30 pm",
-     "10:30"
-    ],
-    [
-     "2026-12-30",
-     "4:30 to 6:30 pm",
-     "16:30"
-    ],
-    [
-     "2026-12-31",
-     "10:30 am to 12:30 pm",
-     "10:30"
-    ]
-   ],
-   "place": "Superior Public Library, just over the bridge in Wisconsin",
-   "q": "Superior Public Library, 1530 Tower Ave, Superior, WI",
-   "cost": "No price is listed. Library programs are normally free.",
-   "blurb": "Bring your phone, tablet or laptop and library staff will help with one or two questions, such as changing a setting, adding an app, or using email and texting. No appointment needed.",
-   "note": "They cannot fix a broken device.",
-   "url": "https://superiorlibrary.org/events/category/adult-event/month/",
-   "phone": "715-394-8860"
-  },
-  {
    "t": "History talk in Superior: logging and log marks",
    "cat": "meet",
    "free": true,
@@ -1796,6 +1768,48 @@
    "note": "Call the library to confirm the room.",
    "url": "https://www.perfectduluthday.com/venue/duluth-public-library/",
    "phone": "218-730-4200"
+  },
+  {
+   "t": "Beginner sewing: three-evening class",
+   "cat": "make",
+   "on": [
+    [
+     "2027-01-05",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ],
+    [
+     "2027-01-12",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ],
+    [
+     "2027-01-19",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ],
+    [
+     "2027-02-02",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ],
+    [
+     "2027-02-09",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ],
+    [
+     "2027-02-16",
+     "5:30 to 8:30 pm, Tuesday",
+     "17:30"
+    ]
+   ],
+   "place": "Spirit of the Lake Community Arts, in Lakeside",
+   "q": "Spirit of the Lake Community Arts, 5401 E Superior St, Duluth, MN",
+   "cost": "$60 for three classes. A sewing machine can be borrowed for $10 a class.",
+   "blurb": "Learn to use a sewing machine from the very start, over three Tuesday evenings with the same small group. It is for adults and older children.",
+   "note": "Sign up ahead online. One sign-up covers three Tuesdays in a row. The January group meets January 5, 12 and 19. The February group meets February 2, 9 and 16. Bring your own sewing machine or borrow one.",
+   "url": "https://www.zeffy.com/en-US/ticketing/beginner-sewing-3-class-series-2"
   }
  ],
  "places": [
