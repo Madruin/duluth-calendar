@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "events": [
   {
    "t": "Christmas at Glensheen Mansion",
@@ -1807,6 +1807,63 @@
    "url": "https://www.zeffy.com/en-US/ticketing/beginner-sewing-3-class-series-2"
   },
   {
+   "t": "Solo Agers: Let's Talk",
+   "cat": "meet",
+   "free": true,
+   "on": [
+    [
+     "2027-01-18",
+     "3:30 to 4:30 pm, Monday",
+     "15:30"
+    ],
+    [
+     "2027-02-15",
+     "3:30 to 4:30 pm, Monday",
+     "15:30"
+    ]
+   ],
+   "place": "LNPK Community Hub, the former Lincoln Park Community Center",
+   "q": "LNPK Community Hub, 2014 W 3rd St, Duluth, MN",
+   "cost": "Free.",
+   "blurb": "A relaxed monthly conversation for people in the second half of life who are planning ahead mostly on their own. People swap ideas about housing, health care, paperwork and staying connected.",
+   "note": "It meets on the third Monday of each month. Both of these Mondays are public holidays, so call first to make sure it is still on, and to sign up.",
+   "url": "https://www.ecolibrium3.org/solo-agers-announcement/",
+   "phone": "218-206-6867"
+  },
+  {
+   "t": "Saturday afternoon planetarium show",
+   "cat": "out",
+   "on": [
+    [
+     "2027-01-09",
+     "2 pm. It runs about an hour.",
+     "14:00"
+    ],
+    [
+     "2027-01-16",
+     "2 pm. It runs about an hour.",
+     "14:00"
+    ],
+    [
+     "2027-01-23",
+     "2 pm. It runs about an hour.",
+     "14:00"
+    ],
+    [
+     "2027-01-30",
+     "2 pm. It runs about an hour.",
+     "14:00"
+    ]
+   ],
+   "place": "Marshall W. Alworth Planetarium, on the university campus",
+   "q": "Marshall W. Alworth Planetarium, 1023 University Dr, Duluth, MN",
+   "cost": "$5 for ages 60 and up. $8 for other adults. Buy at the door or online.",
+   "blurb": "Sit back under a round ceiling and watch a film about the stars, followed by a look at what is in the night sky this month. January's film is about where the chemical elements come from.",
+   "note": "Doors open half an hour before the show. Call to ask where to park on campus.",
+   "url": "https://scse.d.umn.edu/marshall-w-alworth-planetarium/tickets",
+   "phone": "218-726-7129"
+  },
+  {
    "t": "Fika & Fiber",
    "cat": "make",
    "free": true,
@@ -2074,6 +2131,11 @@
     ],
     [
      "2027-02-24",
+     "6 to 7 pm",
+     "18:00"
+    ],
+    [
+     "2027-03-03",
      "6 to 7 pm",
      "18:00"
     ]
